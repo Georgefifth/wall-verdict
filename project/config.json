@@ -1,8 +1,8 @@
 {
   "hackathon_name": "stem-for-tomorrow",
   "devpost_url": "https://stem-for-tomorrow.devpost.com/",
-  "deadline_iso": "",
-  "video_max_seconds": 180,
+  "deadline_iso": "2026-12-18T23:59:00-08:00",
+  "video_max_seconds": 300,
   "required_paths": [
     "LICENSE"
   ],
@@ -10,7 +10,7 @@
   "processes_user_input": false,
   "review_profile": "vultr",
   "idea_selection": "evidence-first",
-  "slice_candidates": 2,
+  "slice_candidates": 1,
   "quality_commands": [],
   "fix_commands": {
     "js": [],
