@@ -1,0 +1,12 @@
+{
+  "name": "wall-verdict-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Remotion assembly of the Wall Verdict hackathon demo video",
+  "dependencies": {
+    "react": "*",
+    "react-dom": "*",
+    "remotion": "*",
+    "@remotion/cli": "*"
+  }
+}

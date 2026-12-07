@@ -1,0 +1,183 @@
+1
+00:00:00,180 --> 00:00:01,261
+Look at this wall.
+
+2
+00:00:01,261 --> 00:00:04,864
+Water got in where nobody could see it, and growth followed.
+
+3
+00:00:04,864 --> 00:00:08,947
+Insulate a solid wall from the inside, and the same thing can happen
+
+4
+00:00:08,947 --> 00:00:12,790
+quietly behind your plasterboard, with nothing on the surface to
+
+5
+00:00:12,790 --> 00:00:13,330
+warn you.
+
+6
+00:00:13,330 --> 00:00:15,852
+That is the question Wall Verdict answers.
+
+7
+00:00:16,747 --> 00:00:21,399
+Wall Verdict answers that in a browser, free, with nothing to install.
+
+8
+00:00:21,399 --> 00:00:24,655
+The page opens on an example wall already loaded:
+
+9
+00:00:24,655 --> 00:00:28,642
+solid brick, internal insulation, plasterboard, a warm room.
+
+10
+00:00:28,642 --> 00:00:32,962
+One click on check this wall, month by month, and the answer is a
+
+11
+00:00:32,962 --> 00:00:33,560
+sentence:
+
+12
+00:00:33,560 --> 00:00:38,013
+which month the wall starts to condense, where the water forms, how
+
+13
+00:00:38,013 --> 00:00:41,203
+much is trapped, and whether it dries out again.
+
+14
+00:00:41,947 --> 00:00:43,058
+Now make it yours.
+
+15
+00:00:43,058 --> 00:00:47,009
+Edit weather opens the twelve monthly fields, and focus lands on
+
+16
+00:00:47,009 --> 00:00:48,861
+January's outdoor temperature.
+
+17
+00:00:48,861 --> 00:00:50,836
+Type minus five and check again:
+
+18
+00:00:50,836 --> 00:00:54,725
+the year re-solves in the browser, instantly, with zero network
+
+19
+00:00:54,725 --> 00:00:57,565
+requests, and the tag flips to custom climate.
+
+20
+00:00:57,565 --> 00:01:01,701
+Show worked equations prints every figure with its formula and this
+
+21
+00:01:01,701 --> 00:01:05,467
+wall's own values substituted, from the coldest month to each
+
+22
+00:01:05,467 --> 00:01:07,195
+layer's moisture resistance.
+
+23
+00:01:07,947 --> 00:01:10,000
+Same wall, insulation outside:
+
+24
+00:01:10,000 --> 00:01:14,312
+one click puts both build-ups side by side on the same weather.
+
+25
+00:01:14,312 --> 00:01:18,145
+The inside-insulated wall traps water against the brick;
+
+26
+00:01:18,145 --> 00:01:22,731
+the outside-insulated wall stays dry, and the un-insulated baseline
+
+27
+00:01:22,731 --> 00:01:24,374
+shows where you started.
+
+28
+00:01:24,374 --> 00:01:28,754
+Every column prints water trapped, what is left at year end, the
+
+29
+00:01:28,754 --> 00:01:30,739
+U-value and the mould screen.
+
+30
+00:01:30,739 --> 00:01:35,188
+Copy the report gives plain text with every source and limitation
+
+31
+00:01:35,188 --> 00:01:35,667
+stated.
+
+32
+00:01:36,547 --> 00:01:37,976
+How it is built:
+
+33
+00:01:37,976 --> 00:01:41,726
+a static React and TypeScript app on Vite.
+
+34
+00:01:41,726 --> 00:01:47,798
+The solver, series heat resistance plus the monthly Glaser method of
+
+35
+00:01:47,798 --> 00:01:51,370
+ISO 13788, runs entirely in the browser.
+
+36
+00:01:51,370 --> 00:01:55,656
+No backend, no account, no keys, nothing stored.
+
+37
+00:01:55,656 --> 00:01:59,227
+It is a screening flag, not an approval.
+
+38
+00:01:59,980 --> 00:02:00,637
+The proof:
+
+39
+00:02:00,637 --> 00:02:05,042
+137 unit tests pass, including a reproduction of a published worked
+
+40
+00:02:05,042 --> 00:02:06,028
+Glaser example.
+
+41
+00:02:06,028 --> 00:02:10,367
+17 materials sit in the picker, each with its own published source
+
+42
+00:02:10,367 --> 00:02:13,852
+beside it, and the method names its limits on screen.
+
+43
+00:02:14,613 --> 00:02:17,011
+Try it live, free, with no sign-up:
+
+44
+00:02:17,011 --> 00:02:19,546
+stem-for-tomorrow dot vercel dot app.
+
+45
+00:02:19,546 --> 00:02:21,327
+Read the source on GitHub.
+
+46
+00:02:21,327 --> 00:02:25,917
+AI coding agents helped build it, disclosed in the Acknowledgments.

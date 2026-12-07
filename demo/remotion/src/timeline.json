@@ -1,0 +1,585 @@
+{
+  "fps": 30,
+  "frames": 4389,
+  "durationSec": 146.3,
+  "overlapFrames": 8,
+  "preset": "product-first",
+  "bgm": "editorial",
+  "mixAudioFile": "audio/mix.m4a",
+  "bgmDuckedFile": "audio/bgm-ducked-only.m4a",
+  "firstLiveSec": 16.57,
+  "liveRatio": 0.545,
+  "totalWords": 354,
+  "estimatedWpm": 150.7,
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "slide",
+      "vo": "Look at this wall. Water got in where nobody could see it, and growth followed. Insulate a solid wall from the inside, and the same thing can happen quietly behind your plasterboard, with nothing on the surface to warn you. That is the question Wall Verdict answers.",
+      "audioDuration": 15.672,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 0,
+      "frames": 505,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.715,
+      "audioStepSec": 16.5667,
+      "durationSec": 16.833,
+      "audioDur": 15.672
+    },
+    {
+      "id": "check",
+      "kind": "live",
+      "segment": "check",
+      "vo": "Wall Verdict answers that in a browser, free, with nothing to install. The page opens on an example wall already loaded: solid brick, internal insulation, plasterboard, a warm room. One click on check this wall, month by month, and the answer is a sentence: which month the wall starts to condense, where the water forms, how much is trapped, and whether it dries out again.",
+      "audioDuration": 24.456,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 497,
+      "frames": 764,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.564,
+      "audioStepSec": 25.2,
+      "durationSec": 25.467,
+      "audioDur": 24.456,
+      "focusFrames": [
+        {
+          "frame": 143,
+          "x": 557,
+          "y": 549,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 48.06,
+            "wPct": 17.76,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 252,
+          "x": 904,
+          "y": 957,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 0.74,
+            "wPct": 53.96,
+            "hPct": 99.26
+          }
+        },
+        {
+          "frame": 347,
+          "x": 904,
+          "y": 1013,
+          "rect": {
+            "xPct": 20.99,
+            "yPct": 88.19,
+            "wPct": 52.19,
+            "hPct": 11.11
+          }
+        },
+        {
+          "frame": 480,
+          "x": 904,
+          "y": 359,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 29.07,
+            "wPct": 53.96,
+            "hPct": 8.24
+          }
+        },
+        {
+          "frame": 589,
+          "x": 435,
+          "y": 359,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 29.07,
+            "wPct": 5.07,
+            "hPct": 8.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "kind": "live",
+      "segment": "weather",
+      "vo": "Now make it yours. Edit weather opens the twelve monthly fields, and focus lands on January's outdoor temperature. Type minus five and check again: the year re-solves in the browser, instantly, with zero network requests, and the tag flips to custom climate. Show worked equations prints every figure with its formula and this wall's own values substituted, from the coldest month to each layer's moisture resistance.",
+      "audioDuration": 25.248,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 1253,
+      "frames": 788,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.572,
+      "audioStepSec": 26,
+      "durationSec": 26.267,
+      "audioDur": 25.248,
+      "focusFrames": [
+        {
+          "frame": 9,
+          "x": 904,
+          "y": 158,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 11.85,
+            "wPct": 53.96,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 56,
+          "x": 868,
+          "y": 158,
+          "rect": {
+            "xPct": 41.88,
+            "yPct": 11.85,
+            "wPct": 6.61,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 128,
+          "x": 928,
+          "y": 436,
+          "rect": {
+            "xPct": 45.21,
+            "yPct": 37.59,
+            "wPct": 6.25,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 186,
+          "x": 960,
+          "y": 1205
+        },
+        {
+          "frame": 221,
+          "x": 557,
+          "y": 540,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 47.22,
+            "wPct": 17.76,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 304,
+          "x": 904,
+          "y": 804,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 71.67,
+            "wPct": 53.96,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 413,
+          "x": 491,
+          "y": 1079,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 97.13,
+            "wPct": 10.89,
+            "hPct": 2.87
+          }
+        },
+        {
+          "frame": 508,
+          "x": 904,
+          "y": 1465
+        },
+        {
+          "frame": 640,
+          "x": 904,
+          "y": 578,
+          "rect": {
+            "xPct": 20.99,
+            "yPct": 22.87,
+            "wPct": 52.19,
+            "hPct": 61.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "kind": "live",
+      "segment": "compare",
+      "vo": "Same wall, insulation outside: one click puts both build-ups side by side on the same weather. The inside-insulated wall traps water against the brick; the outside-insulated wall stays dry, and the un-insulated baseline shows where you started. Every column prints water trapped, what is left at year end, the U-value and the mould screen. Copy the report gives plain text with every source and limitation stated.",
+      "audioDuration": 27.72,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 2033,
+      "frames": 866,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.7,
+      "audioStepSec": 28.6,
+      "durationSec": 28.867,
+      "audioDur": 27.72,
+      "focusFrames": [
+        {
+          "frame": 10,
+          "x": 960,
+          "y": -350
+        },
+        {
+          "frame": 61,
+          "x": 840,
+          "y": 540,
+          "rect": {
+            "xPct": 37.66,
+            "yPct": 47.22,
+            "wPct": 12.19,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 150,
+          "x": 960,
+          "y": 265,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 5,
+            "wPct": 59.79,
+            "hPct": 39.03
+          }
+        },
+        {
+          "frame": 278,
+          "x": 960,
+          "y": -2687
+        },
+        {
+          "frame": 315,
+          "x": 841,
+          "y": 540,
+          "rect": {
+            "xPct": 37.66,
+            "yPct": 47.22,
+            "wPct": 12.29,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 403,
+          "x": 960,
+          "y": 293,
+          "rect": {
+            "xPct": 20.1,
+            "yPct": 8.17,
+            "wPct": 59.79,
+            "hPct": 37.83
+          }
+        },
+        {
+          "frame": 544,
+          "x": 960,
+          "y": 1791
+        },
+        {
+          "frame": 620,
+          "x": 1409,
+          "y": 362,
+          "rect": {
+            "xPct": 67.76,
+            "yPct": 30.71,
+            "wPct": 11.25,
+            "hPct": 5.56
+          }
+        },
+        {
+          "frame": 722,
+          "x": 960,
+          "y": 631,
+          "rect": {
+            "xPct": 20.99,
+            "yPct": 38.21,
+            "wPct": 58.02,
+            "hPct": 40.37
+          }
+        }
+      ]
+    },
+    {
+      "id": "arch",
+      "kind": "slide",
+      "vo": "How it is built: a static React and TypeScript app on Vite. The solver, series heat resistance plus the monthly Glaser method of ISO 13788, runs entirely in the browser. No backend, no account, no keys, nothing stored. It is a screening flag, not an approval.",
+      "audioDuration": 22.68,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 2891,
+      "frames": 711,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.573,
+      "audioStepSec": 23.4333,
+      "durationSec": 23.7,
+      "audioDur": 22.68
+    },
+    {
+      "id": "proof",
+      "kind": "slide",
+      "vo": "The proof: 137 unit tests pass, including a reproduction of a published worked Glaser example. 17 materials sit in the picker, each with its own published source beside it, and the method names its limits on screen.",
+      "audioDuration": 13.872,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 3594,
+      "frames": 447,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.581,
+      "audioStepSec": 14.6333,
+      "durationSec": 14.9,
+      "audioDur": 13.872
+    },
+    {
+      "id": "close",
+      "kind": "slide",
+      "vo": "Try it live, free, with no sign-up: stem-for-tomorrow dot vercel dot app. Read the source on GitHub. AI coding agents helped build it, disclosed in the Acknowledgments.",
+      "audioDuration": 11.304,
+      "voice": "qwen3-tts-flash:Ethan",
+      "ttsProvider": "alibaba",
+      "from": 4033,
+      "frames": 356,
+      "headPadSec": 0.18,
+      "breathGapSec": 0.383,
+      "audioStepSec": 11.8667,
+      "durationSec": 11.867,
+      "audioDur": 11.304
+    }
+  ],
+  "captions": [
+    {
+      "startMs": 180,
+      "endMs": 1261,
+      "text": "Look at this wall."
+    },
+    {
+      "startMs": 1261,
+      "endMs": 4864,
+      "text": "Water got in where nobody could see it, and growth followed."
+    },
+    {
+      "startMs": 4864,
+      "endMs": 8947,
+      "text": "Insulate a solid wall from the inside, and the same thing can happen"
+    },
+    {
+      "startMs": 8947,
+      "endMs": 12790,
+      "text": "quietly behind your plasterboard, with nothing on the surface to"
+    },
+    {
+      "startMs": 12790,
+      "endMs": 13330,
+      "text": "warn you."
+    },
+    {
+      "startMs": 13330,
+      "endMs": 15852,
+      "text": "That is the question Wall Verdict answers."
+    },
+    {
+      "startMs": 16747,
+      "endMs": 21399,
+      "text": "Wall Verdict answers that in a browser, free, with nothing to install."
+    },
+    {
+      "startMs": 21399,
+      "endMs": 24655,
+      "text": "The page opens on an example wall already loaded:"
+    },
+    {
+      "startMs": 24655,
+      "endMs": 28642,
+      "text": "solid brick, internal insulation, plasterboard, a warm room."
+    },
+    {
+      "startMs": 28642,
+      "endMs": 32962,
+      "text": "One click on check this wall, month by month, and the answer is a"
+    },
+    {
+      "startMs": 32962,
+      "endMs": 33560,
+      "text": "sentence:"
+    },
+    {
+      "startMs": 33560,
+      "endMs": 38013,
+      "text": "which month the wall starts to condense, where the water forms, how"
+    },
+    {
+      "startMs": 38013,
+      "endMs": 41203,
+      "text": "much is trapped, and whether it dries out again."
+    },
+    {
+      "startMs": 41947,
+      "endMs": 43058,
+      "text": "Now make it yours."
+    },
+    {
+      "startMs": 43058,
+      "endMs": 47009,
+      "text": "Edit weather opens the twelve monthly fields, and focus lands on"
+    },
+    {
+      "startMs": 47009,
+      "endMs": 48861,
+      "text": "January's outdoor temperature."
+    },
+    {
+      "startMs": 48861,
+      "endMs": 50836,
+      "text": "Type minus five and check again:"
+    },
+    {
+      "startMs": 50836,
+      "endMs": 54725,
+      "text": "the year re-solves in the browser, instantly, with zero network"
+    },
+    {
+      "startMs": 54725,
+      "endMs": 57565,
+      "text": "requests, and the tag flips to custom climate."
+    },
+    {
+      "startMs": 57565,
+      "endMs": 61701,
+      "text": "Show worked equations prints every figure with its formula and this"
+    },
+    {
+      "startMs": 61701,
+      "endMs": 65467,
+      "text": "wall's own values substituted, from the coldest month to each"
+    },
+    {
+      "startMs": 65467,
+      "endMs": 67195,
+      "text": "layer's moisture resistance."
+    },
+    {
+      "startMs": 67947,
+      "endMs": 70000,
+      "text": "Same wall, insulation outside:"
+    },
+    {
+      "startMs": 70000,
+      "endMs": 74312,
+      "text": "one click puts both build-ups side by side on the same weather."
+    },
+    {
+      "startMs": 74312,
+      "endMs": 78145,
+      "text": "The inside-insulated wall traps water against the brick;"
+    },
+    {
+      "startMs": 78145,
+      "endMs": 82731,
+      "text": "the outside-insulated wall stays dry, and the un-insulated baseline"
+    },
+    {
+      "startMs": 82731,
+      "endMs": 84374,
+      "text": "shows where you started."
+    },
+    {
+      "startMs": 84374,
+      "endMs": 88754,
+      "text": "Every column prints water trapped, what is left at year end, the"
+    },
+    {
+      "startMs": 88754,
+      "endMs": 90739,
+      "text": "U-value and the mould screen."
+    },
+    {
+      "startMs": 90739,
+      "endMs": 95188,
+      "text": "Copy the report gives plain text with every source and limitation"
+    },
+    {
+      "startMs": 95188,
+      "endMs": 95667,
+      "text": "stated."
+    },
+    {
+      "startMs": 96547,
+      "endMs": 97976,
+      "text": "How it is built:"
+    },
+    {
+      "startMs": 97976,
+      "endMs": 101726,
+      "text": "a static React and TypeScript app on Vite."
+    },
+    {
+      "startMs": 101726,
+      "endMs": 107798,
+      "text": "The solver, series heat resistance plus the monthly Glaser method of"
+    },
+    {
+      "startMs": 107798,
+      "endMs": 111370,
+      "text": "ISO 13788, runs entirely in the browser."
+    },
+    {
+      "startMs": 111370,
+      "endMs": 115656,
+      "text": "No backend, no account, no keys, nothing stored."
+    },
+    {
+      "startMs": 115656,
+      "endMs": 119227,
+      "text": "It is a screening flag, not an approval."
+    },
+    {
+      "startMs": 119980,
+      "endMs": 120637,
+      "text": "The proof:"
+    },
+    {
+      "startMs": 120637,
+      "endMs": 125042,
+      "text": "137 unit tests pass, including a reproduction of a published worked"
+    },
+    {
+      "startMs": 125042,
+      "endMs": 126028,
+      "text": "Glaser example."
+    },
+    {
+      "startMs": 126028,
+      "endMs": 130367,
+      "text": "17 materials sit in the picker, each with its own published source"
+    },
+    {
+      "startMs": 130367,
+      "endMs": 133852,
+      "text": "beside it, and the method names its limits on screen."
+    },
+    {
+      "startMs": 134613,
+      "endMs": 137011,
+      "text": "Try it live, free, with no sign-up:"
+    },
+    {
+      "startMs": 137011,
+      "endMs": 139546,
+      "text": "stem-for-tomorrow dot vercel dot app."
+    },
+    {
+      "startMs": 139546,
+      "endMs": 141327,
+      "text": "Read the source on GitHub."
+    },
+    {
+      "startMs": 141327,
+      "endMs": 145917,
+      "text": "AI coding agents helped build it, disclosed in the Acknowledgments."
+    }
+  ]
+}

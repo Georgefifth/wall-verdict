@@ -1,0 +1,61 @@
+[
+  {
+    "id": "hook",
+    "kind": "slide",
+    "vo": "Look at this wall. Water got in where nobody could see it, and growth followed. Insulate a solid wall from the inside, and the same thing can happen quietly behind your plasterboard, with nothing on the surface to warn you. That is the question Wall Verdict answers.",
+    "audioDuration": 15.672,
+    "voice": "qwen3-tts-flash:Ethan",
+    "ttsProvider": "alibaba"
+  },
+  {
+    "id": "check",
+    "kind": "live",
+    "segment": "check",
+    "vo": "Wall Verdict answers that in a browser, free, with nothing to install. The page opens on an example wall already loaded: solid brick, internal insulation, plasterboard, a warm room. One click on check this wall, month by month, and the answer is a sentence: which month the wall starts to condense, where the water forms, how much is trapped, and whether it dries out again.",
+    "audioDuration": 24.456,
+    "voice": "qwen3-tts-flash:Ethan",
+    "ttsProvider": "alibaba"
+  },
+  {
+    "id": "weather",
+    "kind": "live",
+    "segment": "weather",
+    "vo": "Now make it yours. Edit weather opens the twelve monthly fields, and focus lands on January's outdoor temperature. Type minus five and check again: the year re-solves in the browser, instantly, with zero network requests, and the tag flips to custom climate. Show worked equations prints every figure with its formula and this wall's own values substituted, from the coldest month to each layer's moisture resistance.",
+    "audioDuration": 25.248,
+    "voice": "qwen3-tts-flash:Ethan",
+    "ttsProvider": "alibaba"
+  },
+  {
+    "id": "compare",
+    "kind": "live",
+    "segment": "compare",
+    "vo": "Same wall, insulation outside: one click puts both build-ups side by side on the same weather. The inside-insulated wall traps water against the brick; the outside-insulated wall stays dry, and the un-insulated baseline shows where you started. Every column prints water trapped, what is left at year end, the U-value and the mould screen. Copy the report gives plain text with every source and limitation stated.",
+    "audioDuration": 27.72,
+    "voice": "qwen3-tts-flash:Ethan",
+    "ttsProvider": "alibaba"
+  },
+  {
+    "id": "arch",
+    "kind": "slide",
+    "vo": "How it is built: a static React and TypeScript app on Vite. The solver, series heat resistance plus the monthly Glaser method of ISO 13788, runs entirely in the browser. No backend, no account, no keys, nothing stored. It is a screening flag, not an approval.",
+    "audioDuration": 22.68,
+    "voice": "qwen3-tts-flash:Ethan",
+    "ttsProvider": "alibaba"
+  },
+  {
+    "id": "proof",
+    "kind": "slide",
+    "vo": "The proof: 137 unit tests pass, including a reproduction of a published worked Glaser example. 17 materials sit in the picker, each with its own published source beside it, and the method names its limits on screen.",
+    "audioDuration": 13.872,
+    "voice": "qwen3-tts-flash:Ethan",
+    "ttsProvider": "alibaba"
+  },
+  {
+    "id": "close",
+    "kind": "slide",
+    "vo": "Try it live, free, with no sign-up: stem-for-tomorrow dot vercel dot app. Read the source on GitHub. AI coding agents helped build it, disclosed in the Acknowledgments.",
+    "audioDuration": 11.304,
+    "voice": "qwen3-tts-flash:Ethan",
+    "ttsProvider": "alibaba"
+  }
+]

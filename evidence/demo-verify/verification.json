@@ -1,0 +1,166 @@
+{
+  "ok": true,
+  "attempt": 1,
+  "maxAttempts": 2,
+  "exhaustedRetries": false,
+  "video": "/home/yap/Hack/stem-for-tomorrow/submission/assets/demo.mp4",
+  "durationSec": 146.3,
+  "sizeBytes": 25887765,
+  "bitRate": 1415598,
+  "videoStream": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1"
+  },
+  "audioStream": {
+    "codec": "aac"
+  },
+  "decodeClean": true,
+  "decodeErrors": null,
+  "loudness": {
+    "integratedLufs": -16.03,
+    "truePeakDbTp": -1.27,
+    "lra": 6.5
+  },
+  "silenceFinal": {
+    "count": 0,
+    "maxSec": 0,
+    "gaps": []
+  },
+  "silenceVoiceOnly": {
+    "count": 7,
+    "maxSec": 1.025,
+    "gaps": [
+      {
+        "startSec": 15.811,
+        "endSec": 16.836,
+        "durationSec": 1.025
+      },
+      {
+        "startSec": 41.14,
+        "endSec": 42.033,
+        "durationSec": 0.893
+      },
+      {
+        "startSec": 67.13,
+        "endSec": 68.03,
+        "durationSec": 0.9
+      },
+      {
+        "startSec": 84.179,
+        "endSec": 84.988,
+        "durationSec": 0.809
+      },
+      {
+        "startSec": 95.607,
+        "endSec": 96.63,
+        "durationSec": 1.023
+      },
+      {
+        "startSec": 119.177,
+        "endSec": 120.074,
+        "durationSec": 0.896
+      },
+      {
+        "startSec": 133.793,
+        "endSec": 134.694,
+        "durationSec": 0.901
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "streams_and_resolution",
+      "status": "PASS",
+      "observed": "1920x1080, dur=146.3s",
+      "threshold": "video+audio, width>=1280, dur>1s"
+    },
+    {
+      "name": "decode_clean",
+      "status": "PASS",
+      "observed": "clean",
+      "threshold": "0 decode errors"
+    },
+    {
+      "name": "voice_silence_gap",
+      "status": "PASS",
+      "observed": "1.025s (7 gaps)",
+      "threshold": "PASS<=1.5s, hard FAIL>3.0s"
+    },
+    {
+      "name": "loudness_lufs",
+      "status": "PASS",
+      "observed": "-16.03 LUFS, peak -1.27 dBTP",
+      "threshold": "target -16 +-2.5 LUFS, peak <=0 dBTP"
+    },
+    {
+      "name": "product_first_entry",
+      "status": "PASS",
+      "observed": "16.57s",
+      "threshold": "<= 45.0s before live UI"
+    },
+    {
+      "name": "live_product_ratio",
+      "status": "PASS",
+      "observed": "55.1%",
+      "threshold": ">= 50% target (FAIL < 42%)"
+    },
+    {
+      "name": "narration_wpm",
+      "status": "PASS",
+      "observed": "150.7 WPM",
+      "threshold": "target 135-175 WPM (FAIL <115 or >195)"
+    },
+    {
+      "name": "spotlight_bounds",
+      "status": "PASS",
+      "observed": "all in bounds",
+      "threshold": "all rects within [0..100]%"
+    },
+    {
+      "name": "srt_sidecar",
+      "status": "PASS",
+      "observed": "46 cues",
+      "threshold": ">= 1 subtitle cue"
+    }
+  ],
+  "failedCount": 0,
+  "warnCount": 0,
+  "contactSheet24": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/contact-24.jpg",
+  "contactSheet": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/contact.jpg",
+  "frames": [
+    {
+      "timeSec": 3.05,
+      "file": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/frames/f01-3.0s.png"
+    },
+    {
+      "timeSec": 15.24,
+      "file": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/frames/f02-15.2s.png"
+    },
+    {
+      "timeSec": 39.62,
+      "file": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/frames/f03-39.6s.png"
+    },
+    {
+      "timeSec": 57.91,
+      "file": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/frames/f04-57.9s.png"
+    },
+    {
+      "timeSec": 82.29,
+      "file": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/frames/f05-82.3s.png"
+    },
+    {
+      "timeSec": 112.77,
+      "file": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/frames/f06-112.8s.png"
+    },
+    {
+      "timeSec": 124.96,
+      "file": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/frames/f07-125.0s.png"
+    },
+    {
+      "timeSec": 143.25,
+      "file": "/home/yap/Hack/stem-for-tomorrow/evidence/demo-verify/frames/f08-143.3s.png"
+    }
+  ]
+}

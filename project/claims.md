@@ -23,5 +23,6 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | The worked-equations panel prints substituted R = d/λ, R total, U, fRsi, Tsi from the named coldest month and per-layer sd = μ·d at the worst condensation month. | `npm run test -- src/lib/equations.test.ts` | cmd |
 | The condensation gauge is one linear scale with printed endpoints and the limit tick at zero. | `npm run test -- src/lib/gauge.test.ts` | cmd |
 | 137 unit tests (Vitest) pass. | `npx vitest run` | cmd |
+| The app runs entirely in the browser: zero external network requests at runtime, zero stored keys, and every solve works offline. | `evidence/premortem.md` | file |
 | The app is live at https://stem-for-tomorrow.vercel.app | `https://stem-for-tomorrow.vercel.app` | url |
 | AI coding agents (models include qwen3.8-max and GLM-5.4) assisted the build via the Qoder CLI. | `STATE.md` | file |
