@@ -1,0 +1,40 @@
+{
+  "zoom200": {
+    "landing": {
+      "sw": 683,
+      "iw": 683,
+      "overflow": false,
+      "primaryY": 0
+    },
+    "result": {
+      "sw": 683,
+      "iw": 683,
+      "overflow": false,
+      "verdictTop": 211,
+      "limitationVisible": false,
+      "stripBottom": 721,
+      "ih": 313
+    }
+  },
+  "w360": {
+    "landing": {
+      "sw": 360,
+      "iw": 360,
+      "overflow": false,
+      "primaryY": 0
+    },
+    "result": {
+      "sw": 360,
+      "iw": 360,
+      "overflow": false,
+      "verdictTop": 334,
+      "limitationVisible": true,
+      "stripBottom": 1023,
+      "ih": 740
+    }
+  },
+  "slow network": {
+    "textAt1_5s": "",
+    "h1AfterMs": 5523
+  }
+}

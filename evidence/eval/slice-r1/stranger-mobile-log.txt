@@ -1,0 +1,22 @@
+0.2s load event; title="Wall Verdict — Will your wall get wet inside?"
+5.3s h1: Will your wall get wet inside?
+5.3s primary button count=1 visible=true
+5.3s primary button box y=704 h=44 foldH=760
+35.4s verdict visible 30073 ms after click
+35.9s spinner-like elements after solve: 0
+35.9s scrollY after click: 1510
+
+ERRORS: []
+
+REQUESTS:
+51ms document https://stem-for-tomorrow.vercel.app/
+126ms script https://stem-for-tomorrow.vercel.app/assets/index-CxSn_Qw-.js
+126ms stylesheet https://stem-for-tomorrow.vercel.app/assets/index-Bd5cyTPV.css
+205ms font https://stem-for-tomorrow.vercel.app/assets/fraunces-latin-600-normal-BFCDtZfi.woff2
+205ms font https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-400-normal-8Rpg0ruU.woff2
+205ms font https://stem-for-tomorrow.vercel.app/assets/spline-sans-mono-latin-400-normal-mUpA6Mve.woff2
+205ms font https://stem-for-tomorrow.vercel.app/assets/fraunces-latin-700-normal-CEOla-zY.woff2
+205ms font https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-600-normal-Fru-LXNs.woff2
+205ms font https://stem-for-tomorrow.vercel.app/assets/spline-sans-mono-latin-500-normal-Cy_wwipl.woff2
+205ms font https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-700-normal-BqJmxWdE.woff2
+5371ms font https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-ext-400-normal-mk90oQqJ.woff2

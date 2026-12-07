@@ -1,0 +1,83 @@
+{
+  "pickerFit": [
+    {
+      "text": "Solid brick — Wienerberger",
+      "textPx": 196,
+      "boxPx": 267,
+      "arrowPx": 28,
+      "fits": true
+    },
+    {
+      "text": "Wood-fibre board — STEICOinternal",
+      "textPx": 260,
+      "boxPx": 267,
+      "arrowPx": 28,
+      "fits": false
+    },
+    {
+      "text": "Gypsum plasterboard — Rigips",
+      "textPx": 222,
+      "boxPx": 267,
+      "arrowPx": 28,
+      "fits": true
+    }
+  ],
+  "sourceLinks": [
+    {
+      "text": "Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted)",
+      "clientW": 119,
+      "scrollW": 486,
+      "truncated": true,
+      "aria": "Source for Solid brick — Wienerberger: Wienerberger Sandown "
+    },
+    {
+      "text": "STEICOinternal, manufacturer technical specifications",
+      "clientW": 119,
+      "scrollW": 335,
+      "truncated": true,
+      "aria": "Source for Wood-fibre board — STEICOinternal: STEICOinternal"
+    },
+    {
+      "text": "Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4",
+      "clientW": 119,
+      "scrollW": 412,
+      "truncated": true,
+      "aria": "Source for Gypsum plasterboard — Rigips: Rigips Die Leichte "
+    },
+    {
+      "text": "Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted)",
+      "clientW": 0,
+      "scrollW": 0,
+      "truncated": false,
+      "aria": "Source for Solid brick — Wienerberger: Wienerberger Sandown "
+    },
+    {
+      "text": "STEICOinternal, manufacturer technical specifications",
+      "clientW": 0,
+      "scrollW": 0,
+      "truncated": false,
+      "aria": "Source for Wood-fibre board — STEICOinternal: STEICOinternal"
+    },
+    {
+      "text": "Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4",
+      "clientW": 0,
+      "scrollW": 0,
+      "truncated": false,
+      "aria": "Source for Gypsum plasterboard — Rigips: Rigips Die Leichte "
+    }
+  ],
+  "formButtons": [],
+  "changeLayersFocus": {
+    "tag": "SELECT",
+    "cls": "layer-select",
+    "aria": "Material for layer 1, outside to inside",
+    "name": null
+  },
+  "smallFail": {
+    "subline": "No month condenses; the closest the wall came was 12 Pa below the condensation threshold. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 18.9 °C).",
+    "flag": "0 g/m² formed (0.000 mm)",
+    "pillLeft": 20,
+    "pillCentre": 29.4,
+    "tick": 20
+  }
+}

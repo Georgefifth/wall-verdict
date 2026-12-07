@@ -1,0 +1,209 @@
+{
+  "url": "https://stem-for-tomorrow.vercel.app",
+  "at": "2026-12-07T18:22:42.400Z",
+  "viewports": {
+    "desktop": {
+      "loadMs": 2232,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Wall Verdict — Will your wall get wet inside?",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "totalChars": 4377,
+      "small12Share": 0,
+      "small14Share": 0.4089559058716016,
+      "monoShare": 0.10737948366461046,
+      "lowContrastShare": 0.0054832076764907475,
+      "upperShare": 0.053943125183230724,
+      "families": [
+        [
+          "Public Sans",
+          3831
+        ],
+        [
+          "Spline Sans Mono",
+          470
+        ],
+        [
+          "Fraunces",
+          76
+        ]
+      ],
+      "jargonCount": 3,
+      "jargonSamples": [
+        "Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quot",
+        "R1_M10 Research Summary (gov.uk)",
+        "https://dam-assets.apps.travisperkins.group/K2BwG/wienerberg"
+      ],
+      "worstContrast": [
+        {
+          "text": "example data",
+          "ratio": 4.48,
+          "size": 12
+        },
+        {
+          "text": "example data",
+          "ratio": 4.48,
+          "size": 12
+        }
+      ],
+      "interactiveCount": 34,
+      "smallTargets": 7,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 270,
+      "controlsTotal": 24,
+      "controlsInFold": 24
+    },
+    "laptop": {
+      "loadMs": 2197,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Wall Verdict — Will your wall get wet inside?",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1366,
+      "totalChars": 4377,
+      "small12Share": 0,
+      "small14Share": 0.4089559058716016,
+      "monoShare": 0.10737948366461046,
+      "lowContrastShare": 0.0054832076764907475,
+      "upperShare": 0.053943125183230724,
+      "families": [
+        [
+          "Public Sans",
+          3831
+        ],
+        [
+          "Spline Sans Mono",
+          470
+        ],
+        [
+          "Fraunces",
+          76
+        ]
+      ],
+      "jargonCount": 3,
+      "jargonSamples": [
+        "Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quot",
+        "R1_M10 Research Summary (gov.uk)",
+        "https://dam-assets.apps.travisperkins.group/K2BwG/wienerberg"
+      ],
+      "worstContrast": [
+        {
+          "text": "example data",
+          "ratio": 4.48,
+          "size": 12
+        },
+        {
+          "text": "example data",
+          "ratio": 4.48,
+          "size": 12
+        }
+      ],
+      "interactiveCount": 34,
+      "smallTargets": 7,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 144,
+      "controlsTotal": 24,
+      "controlsInFold": 24
+    },
+    "mobile": {
+      "loadMs": 2181,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Wall Verdict — Will your wall get wet inside?",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "totalChars": 6171,
+      "small12Share": 0,
+      "small14Share": 0.5394587587100956,
+      "monoShare": 0.14940852374007454,
+      "lowContrastShare": 0.003889158969372873,
+      "upperShare": 0.04880581516095535,
+      "families": [
+        [
+          "Public Sans",
+          5173
+        ],
+        [
+          "Spline Sans Mono",
+          922
+        ],
+        [
+          "Fraunces",
+          76
+        ]
+      ],
+      "jargonCount": 4,
+      "jargonSamples": [
+        "https://dam-assets.apps.travisperkins.group/K2BwG/wienerberg",
+        "Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quot",
+        "R1_M10 Research Summary (gov.uk)",
+        "https://dam-assets.apps.travisperkins.group/K2BwG/wienerberg"
+      ],
+      "worstContrast": [
+        {
+          "text": "example data",
+          "ratio": 4.48,
+          "size": 12
+        },
+        {
+          "text": "example data",
+          "ratio": 4.48,
+          "size": 12
+        }
+      ],
+      "interactiveCount": 34,
+      "smallTargets": 2,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 83,
+      "controlsTotal": 24,
+      "controlsInFold": 4
+    }
+  },
+  "findings": [
+    {
+      "sev": "WARN",
+      "code": "small-text",
+      "msg": "desktop: 41% of text is under 14px"
+    },
+    {
+      "sev": "WARN",
+      "code": "jargon-ui",
+      "msg": "desktop: identifier-style labels such as \"Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quot\""
+    },
+    {
+      "sev": "WARN",
+      "code": "wall-of-text",
+      "msg": "desktop: 270 words above the fold"
+    },
+    {
+      "sev": "WARN",
+      "code": "small-text",
+      "msg": "laptop: 41% of text is under 14px"
+    },
+    {
+      "sev": "WARN",
+      "code": "jargon-ui",
+      "msg": "laptop: identifier-style labels such as \"Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quot\""
+    },
+    {
+      "sev": "WARN",
+      "code": "small-text",
+      "msg": "mobile: 54% of text is under 14px"
+    },
+    {
+      "sev": "WARN",
+      "code": "jargon-ui",
+      "msg": "mobile: identifier-style labels such as \"https://dam-assets.apps.travisperkins.group/K2BwG/wienerberg\""
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+Wall Verdict
+
+Will your wall get wet inside?
+
+See which month an insulated wall starts to condense, where the water forms, and whether it dries out again — checked month by month, free, with nothing to install.
+
+Your wall, outside to inside
+
+An example wall is already loaded — nothing to fill in. Every number below is editable.
+
+What are you comparing?
+Outside
+Room
+275 mm
+50 mm
+12.5 mm
+gets wet here — January
+Room air (°C)
+Room moisture (% RH)
+Outside weather example data
+UK · London (Heathrow)
+UK · Edinburgh (Turnhouse)
+Solid brick — Wienerberger Sandown Class B
+Aircrete block — H+H Celcon High Strength
+Rigid foam insulation board (PIR) — Ediltec POLIISO EXTRA
+Wood-fibre insulation board, for internal walls — STEICOinternal
+Blown mineral wool, cavity fill — Knauf Supafil Cavity Wall 034
+Blown cellulose insulation — Warmcel
+Rigid foam insulation board (EPS) — Jablite EPS 70
+Rigid foam insulation board (XPS) — JACKODUR KF 300 Standard
+Calcium silicate insulation board — Clima Redboard basic
+Hemp and jute insulation mat — THERMO HEMP COMBI JUTE
+Expanded cork insulation board — Amorim
+Wood-fibre insulation board, rigid — STEICOtherm dry
+Gypsum plasterboard — Rigips Die Leichte 25
+OSB sheathing board — EGGER OSB 3 E0 CE ELS
+Gypsum fibreboard — fermacell
+Lime plaster — Baumit Klima RK 70 N
+Cement-lime render, exterior topcoat — Baumit SEP
+mm
+Solid brick — Wienerberger Sandown Class B
+Aircrete block — H+H Celcon High Strength
+Rigid foam insulation board (PIR) — Ediltec POLIISO EXTRA
+Wood-fibre insulation board, for internal walls — STEICOinternal
+Blown mineral wool, cavity fill — Knauf Supafil Cavity Wall 034
+Blown cellulose insulation — Warmcel
+Rigid foam insulation board (EPS) — Jablite EPS 70
+Rigid foam insulation board (XPS) — JACKODUR KF 300 Standard
+Calcium silicate insulation board — Clima Redboard basic
+Hemp and jute insulation mat — THERMO HEMP COMBI JUTE
+Expanded cork insulation board — Amorim
+Wood-fibre insulation board, rigid — STEICOtherm dry
+Gypsum plasterboard — Rigips Die Leichte 25
+OSB sheathing board — EGGER OSB 3 E0 CE ELS
+Gypsum fibreboard — fermacell
+Lime plaster — Baumit Klima RK 70 N
+Cement-lime render, exterior topcoat — Baumit SEP
+mm
+Solid brick — Wienerberger Sandown Class B
+Aircrete block — H+H Celcon High Strength
+Rigid foam insulation board (PIR) — Ediltec POLIISO EXTRA
+Wood-fibre insulation board, for internal walls — STEICOinternal
+Blown mineral wool, cavity fill — Knauf Supafil Cavity Wall 034
+Blown cellulose insulation — Warmcel
+Rigid foam insulation board (EPS) — Jablite EPS 70
+Rigid foam insulation board (XPS) — JACKODUR KF 300 Standard
+Calcium silicate insulation board — Clima Redboard basic
+Hemp and jute insulation mat — THERMO HEMP COMBI JUTE
+Expanded cork insulation board — Amorim
+Wood-fibre insulation board, rigid — STEICOtherm dry
+Gypsum plasterboard — Rigips Die Leichte 25
+OSB sheathing board — EGGER OSB 3 E0 CE ELS
+Gypsum fibreboard — fermacell
+Lime plaster — Baumit Klima RK 70 N
+Cement-lime render, exterior topcoat — Baumit SEP
+mm
+Where these numbers come from
+Same wall, insulation outside
+Change these layers
+Add a layer
+Load the example wall
+
+November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.
+
+Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).
+
+What this check can and cannot tell you: One-dimensional steady state solved per month; no moisture storage, no rain, not a WUFI result.
+
+What this means for you: move the insulation to the outside face, or choose a more vapour-open insulation board — then run the check again and compare.
+
+Jan
+Worst
+Wet
++377.6 g/m²
+Feb
+Wet
++353.1 g/m²
+Mar
+Wet
++188.8 g/m²
+Nov
+Wet
++132.8 g/m²
+Dec
+Wet
++295.5 g/m²
+Apr
+Drying
+−7.7 g/m²
+May
+Drying
+−433.2 g/m²
+Jun
+Drying
+−804.5 g/m²
+Jul
+Drying
+−102.4 g/m²
+Aug
+Dry
+0 g/m²
+Sep
+Dry
+0 g/m²
+Oct
+Dry
+0 g/m²
+
+Showing January (the worst month): temperature and vapour pressure through the wall, against what the air could hold. The hatched zone is where water forms.
+
+5°C
+10°C
+15°C
+20°C
+0
+1000
+2000
+Pa
+Temperature
+Water the air is holding
+Water the air could hold
+0
+275
+325
+338
+Depth through the wall, outside to room (mm)
+1 · Condensation, month by month
+Fail
+1347.8 g/m² formed (1.348 mm)
+
+Limit: 0 g/m² formed over the year · water forms in January, February, March, November, December
+
+Checked with the monthly Glaser method of BS EN ISO 13788: water forms wherever the vapour pressure in the wall passes the saturation pressure at a layer boundary. Total sd of this wall: 3.13 m of air.
+
+2 · Drying capacity over the year
+Pass
+0 g/m² left (can dry 4414.7 g/m²)
+
+Limit: 0 g/m² left at the end of the annual cycle · everything that formed evaporates again before the cycle restarts
+
+The annual cycle runs twelve months from the first dry month, per the monthly Glaser method; peak stored water this year: 1347.8 g/m².
+
+3 · Risk of black mould on the inside surface
+Pass
+fRsi 0.932
+
+Limit: fRsi ≥ 0.75 · fRsi — how close the inside surface is to room temperature
+
+Tsi 19.0 °C
+
+Limit: Tsi ≥ 15 °C · inside surface temperature in the coldest month
+
+Thresholds quoted from the UK government research summary “Research into resistance to moisture in buildings” (R1_M10, Open Government Licence): assets.publishing.service.gov.uk R1_M10_Research_Summary.pdf. Fixed guidance thresholds, not a humidity-dependent mould prediction.
+
+4 · Heat leaking through the wall (U-value)
+
+U = 0.521 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.
+
+Compare a second build-up
+Where these numbers come from
+Sources and method
+The method
+
+Wall Verdict screens your build-up with the monthly Glaser method of BS EN ISO 13788: heat conduction and vapour diffusion through the layers, solved once per month against a published climate of monthly means. It is a screening flag, not a WUFI result and not a building-control approval. Public worked-method reference: Physibel, “Introduction to the Glaser method” (B19) — https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf
+
+Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quoted from the UK government research summary R1_M10 under the Open Government Licence: R1_M10 Research Summary (gov.uk) — https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf
+
+Outside weather: UK · London (Heathrow) — example data Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year. Source: BRE IP 2/05 — https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf
+
+Every material number used on this page
+
+Only materials with a published source are offered in the picker — anything we cannot cite is left out rather than approximated. Published design values disagree between tools for the same named material, so every row prints its own source. If a link does not open, the URL is printed here beside it.
+
+Material	λ W/m·K	μ	Where this number came from
+Solid brick — Wienerberger Sandown Class B	0.72	10	Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted)
+https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Dry brick-unit conductivity, not a measured whole-wall value. The sheet gives tabulated μ 5/10; this row uses 10, the higher endpoint. Mortar, moisture and historic brickwork can differ.
+
+Internal wood-fibre board — STEICOinternal	0.038	5	STEICOinternal, manufacturer technical specifications
+https://www.steico.com/uk/products/insulation/internal-wall-insulation/render-boards-for-internal-insulation/steicointernal
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Declared λD for the 160 kg/m³ internal insulation board, not solid timber. Intended for internal masonry insulation with a compatible finish. Moisture storage and capillary transport are not represented by the fixed μ.
+
+Gypsum plasterboard — Rigips Die Leichte 25	0.25	10	Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4
+https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-mr-plasterboard.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Paper-faced, moisture-resistant H2 board supplied at 25 mm. Uses dry μ 10; wet μ is 4. The sheet lists sd 0.25 m dry and 0.10 m wet at 25 mm. Other thicknesses in a model are equivalent layers, not a claimed product size.
+Your report
+Copy the report
+
+Wall Verdict — monthly wall screening report
+Room: 20 °C, 60 % RH. Outside: UK · London (Heathrow).
+Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year.
+Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf
+Method: monthly Glaser diffusion calculation (BS EN ISO 13788, section 6 method); not certified conformity or building-control approval.
+Public worked-method reference: https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf
+Heat flow: ISO 6946 series calculation, U = 1 / (0.13 + Σ(d/λ) + 0.04); d in metres.
+Surface screening limits: fRsi ≥ 0.75 and Tsi ≥ 15 °C (fixed guidance thresholds, not a humidity-dependent mould prediction).
+Threshold source: government Research into resistance to moisture in buildings, R1_M10 Research Summary: https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf
+Water amounts: g/m²; 1000 g/m² = 1 mm water. Vapour permeability of air: 2 × 10⁻¹⁰ kg/(m·s·Pa).
+Annual cycle starts at the first condensing month following a dry month, from dry interfaces. Potential drying assumes wet condensation planes; actual evaporation is limited by stored condensate.
+One-dimensional steady state solved per month; no moisture storage, no rain, not a WUFI result.
+Also excludes air leakage, capillary transport, junctions, built-in moisture and changing material properties. Product facings/membranes are not implicit. Confirm the actual assembly with a qualified professional.
+
+Example wall — brick, insulated inside
+January, February, March, November, December: water forms between Solid brick — Wienerberger Sandown Class B and Internal wood-fibre board — STEICOinternal; it dries within the annual cycle.
+Layers, outside → room:
+1. Solid brick — Wienerberger Sandown Class B, 275 mm; λ 0.72 W/(m·K); μ 10; sd 2.750 m. Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted): https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Dry brick-unit conductivity, not a measured whole-wall value. The sheet gives tabulated μ 5/10; this row uses 10, the higher endpoint. Mortar, moisture and historic brickwork can differ.
+2. Internal wood-fibre board — STEICOinternal, 50 mm; λ 0.038 W/(m·K); μ 5; sd 0.250 m. STEICOinternal, manufacturer technical specifications: https://www.steico.com/uk/products/insulation/internal-wall-insulation/render-boards-for-internal-insulation/steicointernal
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Declared λD for the 160 kg/m³ internal insulation board, not solid timber. Intended for internal masonry insulation with a compatible finish. Moisture storage and capillary transport are not represented by the fixed μ.
+3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm; λ 0.25 W/(m·K); μ 10; sd 0.125 m. Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4: https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-mr-plasterboard.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Paper-faced, moisture-resistant H2 board supplied at 25 mm. Uses dry μ 10; wet μ is 4. The sheet lists sd 0.25 m dry and 0.10 m wet at 25 mm. Other thicknesses in a model are equivalent layers, not a claimed product size.
+U-value: 0.521 W/m²K (ISO 6946 series calculation; no regulatory pass/fail).
+Condensation: 1347.8 g/m² (1.348 mm), limit 0 g/m², FAIL.
+Potential drying: 4414.7 g/m² (4.415 mm).
+Retained at cycle end: 0 g/m², limit 0 g/m², PASS. Peak stored: 1347.8 g/m². Cycle begins November.
+Surface: fRsi 0.932 against ≥ 0.75; coldest Tsi 19.0 °C against ≥ 15 °C; PASS.
+Month | formed g/m² | evaporated g/m² | retained g/m² | condensing boundary
+January | 377.6 | 0 | 805.9 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+February | 353.1 | 0 | 1159.1 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+March | 188.8 | 0 | 1347.8 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+April | 0 | 7.7 | 1340.2 | None
+May | 0 | 433.2 | 906.9 | None
+June | 0 | 804.5 | 102.4 | None
+July | 0 | 102.4 | 0 | None
+August | 0 | 0 | 0 | None
+September | 0 | 0 | 0 | None
+October | 0 | 0 | 0 | None
+November | 132.8 | 0 | 132.8 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+December | 295.5 | 0 | 428.3 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+
+Wall Verdict — a monthly screening tool, not a professional sign-off. Confirm the actual assembly with a qualified professional.
+
+Check this wall, month by month

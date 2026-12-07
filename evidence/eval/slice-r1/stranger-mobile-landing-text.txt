@@ -1,0 +1,118 @@
+Wall Verdict
+
+Will your wall get wet inside?
+
+See which month an insulated wall starts to condense, where the water forms, and whether it dries out again — checked month by month, free, with nothing to install.
+
+Your wall, outside to inside
+
+An example wall is already loaded — nothing to fill in. Every number below is editable.
+
+What are you comparing?
+Outside
+Room
+275 mm
+50 mm
+12.5 mm
+Room air (°C)
+Room moisture (% RH)
+Outside weather example data
+UK · London (Heathrow)
+UK · Edinburgh (Turnhouse)
+Solid brick — Wienerberger Sandown Class B
+Aircrete block — H+H Celcon High Strength
+Rigid foam insulation board (PIR) — Ediltec POLIISO EXTRA
+Wood-fibre insulation board, for internal walls — STEICOinternal
+Blown mineral wool, cavity fill — Knauf Supafil Cavity Wall 034
+Blown cellulose insulation — Warmcel
+Rigid foam insulation board (EPS) — Jablite EPS 70
+Rigid foam insulation board (XPS) — JACKODUR KF 300 Standard
+Calcium silicate insulation board — Clima Redboard basic
+Hemp and jute insulation mat — THERMO HEMP COMBI JUTE
+Expanded cork insulation board — Amorim
+Wood-fibre insulation board, rigid — STEICOtherm dry
+Gypsum plasterboard — Rigips Die Leichte 25
+OSB sheathing board — EGGER OSB 3 E0 CE ELS
+Gypsum fibreboard — fermacell
+Lime plaster — Baumit Klima RK 70 N
+Cement-lime render, exterior topcoat — Baumit SEP
+mm
+Solid brick — Wienerberger Sandown Class B
+Aircrete block — H+H Celcon High Strength
+Rigid foam insulation board (PIR) — Ediltec POLIISO EXTRA
+Wood-fibre insulation board, for internal walls — STEICOinternal
+Blown mineral wool, cavity fill — Knauf Supafil Cavity Wall 034
+Blown cellulose insulation — Warmcel
+Rigid foam insulation board (EPS) — Jablite EPS 70
+Rigid foam insulation board (XPS) — JACKODUR KF 300 Standard
+Calcium silicate insulation board — Clima Redboard basic
+Hemp and jute insulation mat — THERMO HEMP COMBI JUTE
+Expanded cork insulation board — Amorim
+Wood-fibre insulation board, rigid — STEICOtherm dry
+Gypsum plasterboard — Rigips Die Leichte 25
+OSB sheathing board — EGGER OSB 3 E0 CE ELS
+Gypsum fibreboard — fermacell
+Lime plaster — Baumit Klima RK 70 N
+Cement-lime render, exterior topcoat — Baumit SEP
+mm
+Solid brick — Wienerberger Sandown Class B
+Aircrete block — H+H Celcon High Strength
+Rigid foam insulation board (PIR) — Ediltec POLIISO EXTRA
+Wood-fibre insulation board, for internal walls — STEICOinternal
+Blown mineral wool, cavity fill — Knauf Supafil Cavity Wall 034
+Blown cellulose insulation — Warmcel
+Rigid foam insulation board (EPS) — Jablite EPS 70
+Rigid foam insulation board (XPS) — JACKODUR KF 300 Standard
+Calcium silicate insulation board — Clima Redboard basic
+Hemp and jute insulation mat — THERMO HEMP COMBI JUTE
+Expanded cork insulation board — Amorim
+Wood-fibre insulation board, rigid — STEICOtherm dry
+Gypsum plasterboard — Rigips Die Leichte 25
+OSB sheathing board — EGGER OSB 3 E0 CE ELS
+Gypsum fibreboard — fermacell
+Lime plaster — Baumit Klima RK 70 N
+Cement-lime render, exterior topcoat — Baumit SEP
+mm
+Where these numbers come from
+Same wall, insulation outside
+Change these layers
+Add a layer
+Load the example wall
+
+Your answer will appear here, month by month.
+
+Sources and method
+The method
+
+Wall Verdict screens your build-up with the monthly Glaser method of BS EN ISO 13788: heat conduction and vapour diffusion through the layers, solved once per month against a published climate of monthly means. It is a screening flag, not a WUFI result and not a building-control approval. Public worked-method reference: Physibel, “Introduction to the Glaser method” (B19) — https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf
+
+Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quoted from the UK government research summary R1_M10 under the Open Government Licence: R1_M10 Research Summary (gov.uk) — https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf
+
+Outside weather: UK · London (Heathrow) — example data Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year. Source: BRE IP 2/05 — https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf
+
+Every material number used on this page
+
+Only materials with a published source are offered in the picker — anything we cannot cite is left out rather than approximated. Published design values disagree between tools for the same named material, so every row prints its own source. If a link does not open, the URL is printed here beside it.
+
+Material	λ W/m·K	μ	Where this number came from
+Solid brick — Wienerberger Sandown Class B	0.72	10	Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted)
+https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Dry brick-unit conductivity, not a measured whole-wall value. The sheet gives tabulated μ 5/10; this row uses 10, the higher endpoint. Mortar, moisture and historic brickwork can differ.
+
+Internal wood-fibre board — STEICOinternal	0.038	5	STEICOinternal, manufacturer technical specifications
+https://www.steico.com/uk/products/insulation/internal-wall-insulation/render-boards-for-internal-insulation/steicointernal
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Declared λD for the 160 kg/m³ internal insulation board, not solid timber. Intended for internal masonry insulation with a compatible finish. Moisture storage and capillary transport are not represented by the fixed μ.
+
+Gypsum plasterboard — Rigips Die Leichte 25	0.25	10	Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4
+https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-mr-plasterboard.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Paper-faced, moisture-resistant H2 board supplied at 25 mm. Uses dry μ 10; wet μ is 4. The sheet lists sd 0.25 m dry and 0.10 m wet at 25 mm. Other thicknesses in a model are equivalent layers, not a claimed product size.
+Your report
+
+Run the check to generate your report text.
+
+Wall Verdict — a monthly screening tool, not a professional sign-off. Confirm the actual assembly with a qualified professional.
+
+Check this wall, month by month

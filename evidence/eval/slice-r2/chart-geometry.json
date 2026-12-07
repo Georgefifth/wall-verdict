@@ -1,0 +1,144 @@
+{
+  "polys": [
+    {
+      "tag": "polyline",
+      "cls": null,
+      "points": "46.00,181.83 779.33,160.17 912.67,48.34 946.00,42.67",
+      "x": 171,
+      "y": 480.66998291015625,
+      "w": 900,
+      "h": 139.1600341796875,
+      "stroke": "var(--chart-saturation)"
+    },
+    {
+      "tag": "polyline",
+      "cls": null,
+      "points": "46.00,253.45 779.33,208.23 912.67,52.47 946.00,46.55",
+      "x": 171,
+      "y": 484.54998779296875,
+      "w": 900,
+      "h": 206.9000244140625,
+      "stroke": "var(--chart-temp)"
+    },
+    {
+      "tag": "polyline",
+      "cls": null,
+      "points": "46.00,198.62 779.33,160.17 912.67,137.93 946.00,126.80",
+      "x": 171,
+      "y": 564.7999877929688,
+      "w": 900,
+      "h": 71.82000732421875,
+      "stroke": "var(--chart-vapour)"
+    },
+    {
+      "tag": "path",
+      "cls": null,
+      "x": 897.3333129882812,
+      "y": 600.1748657226562,
+      "w": 14,
+      "h": 14,
+      "stroke": null
+    }
+  ],
+  "cross": [
+    {
+      "a": null,
+      "b": null,
+      "k": 1,
+      "x": 779.33,
+      "y": 160.17
+    },
+    {
+      "a": null,
+      "b": null,
+      "k": 1,
+      "x": 827.33,
+      "y": 152.16
+    }
+  ],
+  "crossPx": [
+    {
+      "a": null,
+      "b": null,
+      "k": 1,
+      "x": 779.33,
+      "y": 160.17,
+      "px": 904.33,
+      "py": 598.17
+    },
+    {
+      "a": null,
+      "b": null,
+      "k": 1,
+      "x": 827.33,
+      "y": 152.16,
+      "px": 952.33,
+      "py": 590.16
+    }
+  ],
+  "markers": [
+    {
+      "tag": "pattern",
+      "cls": null,
+      "x": 0,
+      "w": 0,
+      "x1": null,
+      "x2": null
+    }
+  ],
+  "labels": [
+    "5°C",
+    "10°C",
+    "15°C",
+    "20°C",
+    "0",
+    "1000",
+    "2000",
+    "Pa",
+    "Temperature",
+    "Water the air is holding",
+    "Water the air could hold",
+    "0",
+    "275",
+    "325",
+    "338",
+    "Depth through the wall, outside to room (mm)"
+  ],
+  "rects": [
+    {
+      "w": 229.78,
+      "fill": "url(#sec-brick)",
+      "cls": null
+    },
+    {
+      "w": 229.78,
+      "fill": "none",
+      "cls": null
+    },
+    {
+      "w": 41.78,
+      "fill": "var(--layer-insulation)",
+      "cls": null
+    },
+    {
+      "w": 41.78,
+      "fill": "none",
+      "cls": null
+    },
+    {
+      "w": 10.44,
+      "fill": "var(--layer-board)",
+      "cls": null
+    },
+    {
+      "w": 10.44,
+      "fill": "none",
+      "cls": null
+    },
+    {
+      "w": 10,
+      "fill": "url(#sec-wet)",
+      "cls": null
+    }
+  ]
+}

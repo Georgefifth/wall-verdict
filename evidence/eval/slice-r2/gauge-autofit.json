@@ -1,0 +1,20 @@
+{
+  "C-woodfibre-60": {
+    "text": "3334.7 g/m² formed (3.335 mm) Limit: 0 g/m² formed · water forms in January, February, Mar",
+    "flagCentre": 82.8,
+    "flagLeft": 71.6,
+    "tick": 20
+  },
+  "example-rh76": {
+    "text": "4854.8 g/m² formed (4.855 mm) Limit: 0 g/m² formed · water forms in January, February, Mar",
+    "flagCentre": 82.8,
+    "flagLeft": 71.6,
+    "tick": 20
+  },
+  "example-rh80": {
+    "text": "5901.6 g/m² formed (5.902 mm) Limit: 0 g/m² formed · water forms in January, February, Mar",
+    "flagCentre": 82.8,
+    "flagLeft": 71.6,
+    "tick": 20
+  }
+}

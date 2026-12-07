@@ -1,0 +1,40 @@
+{
+  "zoom200": {
+    "landing": {
+      "sw": 683,
+      "iw": 683,
+      "overflow": false,
+      "primaryY": 0
+    },
+    "result": {
+      "sw": 683,
+      "iw": 683,
+      "overflow": false,
+      "verdictTop": 238,
+      "limitationVisible": false,
+      "stripBottom": 769,
+      "ih": 313
+    }
+  },
+  "w360": {
+    "landing": {
+      "sw": 360,
+      "iw": 360,
+      "overflow": false,
+      "primaryY": 0
+    },
+    "result": {
+      "sw": 360,
+      "iw": 360,
+      "overflow": false,
+      "verdictTop": 331,
+      "limitationVisible": false,
+      "stripBottom": 1080,
+      "ih": 740
+    }
+  },
+  "slow network": {
+    "textAt1_5s": "Wall Verdict — loading calculation sheet…",
+    "h1AfterMs": 5445
+  }
+}

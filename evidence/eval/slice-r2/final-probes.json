@@ -1,0 +1,39 @@
+{
+  "accumulating": {
+    "verdict": "October to April: water forms between the solid brick and the internal wood-fibre board, and it does not fully dry out over the year.",
+    "checks": [
+      "1 · Condensation, month by month Fail 3355.4 g/m² formed (3.355 mm) Limit: 0 g/m² formed · water forms in January, February, March, April, October, November, December Checked with the monthly Glaser m",
+      "2 · Dries out within the year Fail can dry 2265.6 g/m² Limit: can dry ≥ 3355.4 g/m² — everything that formed · 1089.8 g/m² is still stored in the wall when the cycle restarts The annual cycle runs twe",
+      "3 · Risk of black mould on the inside surface Pass fRsi 0.937 Limit: fRsi ≥ 0.75 · fRsi — how close the inside surface is to room temperature Tsi 19.0 °C Limit: Tsi ≥ 15 °C · inside surface temperatur",
+      "4 · Heat leaking through the wall (U-value) U = 0.485 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge th"
+    ],
+    "drawing": "Outside | Room | 215 mm | 60 mm | 12.5 mm | gets wet here — January"
+  },
+  "mobileDialog": {
+    "w": 390,
+    "h": 760,
+    "top": 0,
+    "closeLabel": "Close month detail",
+    "closeH": 44
+  },
+  "mobileUnnamed": [],
+  "mobileSmall": {
+    "12px .brand": 1,
+    "12px .field-label": 4,
+    "12px .[object": 18,
+    "13px .[object": 4,
+    "12px .example-tag": 2,
+    "12px .source-url": 6,
+    "12px .licence-note": 6,
+    "12px .material-note": 6,
+    "12px .m-name": 12,
+    "12px .m-worst": 1,
+    "12px .m-word": 12,
+    "12px .m-qty": 12,
+    "12px .gauge-flag": 4,
+    "12px .gauge-caption": 4,
+    "12px .gauge-limit": 4,
+    "12px .TH": 4
+  },
+  "cellOverflow": []
+}

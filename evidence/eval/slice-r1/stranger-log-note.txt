@@ -1,0 +1,13 @@
+Note on stranger-*-log.txt (written by the evaluator after the runs)
+
+The line "verdict visible 30073 ms after click" in stranger-mobile-log.txt is an artefact of the
+stranger script, not of the product: the script waited for a second "month by month" text node that
+does not exist on mobile and so hit Playwright's 30 s default wait. The same click was re-timed with
+stranger-laptop-log.txt ("verdict visible 72 ms after click") and with evaluation/scripts/slice-r1-case.mjs
+on both viewports (mobile-case-results.json: the verdict sentence and twelve month cells were read
+200-300 ms after the click, with the placeholder gone). The mobile Stranger result is therefore judged
+PASS on the screenshots stranger-mobile-01-after-click.png and the text captured in
+stranger-mobile-after-click-text.txt, not on that timer line.
+
+Similarly, the "E6 tab order orderOk=false" value in edge-results-2.json comes from a crude sort of
+focus positions by y then x; reading the sequence itself, focus follows the visual row order. Not filed.

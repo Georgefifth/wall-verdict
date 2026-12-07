@@ -1,0 +1,188 @@
+{
+  "cases": {
+    "example-1347": {
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).",
+      "gauges": [
+        {
+          "text": "1347.8 g/m² formed (1.348 mm)",
+          "limit": "Limit: 0 g/m² formed",
+          "pillLeft": 71.6,
+          "pillCentre": 82.8,
+          "pillRight": 94,
+          "tick": 20,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "can dry 4414.7 g/m²",
+          "limit": "Limit: can dry ≥ 1347.8 g/m² — everything that formed",
+          "pillLeft": 75.6,
+          "pillCentre": 83.3,
+          "pillRight": 90.9,
+          "tick": 27.8,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "fRsi 0.932",
+          "limit": "Limit: fRsi ≥ 0.75",
+          "pillLeft": 77.5,
+          "pillCentre": 82,
+          "pillRight": 86.4,
+          "tick": 50,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "Tsi 19.0 °C",
+          "limit": "Limit: Tsi ≥ 15 °C",
+          "pillLeft": 69.9,
+          "pillCentre": 74.7,
+          "pillRight": 79.5,
+          "tick": 41.7,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        }
+      ]
+    },
+    "PIR-65rh": {
+      "subline": "No month condenses; the closest the wall came was 246 Pa below the condensation threshold. Risk of black mould: clears both limits (fRsi 0.95, coldest inside surface 19.3 °C).",
+      "gauges": [
+        {
+          "text": "0 g/m² formed (0.000 mm)",
+          "limit": "Limit: 0 g/m² formed",
+          "pillLeft": 20,
+          "pillCentre": 29.4,
+          "pillRight": 38.9,
+          "tick": 20,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "can dry 0 g/m²",
+          "limit": "Limit: can dry ≥ 0 g/m² — everything that formed",
+          "pillLeft": 6,
+          "pillCentre": 11.9,
+          "pillRight": 17.8,
+          "tick": 4,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "fRsi 0.953",
+          "limit": "Limit: fRsi ≥ 0.75",
+          "pillLeft": 81.8,
+          "pillCentre": 86.2,
+          "pillRight": 90.7,
+          "tick": 50,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "Tsi 19.3 °C",
+          "limit": "Limit: Tsi ≥ 15 °C",
+          "pillLeft": 67.8,
+          "pillCentre": 72.6,
+          "pillRight": 77.4,
+          "tick": 41.7,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        }
+      ]
+    },
+    "PIR-70rh": {
+      "subline": "No month condenses; the closest the wall came was 245 Pa below the condensation threshold. Risk of black mould: clears both limits (fRsi 0.95, coldest inside surface 19.3 °C).",
+      "gauges": [
+        {
+          "text": "0 g/m² formed (0.000 mm)",
+          "limit": "Limit: 0 g/m² formed",
+          "pillLeft": 20,
+          "pillCentre": 29.4,
+          "pillRight": 38.9,
+          "tick": 20,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "can dry 0 g/m²",
+          "limit": "Limit: can dry ≥ 0 g/m² — everything that formed",
+          "pillLeft": 6,
+          "pillCentre": 11.9,
+          "pillRight": 17.8,
+          "tick": 4,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "fRsi 0.953",
+          "limit": "Limit: fRsi ≥ 0.75",
+          "pillLeft": 81.8,
+          "pillCentre": 86.2,
+          "pillRight": 90.7,
+          "tick": 50,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "Tsi 19.3 °C",
+          "limit": "Limit: Tsi ≥ 15 °C",
+          "pillLeft": 67.8,
+          "pillCentre": 72.6,
+          "pillRight": 77.4,
+          "tick": 41.7,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        }
+      ]
+    },
+    "baseline-frsi-0749": {
+      "subline": "No month condenses; the closest the wall came was 417 Pa below the condensation threshold. Risk of black mould: fails the surface-factor limit (fRsi 0.749 < 0.75); inside surface passes (16.2 °C ≥ 15 °C).",
+      "gauges": [
+        {
+          "text": "0 g/m² formed (0.000 mm)",
+          "limit": "Limit: 0 g/m² formed",
+          "pillLeft": 20,
+          "pillCentre": 29.4,
+          "pillRight": 38.9,
+          "tick": 20,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "can dry 0 g/m²",
+          "limit": "Limit: can dry ≥ 0 g/m² — everything that formed",
+          "pillLeft": 6,
+          "pillCentre": 11.9,
+          "pillRight": 17.8,
+          "tick": 4,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "fRsi 0.749",
+          "limit": "Limit: fRsi ≥ 0.75",
+          "pillLeft": 45.4,
+          "pillCentre": 49.9,
+          "pillRight": 54.3,
+          "tick": 50,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        },
+        {
+          "text": "Tsi 16.2 °C",
+          "limit": "Limit: Tsi ≥ 15 °C",
+          "pillLeft": 46.6,
+          "pillCentre": 51.4,
+          "pillRight": 56.2,
+          "tick": 41.7,
+          "passEnd": 0.8,
+          "failEnd": 99.2
+        }
+      ]
+    }
+  },
+  "baselineLayers": [
+    "Solid brick — Wienerberger",
+    "Gypsum plasterboard — Rigips"
+  ]
+}

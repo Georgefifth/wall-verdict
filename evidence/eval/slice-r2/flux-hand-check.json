@@ -1,0 +1,522 @@
+{
+  "rows": [
+    {
+      "month": 0,
+      "label": "January: wet, +377.6 grams of water per square metre, worst month",
+      "trs": [
+        [
+          "Outside face",
+          "5.21",
+          "885",
+          "727",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal gets wet here",
+          "8.22",
+          "1089",
+          "1089",
+          "805.9"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "18.58",
+          "2140",
+          "1298",
+          "0"
+        ],
+        [
+          "Room face",
+          "18.98",
+          "2193",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 1,
+      "label": "February: wet, +353.1 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "5.02",
+          "873",
+          "700",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal gets wet here",
+          "8.07",
+          "1077",
+          "1077",
+          "1159.1"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "18.56",
+          "2137",
+          "1294",
+          "0"
+        ],
+        [
+          "Room face",
+          "18.96",
+          "2191",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 2,
+      "label": "March: wet, +188.8 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "7.17",
+          "1013",
+          "766",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal gets wet here",
+          "9.78",
+          "1210",
+          "1210",
+          "1347.8"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "18.77",
+          "2165",
+          "1338",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.11",
+          "2212",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 3,
+      "label": "April: drying, −7.7 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "9.03",
+          "1150",
+          "804",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+          "11.26",
+          "1335",
+          "1335",
+          "1340.2"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "18.95",
+          "2189",
+          "1380",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.24",
+          "2229",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 4,
+      "label": "May: drying, −433.2 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "12.75",
+          "1473",
+          "1006",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+          "14.23",
+          "1622",
+          "1622",
+          "906.9"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "19.31",
+          "2238",
+          "1475",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.50",
+          "2265",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 5,
+      "label": "June: drying, −804.5 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "15.79",
+          "1793",
+          "1230",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+          "16.65",
+          "1894",
+          "1894",
+          "102.4"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "19.60",
+          "2279",
+          "1566",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.71",
+          "2295",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 6,
+      "label": "July: drying, −102.4 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "17.94",
+          "2056",
+          "1394",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+          "18.36",
+          "2110",
+          "2110",
+          "0"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "19.80",
+          "2309",
+          "1638",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.86",
+          "2316",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 7,
+      "label": "August: dry, 0 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "17.65",
+          "2018",
+          "1408",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+          "18.13",
+          "2079",
+          "1403",
+          "0"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "19.77",
+          "2305",
+          "1402",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.84",
+          "2314",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 8,
+      "label": "September: dry, 0 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "15.01",
+          "1705",
+          "1270",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+          "16.02",
+          "1820",
+          "1386",
+          "0"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "19.52",
+          "2269",
+          "1397",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.65",
+          "2287",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 9,
+      "label": "October: dry, 0 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "11.38",
+          "1346",
+          "1077",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+          "13.14",
+          "1510",
+          "1363",
+          "0"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "19.17",
+          "2220",
+          "1389",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.40",
+          "2252",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 10,
+      "label": "November: wet, +132.8 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "7.86",
+          "1062",
+          "876",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal gets wet here",
+          "10.33",
+          "1255",
+          "1255",
+          "132.8"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "18.84",
+          "2174",
+          "1353",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.16",
+          "2218",
+          "1402",
+          "0"
+        ]
+      ]
+    },
+    {
+      "month": 11,
+      "label": "December: wet, +295.5 grams of water per square metre",
+      "trs": [
+        [
+          "Outside face",
+          "6.19",
+          "947",
+          "798",
+          "0"
+        ],
+        [
+          "Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal gets wet here",
+          "9.00",
+          "1148",
+          "1148",
+          "428.3"
+        ],
+        [
+          "Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Leichte 25",
+          "18.68",
+          "2152",
+          "1317",
+          "0"
+        ],
+        [
+          "Room face",
+          "19.04",
+          "2202",
+          "1402",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "out": [
+    {
+      "month": 1,
+      "label": "January: wet, +377.6 grams of water per square metre, worst month",
+      "formed": 377.6,
+      "expectedFromDialogValues": 376.6,
+      "ratio": 1.003,
+      "gIn": 834.7,
+      "gOut": 131.6
+    },
+    {
+      "month": 2,
+      "label": "February: wet, +353.1 grams of water per square metre",
+      "formed": 353.1,
+      "expectedFromDialogValues": 353,
+      "ratio": 1,
+      "gIn": 866.7,
+      "gOut": 137.1
+    },
+    {
+      "month": 3,
+      "label": "March: wet, +188.8 grams of water per square metre",
+      "formed": 188.8,
+      "expectedFromDialogValues": 187.8,
+      "ratio": 1.005,
+      "gIn": 512,
+      "gOut": 161.5
+    },
+    {
+      "month": 4,
+      "label": "April: drying, −7.7 grams of water per square metre",
+      "formed": -7.7,
+      "expectedFromDialogValues": null,
+      "ratio": null,
+      "gIn": null,
+      "gOut": null
+    },
+    {
+      "month": 5,
+      "label": "May: drying, −433.2 grams of water per square metre",
+      "formed": -433.2,
+      "expectedFromDialogValues": null,
+      "ratio": null,
+      "gIn": null,
+      "gOut": null
+    },
+    {
+      "month": 6,
+      "label": "June: drying, −804.5 grams of water per square metre",
+      "formed": -804.5,
+      "expectedFromDialogValues": null,
+      "ratio": null,
+      "gIn": null,
+      "gOut": null
+    },
+    {
+      "month": 7,
+      "label": "July: drying, −102.4 grams of water per square metre",
+      "formed": -102.4,
+      "expectedFromDialogValues": null,
+      "ratio": null,
+      "gIn": null,
+      "gOut": null
+    },
+    {
+      "month": 8,
+      "label": "August: dry, 0 grams of water per square metre",
+      "formed": 0,
+      "expectedFromDialogValues": null,
+      "ratio": null,
+      "gIn": null,
+      "gOut": null
+    },
+    {
+      "month": 9,
+      "label": "September: dry, 0 grams of water per square metre",
+      "formed": 0,
+      "expectedFromDialogValues": null,
+      "ratio": null,
+      "gIn": null,
+      "gOut": null
+    },
+    {
+      "month": 10,
+      "label": "October: dry, 0 grams of water per square metre",
+      "formed": 0,
+      "expectedFromDialogValues": null,
+      "ratio": null,
+      "gIn": null,
+      "gOut": null
+    },
+    {
+      "month": 11,
+      "label": "November: wet, +132.8 grams of water per square metre",
+      "formed": 132.8,
+      "expectedFromDialogValues": 131.8,
+      "ratio": 1.008,
+      "gIn": 392,
+      "gOut": 137.8
+    },
+    {
+      "month": 12,
+      "label": "December: wet, +295.5 grams of water per square metre",
+      "formed": 295.5,
+      "expectedFromDialogValues": 294.7,
+      "ratio": 1.003,
+      "gIn": 677.3,
+      "gOut": 127.3
+    }
+  ]
+}

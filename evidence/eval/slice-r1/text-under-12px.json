@@ -1,0 +1,10 @@
+{
+  "mobile": [],
+  "laptop": [
+    {
+      "fs": 9,
+      "cls": "m-worst",
+      "t": "Worst"
+    }
+  ]
+}

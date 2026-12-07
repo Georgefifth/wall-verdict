@@ -1,0 +1,169 @@
+{
+  "E6 tab order": {
+    "orderOk": false,
+    "seq": [
+      "INPUT@279,213 \"Example wall — brick, insulated inside\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "INPUT@473,289 \"20\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "INPUT@736,289 \"60\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "SELECT@998,293 \"UK · London (Heathrow) UK · Edinburgh (Turnhouse)\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "SELECT@486,385 \"Material for layer 1, outside to inside\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "INPUT@761,385 \"Thickness in millimetres for layer 1, Solid brick — Wienerbe\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "A@981,397 \"Source for Solid brick — Wienerberger: Wienerberger Sandown \" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@1151,385 \"Move layer 1 towards the room\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@1193,385 \"Remove layer 1, Solid brick — Wienerberger Sandown Class B\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "SELECT@486,438 \"Material for layer 2, outside to inside\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "INPUT@761,438 \"Thickness in millimetres for layer 2, Wood-fibre board — STE\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "A@981,450 \"Source for Wood-fibre board — STEICOinternal: STEICOinternal\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@1108,438 \"Move layer 2 towards the outside\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@1151,438 \"Move layer 2 towards the room\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@1193,438 \"Remove layer 2, Internal wood-fibre board — STEICOinternal\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "SELECT@486,491 \"Material for layer 3, outside to inside\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "INPUT@761,491 \"Thickness in millimetres for layer 3, Gypsum plasterboard — \" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "A@981,503 \"Source for Gypsum plasterboard — Rigips: Rigips Die Leichte \" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@1108,491 \"Move layer 3 towards the outside\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@1193,491 \"Remove layer 3, Gypsum plasterboard — Rigips Die Leichte 25\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@117,560 \"Check this wall, month by month\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@454,560 \"Same wall, insulation outside\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@684,560 \"Change these layers\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@857,560 \"Add a layer\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "BUTTON@989,560 \"Load the example wall\" outline=solid 3px rgb(20, 81, 107) fw=true",
+      "A@292,935 \"Physibel, “Introduction to the Glaser method” (B19)\" outline=solid 3px rgb(20, 81, 107) fw=true"
+    ]
+  },
+  "E6 month cell names": {
+    "count": 12,
+    "names": [
+      "January: wet, +377.6 grams of water per square metre, worst month. Open the numbers for January.",
+      "February: wet, +353.1 grams of water per square metre. Open the numbers for February.",
+      "March: wet, +188.8 grams of water per square metre. Open the numbers for March.",
+      "April: drying, −7.7 grams of water per square metre. Open the numbers for April.",
+      "May: drying, −433.2 grams of water per square metre. Open the numbers for May.",
+      "June: drying, −804.5 grams of water per square metre. Open the numbers for June.",
+      "July: drying, −102.4 grams of water per square metre. Open the numbers for July.",
+      "August: dry, 0 grams of water per square metre. Open the numbers for August.",
+      "September: dry, 0 grams of water per square metre. Open the numbers for September.",
+      "October: dry, 0 grams of water per square metre. Open the numbers for October.",
+      "November: wet, +132.8 grams of water per square metre. Open the numbers for November.",
+      "December: wet, +295.5 grams of water per square metre. Open the numbers for December."
+    ]
+  },
+  "E6 month cell ring": "solid 3px rgb(20, 81, 107)",
+  "E6 month detail dialog": null,
+  "E6 after Escape": {
+    "dialogOpen": false,
+    "focused": "March: wet, +188.8 grams of water per square metre"
+  },
+  "E3 picker rows": [
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.hplush.com/fileadmin/UK/CPR/Archive/DoP_Archive/DoP-HHUK-High-Strength-Grade-0"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://ediltec.com/wp-content/uploads/download/en/POLIISO_EXTRA_EN.pdf"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.steico.com/uk/products/insulation/internal-wall-insulation/render-boards-for-i"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.ergontekhome.it/wp-content/uploads/2021/12/Scheda-tecnica_Supafil-Cavity-Wall-"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.warmcel.co.uk/wp-content/uploads/2024/06/Warmcel-ETA.pdf"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.insulationshop.co/image/catalog/pdf/Jablite/Jablite-EPS.pdf"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.jackon-insulation.com/downloads-service/download/jackodur-kf-300-standard"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.calsitherm.de/fileadmin/Downloads/Innendaemmung/redstone/EN/TM_Clima_Redboard_"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.thermo-hanf.de/wp-content/uploads/2026/02/260226_TDS_THERMO-HEMP-COMBI-JUTE-1."
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.amorimcorkinsulation.com/xms/files/fichas_tecnicas_2024/Corkboard/ficha_corkbo"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.steico.com/fileadmin/user_upload/importer/downloads/40281de298de2e31019976a2d1"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-m"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://forest.one/media/sparsh/product_attachment/EGGER_-_OSB_TDS.pdf"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://www.fermacell.com/eu-en/products/wall-solutions/gypsum-fibreboard"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://naturalbuildingstore.com/wp-content/uploads/2021/08/Baumit-RK70_N_product-data-she"
+    },
+    {
+      "text": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — r",
+      "href": "https://baumit.co.uk/files/uk/pdf_files/pds_classico_sep__scheibenputz_sep_buk_en_51718.pd"
+    }
+  ],
+  "E14 same material two build-ups": {
+    "a": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute mat — HempFlax Cork board — Amorim Wood-fibre board, rigid — STEICO Gypsum plasterboard — Rigips OSB sheathing — EGGER Gypsum fibreboard — fermacell Lime plaster — Baumit Cement-lime render — Baumit λ 0.72 μ 10 Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted) || https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf",
+    "b": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute mat — HempFlax Cork board — Amorim Wood-fibre board, rigid — STEICO Gypsum plasterboard — Rigips OSB sheathing — EGGER Gypsum fibreboard — fermacell Lime plaster — Baumit Cement-lime render — Baumit λ 0.72 μ 10 Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted) || https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf",
+    "same": true
+  },
+  "zoom200": {
+    "landing": {
+      "sw": 683,
+      "iw": 683,
+      "overflow": false,
+      "primaryY": 0
+    },
+    "result": {
+      "sw": 683,
+      "iw": 683,
+      "overflow": false,
+      "verdictTop": 238,
+      "limitationVisible": false,
+      "stripBottom": 769,
+      "ih": 313
+    }
+  },
+  "w360": {
+    "landing": {
+      "sw": 360,
+      "iw": 360,
+      "overflow": false,
+      "primaryY": 0
+    },
+    "result": {
+      "sw": 360,
+      "iw": 360,
+      "overflow": false,
+      "verdictTop": 331,
+      "limitationVisible": false,
+      "stripBottom": 1080,
+      "ih": 740
+    }
+  },
+  "slow network": {
+    "textAt1_5s": "Wall Verdict — loading calculation sheet…",
+    "h1AfterMs": 5435
+  }
+}

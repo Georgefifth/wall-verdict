@@ -1,0 +1,31 @@
+import { chromium } from "../../scripts/browser/node_modules/playwright/index.mjs";
+import fs from "node:fs";
+const URL = JSON.parse(fs.readFileSync("project/config.json", "utf8")).live_url;
+const OUT = "evidence/eval/slice-r2";
+const R = {};
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1366, height: 625 } });
+await page.goto(URL, { waitUntil: "load" });
+const geo = () => page.evaluate(() => {
+  const g = document.querySelector(".verdict-band .gauge");
+  const rule = g.querySelector(".gauge-rule").getBoundingClientRect();
+  const rel = (e) => { const r = e.getBoundingClientRect(); return +((r.x + r.width / 2 - rule.x) / rule.width * 100).toFixed(1); };
+  const flag = g.querySelector(".gauge-flag");
+  return { text: g.innerText.replace(/\s+/g, " ").slice(0, 90), flagCentre: rel(flag), flagLeft: +((flag.getBoundingClientRect().x - rule.x) / rule.width * 100).toFixed(1), tick: rel(g.querySelector(".gauge-tick")) };
+});
+const run = async (name, setup) => {
+  await page.goto(URL, { waitUntil: "load" });
+  await setup();
+  await page.getByRole("button", { name: /check this wall/i }).first().click();
+  await page.waitForTimeout(300);
+  R[name] = await geo();
+  await page.locator(".verdict-band .checks").screenshot({ path: `${OUT}/gauge-autofit-${name}.png` });
+};
+const pick = async (i, label) => page.locator(".layer-table select").nth(i).selectOption({ label });
+const cond = (i, v) => page.locator(".conditions-row input").nth(i).fill(String(v));
+await run("C-woodfibre-60", async () => { await pick(1, "Wood-fibre board — STEICOinternal"); await pick(2, "Lime plaster — Baumit"); await cond(1, "70"); });
+await run("example-rh76", async () => { await cond(1, "76"); });
+await run("example-rh80", async () => { await cond(1, "80"); });
+console.log(JSON.stringify(R, null, 1));
+fs.writeFileSync(`${OUT}/gauge-autofit.json`, JSON.stringify(R, null, 2));
+await browser.close();

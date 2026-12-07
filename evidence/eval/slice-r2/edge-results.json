@@ -1,0 +1,454 @@
+{
+  "R": {
+    "E1 blank": {
+      "messages": [
+        "P.field-error :: Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "DIV.refusal :: That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"Thickness in millimetres for layer 2, Wood-fibre board — STEICOinternal\" value=\"\"",
+      "activeInvalid": "true layer-thickness",
+      "inputs": [
+        "275|null|",
+        "|true|err-id-3",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 148,
+      "describedBy": "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm."
+    },
+    "E1 zero": {
+      "messages": [
+        "P.field-error :: Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "DIV.refusal :: That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"Thickness in millimetres for layer 2, Wood-fibre board — STEICOinternal\" value=\"0\"",
+      "activeInvalid": "true layer-thickness",
+      "inputs": [
+        "275|null|",
+        "0|true|err-id-3",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 148,
+      "describedBy": "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm."
+    },
+    "E1 401": {
+      "messages": [
+        "P.field-error :: Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "DIV.refusal :: That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"Thickness in millimetres for layer 2, Wood-fibre board — STEICOinternal\" value=\"401\"",
+      "activeInvalid": "true layer-thickness",
+      "inputs": [
+        "275|null|",
+        "401|true|err-id-3",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 148,
+      "describedBy": "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm."
+    },
+    "E1 4000": {
+      "messages": [
+        "P.field-error wall-error :: That is thicker than any real wall we checked against — keep the total under 1000 mm.",
+        "P.field-error :: Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "DIV.refusal :: That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. That is thicker than any real wall we checked against — keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "That is thicker than any real wall we checked against — keep the total under 1000 mm.",
+        "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. That is thicker than any real wall we checked against — keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"Thickness in millimetres for layer 2, Wood-fibre board — STEICOinternal\" value=\"4000\"",
+      "activeInvalid": "true layer-thickness",
+      "inputs": [
+        "275|null|",
+        "4000|true|err-id-3",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 181,
+      "describedBy": "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm."
+    },
+    "E1 -5": {
+      "messages": [
+        "P.field-error :: Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "DIV.refusal :: That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"Thickness in millimetres for layer 2, Wood-fibre board — STEICOinternal\" value=\"-5\"",
+      "activeInvalid": "true layer-thickness",
+      "inputs": [
+        "275|null|",
+        "-5|true|err-id-3",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 148,
+      "describedBy": "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm."
+    },
+    "E1 total 1005": {
+      "messages": [
+        "P.field-error wall-error :: That is thicker than any real wall we checked against — keep the total under 1000 mm.",
+        "P.field-error :: Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "DIV.refusal :: That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. That is thicker than any real wall we checked against — keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "That is thicker than any real wall we checked against — keep the total under 1000 mm.",
+        "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. That is thicker than any real wall we checked against — keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"Thickness in millimetres for layer 3, Gypsum plasterboard — Rigips\" value=\"545\"",
+      "activeInvalid": "true layer-thickness",
+      "inputs": [
+        "400|null|",
+        "60|null|",
+        "545|true|err-id-4"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 234,
+      "describedBy": "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm."
+    },
+    "E1 non-numeric": {
+      "messages": [
+        "P.field-error :: Thickness is in millimetres, for example 50.",
+        "DIV.refusal :: That is outside what this method can answer. Thickness is in millimetres, for example 50. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "Thickness is in millimetres, for example 50.",
+        "That is outside what this method can answer. Thickness is in millimetres, for example 50. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"Thickness in millimetres for layer 2, Wood-fibre board — STEICOinternal\" value=\"abc\"",
+      "activeInvalid": "true layer-thickness",
+      "inputs": [
+        "275|null|",
+        "abc|true|err-id-3",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 148,
+      "describedBy": "Thickness is in millimetres, for example 50."
+    },
+    "E1 recovers": {
+      "messages": [
+        "P.report-status :: "
+      ],
+      "alertText": [],
+      "focused": "BUTTON name=\"Check this wall, month by month\" value=\"\"",
+      "activeInvalid": "null pill-primary",
+      "inputs": [
+        "275|null|",
+        "60|null|",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": "November to April: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "placeholder": false,
+      "scrollY": 624,
+      "describedBy": null
+    },
+    "E1 bad input after a solved verdict": {
+      "messages": [
+        "P.field-error :: Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "DIV.refusal :: That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+        "That is outside what this method can answer. Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"Thickness in millimetres for layer 2, Wood-fibre board — STEICOinternal\" value=\"0\"",
+      "activeInvalid": "true layer-thickness",
+      "inputs": [
+        "275|null|",
+        "0|true|err-id-3",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 154,
+      "describedBy": "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm."
+    },
+    "E2 RH 95": {
+      "messages": [
+        "INPUT.invalid :: ",
+        "SPAN.field-error :: That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment.",
+        "DIV.refusal :: That is outside what this method can answer. That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment.",
+        "That is outside what this method can answer. That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ],
+      "focused": "INPUT name=\"\" value=\"95\"",
+      "activeInvalid": "true invalid",
+      "inputs": [
+        "275|null|",
+        "50|null|",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "95|true|err-humidity"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 0,
+      "describedBy": "That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment."
+    },
+    "E2 RH 120": [
+      "INPUT.invalid :: ",
+      "SPAN.field-error :: That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment.",
+      "DIV.refusal :: That is outside what this method can answer. That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+      "P.report-status :: Run the check to generate your report text."
+    ],
+    "E2 RH 91": [
+      "INPUT.invalid :: ",
+      "SPAN.field-error :: That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment.",
+      "DIV.refusal :: That is outside what this method can answer. That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+      "P.report-status :: Run the check to generate your report text."
+    ],
+    "E2 RH 90": [
+      "P.report-status :: "
+    ],
+    "E2 temp -60": [
+      "INPUT.invalid :: ",
+      "SPAN.field-error :: Enter a room temperature between 5 °C and 35 °C.",
+      "DIV.refusal :: That is outside what this method can answer. Enter a room temperature between 5 °C and 35 °C. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+      "P.report-status :: Run the check to generate your report text."
+    ],
+    "E2 temp 500": [
+      "INPUT.invalid :: ",
+      "SPAN.field-error :: Enter a room temperature between 5 °C and 35 °C.",
+      "DIV.refusal :: That is outside what this method can answer. Enter a room temperature between 5 °C and 35 °C. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+      "P.report-status :: Run the check to generate your report text."
+    ],
+    "E2 temp blank": [
+      "INPUT.invalid :: ",
+      "SPAN.field-error :: Enter a room temperature between 5 °C and 35 °C.",
+      "DIV.refusal :: That is outside what this method can answer. Enter a room temperature between 5 °C and 35 °C. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+      "P.report-status :: Run the check to generate your report text."
+    ],
+    "E4 one layer": {
+      "messages": [
+        "P.field-error wall-error :: A wall needs at least two layers. Add a layer, or load the example wall.",
+        "DIV.refusal :: That is outside what this method can answer. A wall needs at least two layers. Add a layer, or load the example wall. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept. Load the example wall",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "A wall needs at least two layers. Add a layer, or load the example wall.",
+        "That is outside what this method can answer. A wall needs at least two layers. Add a layer, or load the example wall. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept. Load the example wall"
+      ],
+      "focused": "BUTTON name=\"Check this wall, month by month\" value=\"\"",
+      "activeInvalid": "null pill-primary",
+      "inputs": [
+        "275|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 61,
+      "describedBy": null
+    },
+    "E4 example button": {
+      "visible": true,
+      "enabled": true
+    },
+    "E0 no layers": {
+      "messages": [
+        "P.field-error wall-error :: A wall needs at least two layers. Add a layer, or load the example wall.",
+        "DIV.refusal :: That is outside what this method can answer. A wall needs at least two layers. Add a layer, or load the example wall. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept. Load the example wall",
+        "P.report-status :: Run the check to generate your report text."
+      ],
+      "alertText": [
+        "A wall needs at least two layers. Add a layer, or load the example wall.",
+        "That is outside what this method can answer. A wall needs at least two layers. Add a layer, or load the example wall. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept. Load the example wall"
+      ],
+      "focused": "BODY name=\"Wall Verdict\n\nWill your wall get wet ins\" value=\"\"",
+      "activeInvalid": "null ",
+      "inputs": [],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": null,
+      "placeholder": false,
+      "scrollY": 61,
+      "describedBy": null
+    },
+    "E0 drawing": "Add your first layer (start with the outside brick or block)",
+    "E4 after load example": [
+      "275|null|",
+      "50|null|",
+      "12.5|null|"
+    ],
+    "dblclick": {
+      "messages": [
+        "P.report-status :: "
+      ],
+      "alertText": [],
+      "focused": "BUTTON name=\"Check this wall, month by month\" value=\"\"",
+      "activeInvalid": "null pill-primary",
+      "inputs": [
+        "275|null|",
+        "50|null|",
+        "12.5|null|"
+      ],
+      "cond": [
+        "20|null|",
+        "60|null|"
+      ],
+      "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "placeholder": false,
+      "scrollY": 623,
+      "describedBy": null
+    },
+    "Enter in thickness": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+    "long name overflow": {
+      "overflowX": false,
+      "sw": 1366,
+      "w": 748
+    },
+    "E3 picker": {
+      "count": 17,
+      "options": [
+        "Solid brick — Wienerberger",
+        "Aircrete block — Celcon",
+        "Rigid foam PIR — Ediltec",
+        "Wood-fibre board — STEICOinternal",
+        "Blown mineral wool — Knauf",
+        "Blown cellulose — Warmcel",
+        "Rigid foam EPS — Jablite",
+        "Rigid foam XPS — Jackodur",
+        "Calcium silicate board — redstone",
+        "Hemp-jute mat — HempFlax",
+        "Cork board — Amorim",
+        "Wood-fibre board, rigid — STEICO",
+        "Gypsum plasterboard — Rigips",
+        "OSB sheathing — EGGER",
+        "Gypsum fibreboard — fermacell",
+        "Lime plaster — Baumit",
+        "Cement-lime render — Baumit"
+      ],
+      "sourceRowsOnLanding": [
+        "Material λ W/m·K μ Where this number came from",
+        "Solid brick — Wienerberger Sandown Class B 0.72 10 Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted) https://dam-as",
+        "Internal wood-fibre board — STEICOinternal 0.038 5 STEICOinternal, manufacturer technical specifications https://www.steico.com/uk/products/",
+        "Gypsum plasterboard — Rigips Die Leichte 25 0.25 10 Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4 https://www.rigips.de/Do"
+      ],
+      "statement": true
+    },
+    "E3 per-option rows": [
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon",
+      "Material | Thickness (mm) | λ W/m·K | μ | Source | Solid brick — Wienerberger | Aircrete block — Celcon"
+    ],
+    "E3 sources table all": [
+      {
+        "name": "Material",
+        "l": "λ W/m·K",
+        "mu": "μ"
+      },
+      {
+        "name": "Solid brick — Wienerberger Sandown Class B",
+        "l": "0.72",
+        "mu": "10",
+        "link": "https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf"
+      },
+      {
+        "name": "Internal wood-fibre board — STEICOinternal",
+        "l": "0.038",
+        "mu": "5",
+        "link": "https://www.steico.com/uk/products/insulation/internal-wall-insulation/render-boards-for-internal-insulation/steicointernal"
+      },
+      {
+        "name": "Gypsum plasterboard — Rigips Die Leichte 25",
+        "l": "0.25",
+        "mu": "10",
+        "link": "https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-mr-plasterboard.pdf"
+      }
+    ],
+    "after reload thickness": "275"
+  },
+  "errors": []
+}

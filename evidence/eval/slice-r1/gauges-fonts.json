@@ -1,0 +1,154 @@
+{
+  "example": [
+    {
+      "flag": "1347.8 g/m² formed (1.348 mm)",
+      "flagPct": 68.3,
+      "tickPct": 62,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "0 g/m² left (can dry 4414.7 g/m²)",
+      "flagPct": 67,
+      "tickPct": 62,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "fRsi 0.932",
+      "flagPct": 31.2,
+      "tickPct": 38,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "Tsi 19.0 °C",
+      "flagPct": 31.2,
+      "tickPct": 38,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    }
+  ],
+  "baseline": [
+    {
+      "flag": "0 g/m² formed (0.000 mm)",
+      "flagPct": 70.2,
+      "tickPct": 62,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "0 g/m² left (can dry 0 g/m²)",
+      "flagPct": 68.8,
+      "tickPct": 62,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "fRsi 0.784",
+      "flagPct": 29.4,
+      "tickPct": 38,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "Tsi 16.7 °C",
+      "flagPct": 29.4,
+      "tickPct": 38,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    }
+  ],
+  "retained": {
+    "verdict": "No month gets this wall wet inside, and the inside surface also clears both mould-risk limits.",
+    "subline": "No month condenses; the closest the wall came was 212 Pa from forming water. Risk of black mould: clears both limits (fRsi 0.95, coldest inside surface 19.3 °C).",
+    "action": "What this means for you: this build-up clears the monthly screen. Keep the vapour-open layers on the warm side and re-run if you change any material.",
+    "mouldRow": "3 · Risk of black mould on the inside surface Pass fRsi 0.953 Limit: fRsi ≥ 0.75 · fRsi — how close the inside surface is to room temperature Tsi 19.3 °C Limit: Tsi ≥ 15 °C · inside surface temperature in the coldest month Thresholds quoted from the UK government research summary “Research into resistance to moisture in building"
+  },
+  "retainedGeo": [
+    {
+      "flag": "0 g/m² formed (0.000 mm)",
+      "flagPct": 70.2,
+      "tickPct": 62,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "0 g/m² left (can dry 0 g/m²)",
+      "flagPct": 68.8,
+      "tickPct": 62,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "fRsi 0.953",
+      "flagPct": 31.4,
+      "tickPct": 38,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    },
+    {
+      "flag": "Tsi 19.3 °C",
+      "flagPct": 31.4,
+      "tickPct": 38,
+      "passEndPct": 0.8,
+      "failEndPct": 99.2
+    }
+  ],
+  "fonts": {
+    "body": "17px",
+    "lead": [
+      "18px/27px \"Public Sans\""
+    ],
+    "subline": [
+      "17px/25.5px \"Public Sans\""
+    ],
+    "limitation": [
+      "14px/21px \"Public Sans\""
+    ],
+    "action": [
+      "14px/21px \"Public Sans\""
+    ],
+    "clause": [
+      "14px/21px \"Public Sans\"",
+      "14px/21px \"Public Sans\"",
+      "14px/21px \"Public Sans\""
+    ],
+    "gaugeCaption": [
+      "12px/18px \"Public Sans\"",
+      "12px/18px \"Public Sans\"",
+      "12px/18px \"Public Sans\""
+    ],
+    "gaugeLimit": [
+      "12px/18px \"Public Sans\"",
+      "12px/18px \"Public Sans\"",
+      "12px/18px \"Public Sans\""
+    ],
+    "monthQty": [
+      "12px/normal \"Spline Sans Mono\"",
+      "12px/normal \"Spline Sans Mono\"",
+      "12px/normal \"Spline Sans Mono\""
+    ],
+    "monthWord": [
+      "12px/normal \"Public Sans\"",
+      "12px/normal \"Public Sans\"",
+      "12px/normal \"Public Sans\""
+    ],
+    "layerTh": [
+      "16px/normal \"Spline Sans Mono\"",
+      "16px/normal \"Spline Sans Mono\"",
+      "16px/normal \"Spline Sans Mono\""
+    ],
+    "sourceNote": [],
+    "footer": [
+      "17px/25.5px \"Public Sans\""
+    ]
+  },
+  "fourLayer": {
+    "uBeforeSolve": null,
+    "u": "U = 0.540 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.",
+    "drawing": "Outside | Room | 215 mm | 15 mm | 50 mm | 12.5 mm | gets wet here — January",
+    "sd": "Total sd of this wall: 2.",
+    "handU": 0.54
+  }
+}

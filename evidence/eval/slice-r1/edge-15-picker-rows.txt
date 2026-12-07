@@ -1,0 +1,17 @@
+Solid brick — Wienerberger Sandown Class B :: 0 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.72 μ 10 Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted)
+Aircrete block — H+H Celcon High Strength :: ma RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.17 μ 10 H+H declaration HHUK-003, 8 April 2013, p. 1 (manufacturer archive)
+Rigid foam insulation board (PIR) — Ediltec POLIISO EXTRA :: RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.022 μ 89000 Ediltec POLIISO EXTRA technical sheet, June 2026 revision, pp. 1–2
+Wood-fibre insulation board, for internal walls — STEICOinternal :: r — Baumit Klima RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.038 μ 5 STEICOinternal, manufacturer technical specifications
+Blown mineral wool, cavity fill — Knauf Supafil Cavity Wall 034 :: -lime render, exterior topcoat — Baumit SEP λ 0.034 μ 1 Knauf Supafil Cavity Wall 034 technical sheet, February 2021, p. 2 (merchant-hosted)
+Blown cellulose insulation — Warmcel :: Lime plaster — Baumit Klima RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.038 μ 2 Warmcel ETA-15/0875, 20 June 2016, pp. 3–7
+Rigid foam insulation board (EPS) — Jablite EPS 70 :: N Cement-lime render, exterior topcoat — Baumit SEP λ 0.038 μ 40 Jablite EPS technical information, EPS 70 column, pp. 3–4 (merchant-hosted)
+Rigid foam insulation board (XPS) — JACKODUR KF 300 Standard ::  Baumit Klima RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.035 μ 140 JACKON KF 300 Standard technical data, June 2022, p. 2
+Calcium silicate insulation board — Clima Redboard basic :: ima RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.075 μ 3 redstone Clima Redboard basic technical sheet, December 2019, p. 1
+Hemp and jute insulation mat — THERMO HEMP COMBI JUTE :: K 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.038 μ 2 HempFlax THERMO HEMP COMBI JUTE technical sheet, February 2026, pp. 1–2
+Expanded cork insulation board — Amorim :: 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.04 μ 20 Amorim expanded insulation corkboard, CTP-465/001, November 2024, pp. 1–2
+Wood-fibre insulation board, rigid — STEICOtherm dry :: ma RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.037 μ 3 STEICOtherm dry technical sheet, version 20, November 2026, pp. 1–3
+Gypsum plasterboard — Rigips Die Leichte 25 ::  Klima RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.25 μ 10 Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4
+OSB sheathing board — EGGER OSB 3 E0 CE ELS ::  RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.13 μ 200 EGGER TDEBP735EN, revision 01, March 2022, p. 2 (distributor-hosted)
+Gypsum fibreboard — fermacell ::  Klima RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.32 μ 13 fermacell gypsum fibreboard, manufacturer characteristic values
+Lime plaster — Baumit Klima RK 70 N :: aumit Klima RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.93 μ 10 Baumit Klima RK 70 N product sheet, p. 1 (merchant-hosted)
+Cement-lime render, exterior topcoat — Baumit SEP :: aster — Baumit Klima RK 70 N Cement-lime render, exterior topcoat — Baumit SEP λ 0.89 μ 20 Baumit SEP product datasheet, 27 March 2026, p. 1

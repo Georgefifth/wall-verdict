@@ -1,0 +1,106 @@
+Wall Verdict — monthly wall screening report
+Room: 20 °C, 55 % RH. Outside: UK · London (Heathrow).
+Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year.
+Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf
+Method: monthly Glaser diffusion calculation (BS EN ISO 13788, section 6 method); not certified conformity or building-control approval.
+Public worked-method reference: https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf
+Heat flow: ISO 6946 series calculation, U = 1 / (0.13 + Σ(d/λ) + 0.04); d in metres.
+Surface screening limits: fRsi ≥ 0.75 and Tsi ≥ 15 °C (fixed guidance thresholds, not a humidity-dependent mould prediction).
+Threshold source: government Research into resistance to moisture in buildings, R1_M10 Research Summary: https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf
+Water amounts: g/m²; 1000 g/m² = 1 mm water. Vapour permeability of air: 2 × 10⁻¹⁰ kg/(m·s·Pa).
+Annual cycle starts at the first condensing month following a dry month, from dry interfaces. Potential drying assumes wet condensation planes; actual evaporation is limited by stored condensate.
+One-dimensional steady state solved per month; no moisture storage, no rain, not a WUFI result.
+Also excludes air leakage, capillary transport, junctions, built-in moisture and changing material properties. Product facings/membranes are not implicit. Confirm the actual assembly with a qualified professional.
+
+Example wall — brick, insulated inside
+No month gets wet inside; the inside surface also clears both mould-risk thresholds.
+Layers, outside → room:
+1. Solid brick — Wienerberger Sandown Class B, 215 mm; λ 0.72 W/(m·K); μ 10; sd 2.150 m. Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted): https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Dry brick-unit conductivity, not a measured whole-wall value. The sheet gives tabulated μ 5/10; this row uses 10, the higher endpoint. Mortar, moisture and historic brickwork can differ.
+2. Foil-faced PIR — Ediltec POLIISO EXTRA, 60 mm; λ 0.022 W/(m·K); μ 89000; sd 5340.000 m. Ediltec POLIISO EXTRA technical sheet, June 2026 revision, pp. 1–2: https://ediltec.com/wp-content/uploads/download/en/POLIISO_EXTRA_EN.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Declared λD for 20–160 mm panels. Published μ ≈ 89,000 is for the aluminium-faced product, not bare PIR foam. Treating it as one uniform layer cannot resolve the two facings; joints, punctures, gaps and air leakage are not modelled. Do not substitute this pair for unfaced PIR.
+3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm; λ 0.25 W/(m·K); μ 10; sd 0.125 m. Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4: https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-mr-plasterboard.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Paper-faced, moisture-resistant H2 board supplied at 25 mm. Uses dry μ 10; wet μ is 4. The sheet lists sd 0.25 m dry and 0.10 m wet at 25 mm. Other thicknesses in a model are equivalent layers, not a claimed product size.
+U-value: 0.308 W/m²K (ISO 6946 series calculation; no regulatory pass/fail).
+Condensation: 0 g/m² (0.000 mm), limit 0 g/m², PASS.
+Potential drying: 0 g/m² (0.000 mm).
+Retained at cycle end: 0 g/m², limit 0 g/m², PASS. Peak stored: 0 g/m². Cycle begins January.
+Surface: fRsi 0.960 against ≥ 0.75; coldest Tsi 19.4 °C against ≥ 15 °C; PASS.
+Month | formed g/m² | evaporated g/m² | retained g/m² | condensing boundary
+January | 0 | 0 | 0 | None
+February | 0 | 0 | 0 | None
+March | 0 | 0 | 0 | None
+April | 0 | 0 | 0 | None
+May | 0 | 0 | 0 | None
+June | 0 | 0 | 0 | None
+July | 0 | 0 | 0 | None
+August | 0 | 0 | 0 | None
+September | 0 | 0 | 0 | None
+October | 0 | 0 | 0 | None
+November | 0 | 0 | 0 | None
+December | 0 | 0 | 0 | None
+
+Brick + wood-fibre + lime plaster
+January, February, March, November, December: water forms between Solid brick — Wienerberger Sandown Class B and Internal wood-fibre board — STEICOinternal; it dries within the annual cycle.
+Layers, outside → room:
+1. Solid brick — Wienerberger Sandown Class B, 215 mm; λ 0.72 W/(m·K); μ 10; sd 2.150 m. Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted): https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Dry brick-unit conductivity, not a measured whole-wall value. The sheet gives tabulated μ 5/10; this row uses 10, the higher endpoint. Mortar, moisture and historic brickwork can differ.
+2. Internal wood-fibre board — STEICOinternal, 60 mm; λ 0.038 W/(m·K); μ 5; sd 0.300 m. STEICOinternal, manufacturer technical specifications: https://www.steico.com/uk/products/insulation/internal-wall-insulation/render-boards-for-internal-insulation/steicointernal
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Declared λD for the 160 kg/m³ internal insulation board, not solid timber. Intended for internal masonry insulation with a compatible finish. Moisture storage and capillary transport are not represented by the fixed μ.
+3. Lime plaster — Baumit Klima RK 70 N, 12.5 mm; λ 0.93 W/(m·K); μ 10; sd 0.125 m. Baumit Klima RK 70 N product sheet, p. 1 (merchant-hosted): https://naturalbuildingstore.com/wp-content/uploads/2021/08/Baumit-RK70_N_product-data-sheet_pdbl_klima_rk_70_n.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Uses the published dry λ upper bound ≤ 0.93 W/(m·K), P = 90%; μ is approximately 10. This is a lime-based contact/topcoat mortar with hydraulic additives, not every traditional lime plaster.
+U-value: 0.485 W/m²K (ISO 6946 series calculation; no regulatory pass/fail).
+Condensation: 763.2 g/m² (0.763 mm), limit 0 g/m², FAIL.
+Potential drying: 4875.6 g/m² (4.876 mm).
+Retained at cycle end: 0 g/m², limit 0 g/m², PASS. Peak stored: 763.2 g/m². Cycle begins November.
+Surface: fRsi 0.937 against ≥ 0.75; coldest Tsi 19.0 °C against ≥ 15 °C; PASS.
+Month | formed g/m² | evaporated g/m² | retained g/m² | condensing boundary
+January | 249.7 | 0 | 455.3 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+February | 235.3 | 0 | 690.6 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+March | 72.5 | 0 | 763.2 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+April | 0 | 109.7 | 653.4 | None
+May | 0 | 512.5 | 141.0 | None
+June | 0 | 141.0 | 0 | None
+July | 0 | 0 | 0 | None
+August | 0 | 0 | 0 | None
+September | 0 | 0 | 0 | None
+October | 0 | 0 | 0 | None
+November | 29.3 | 0 | 29.3 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+December | 176.3 | 0 | 205.6 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal
+
+Un-insulated baseline
+No month gets wet inside; the inside surface also clears both mould-risk thresholds.
+Layers, outside → room:
+1. Cement-lime topcoat render — Baumit SEP, 15 mm; λ 0.89 W/(m·K); μ 20; sd 0.300 m. Baumit SEP product datasheet, 27 March 2026, p. 1: https://baumit.co.uk/files/uk/pdf_files/pds_classico_sep__scheibenputz_sep_buk_en_51718.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Tabulated conductivity at P = 90%; μ is approximately 20. A thin decorative topcoat of white lime, white cement and sand, not a generic cement basecoat. Paint and additional coatings are separate layers.
+2. Solid brick — Wienerberger Sandown Class B, 215 mm; λ 0.72 W/(m·K); μ 10; sd 2.150 m. Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted): https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Dry brick-unit conductivity, not a measured whole-wall value. The sheet gives tabulated μ 5/10; this row uses 10, the higher endpoint. Mortar, moisture and historic brickwork can differ.
+3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm; λ 0.25 W/(m·K); μ 10; sd 0.125 m. Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4: https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-mr-plasterboard.pdf
+Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.
+Paper-faced, moisture-resistant H2 board supplied at 25 mm. Uses dry μ 10; wet μ is 4. The sheet lists sd 0.25 m dry and 0.10 m wet at 25 mm. Other thicknesses in a model are equivalent layers, not a claimed product size.
+U-value: 1.868 W/m²K (ISO 6946 series calculation; no regulatory pass/fail).
+Condensation: 0 g/m² (0.000 mm), limit 0 g/m², PASS.
+Potential drying: 0 g/m² (0.000 mm).
+Retained at cycle end: 0 g/m², limit 0 g/m², PASS. Peak stored: 0 g/m². Cycle begins January.
+Surface: fRsi 0.757 against ≥ 0.75; coldest Tsi 16.3 °C against ≥ 15 °C; PASS.
+Month | formed g/m² | evaporated g/m² | retained g/m² | condensing boundary
+January | 0 | 0 | 0 | None
+February | 0 | 0 | 0 | None
+March | 0 | 0 | 0 | None
+April | 0 | 0 | 0 | None
+May | 0 | 0 | 0 | None
+June | 0 | 0 | 0 | None
+July | 0 | 0 | 0 | None
+August | 0 | 0 | 0 | None
+September | 0 | 0 | 0 | None
+October | 0 | 0 | 0 | None
+November | 0 | 0 | 0 | None
+December | 0 | 0 | 0 | None

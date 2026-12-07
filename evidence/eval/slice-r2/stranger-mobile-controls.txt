@@ -1,0 +1,48 @@
+INPUT "Example wall — brick, insulated inside" y=362 h=44 w=358
+INPUT "20" y=722 h=44 w=358
+INPUT "60" y=800 h=44 w=358
+SELECT "UK · London (Heathrow)
+UK · Edinburgh (Turnhouse)" y=882 h=44 w=358
+SELECT "Solid brick — Wienerberger
+Aircrete block — Celcon
+Rigid foam PIR — Ediltec
+Wood" y=951 h=44 w=212
+INPUT "Thickness in millimetres for layer 1, Solid brick — Wienerberger" y=951 h=44 w=64
+A "Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted)" y=0 h=0 w=0
+BUTTON "Move layer 1 towards the outside" y=999 h=44 w=44
+BUTTON "Move layer 1 towards the room" y=999 h=44 w=44
+BUTTON "Remove layer 1, Solid brick — Wienerberger Sandown Class B" y=999 h=44 w=44
+SELECT "Solid brick — Wienerberger
+Aircrete block — Celcon
+Rigid foam PIR — Ediltec
+Wood" y=1052 h=44 w=212
+INPUT "Thickness in millimetres for layer 2, Wood-fibre board — STEICOinternal" y=1052 h=44 w=64
+A "STEICOinternal, manufacturer technical specifications" y=0 h=0 w=0
+BUTTON "Move layer 2 towards the outside" y=1100 h=44 w=44
+BUTTON "Move layer 2 towards the room" y=1100 h=44 w=44
+BUTTON "Remove layer 2, Internal wood-fibre board — STEICOinternal" y=1100 h=44 w=44
+SELECT "Solid brick — Wienerberger
+Aircrete block — Celcon
+Rigid foam PIR — Ediltec
+Wood" y=1153 h=44 w=212
+INPUT "Thickness in millimetres for layer 3, Gypsum plasterboard — Rigips" y=1153 h=44 w=64
+A "Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4" y=0 h=0 w=0
+BUTTON "Move layer 3 towards the outside" y=1201 h=44 w=44
+BUTTON "Move layer 3 towards the room" y=1201 h=44 w=44
+BUTTON "Remove layer 3, Gypsum plasterboard — Rigips Die Leichte 25" y=1201 h=44 w=44
+SUMMARY "Where these numbers come from" y=1261 h=44 w=332
+A "Source for Solid brick — Wienerberger: Wienerberger Sandown technical sheet, Oct" y=1389 h=42 w=332
+A "Source for Wood-fibre board — STEICOinternal: STEICOinternal, manufacturer techn" y=1745 h=42 w=332
+A "Source for Gypsum plasterboard — Rigips: Rigips Die Leichte 25 MR product sheet," y=2083 h=42 w=332
+BUTTON "Check this wall, month by month" y=0 h=0 w=0
+BUTTON "Same wall, insulation outside" y=1326 h=44 w=218
+BUTTON "Change these layers" y=1382 h=44 w=161
+BUTTON "Add a layer" y=1382 h=44 w=120
+BUTTON "Load the example wall" y=1438 h=44 w=179
+A "Physibel, “Introduction to the Glaser method” (B19)" y=1882 h=16 w=322
+A "R1_M10 Research Summary (gov.uk)" y=1999 h=37 w=341
+A "BRE IP 2/05" y=2159 h=16 w=77
+A "Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted)" y=2523 h=58 w=195
+A "STEICOinternal, manufacturer technical specifications" y=2949 h=37 w=194
+A "Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4" y=3336 h=58 w=166
+BUTTON "Check this wall, month by month" y=704 h=44 w=358

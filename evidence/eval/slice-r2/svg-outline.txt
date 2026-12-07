@@ -1,0 +1,298 @@
+
+#### SVG parent=. viewBox=0 0 24 24 w=20 h=20
+svg .lucide lucide-layers width=20 height=20 stroke=currentColor 
+ path . d=M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z ""
+ path . d=M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12 ""
+ path . d=M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17 ""
+
+#### SVG parent=.example-note viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-thermometer-sun width=16 height=16 stroke=currentColor 
+ path . d=M12 9a4 4 0 0 0-2 7.5 ""
+ path . d=M12 3v2 ""
+ path . d=m6.6 18.4-1.4 1.4 ""
+ path . d=M20 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z ""
+ path . d=M4 13H2 ""
+ path . d=M6.34 7.34 4.93 5.93 ""
+
+#### SVG parent=.drawing-holder viewBox=0 0 314 236 w=314 h=236
+svg . width=314 height=236 
+  pattern . width=26 height=13 
+   rect . width=26 height=13 ""
+   path . d=M0 6.5 H26 M13 0 V6.5 M0 6.5 H26 M6.5 6.5 V13 M19.5 6.5 V13 stroke=var(--text-primary) ""
+  pattern . width=10 height=10 
+   rect . width=10 height=10 ""
+   circle .  ""
+   circle .  ""
+  pattern . width=7 height=7 
+   rect . width=7 height=7 ""
+   line . x1=0 x2=0 y1=0 y2=7 stroke=var(--state-fail) ""
+ text .sec-end-label x=16 y=20 "Outside"
+ text .sec-end-label x=298 y=20 "Room"
+ g .  
+  rect . x=16 y=50 width=229.77777777777777 height=112 ""
+  rect . x=16 y=50 width=229.77777777777777 height=112 stroke=var(--text-primary) ""
+ g .  
+  rect . x=245.77777777777777 y=50 width=41.77777777777777 height=112 ""
+  rect . x=245.77777777777777 y=50 width=41.77777777777777 height=112 stroke=var(--text-primary) ""
+ g .  
+  rect . x=287.55555555555554 y=50 width=10.444444444444457 height=112 ""
+  line . x1=290.05555555555554 x2=290.05555555555554 y1=50 y2=162 stroke=var(--text-primary) ""
+  line . x1=295.5 x2=295.5 y1=50 y2=162 stroke=var(--text-primary) ""
+  rect . x=287.55555555555554 y=50 width=10.444444444444457 height=112 stroke=var(--text-primary) ""
+ g .sec-dim  
+  line . x1=17 x2=244.77777777777777 y1=172 y2=172 stroke=var(--text-muted) ""
+  line . x1=17 x2=17 y1=168 y2=176 stroke=var(--text-muted) ""
+  line . x1=244.77777777777777 x2=244.77777777777777 y1=168 y2=176 stroke=var(--text-muted) ""
+  text .sec-dim-label x=130.88888888888889 y=192 "275 mm"
+ g .sec-dim  
+  line . x1=246.77777777777777 x2=286.55555555555554 y1=172 y2=172 stroke=var(--text-muted) ""
+  line . x1=246.77777777777777 x2=246.77777777777777 y1=168 y2=176 stroke=var(--text-muted) ""
+  line . x1=286.55555555555554 x2=286.55555555555554 y1=168 y2=176 stroke=var(--text-muted) ""
+  text .sec-dim-label x=266.66666666666663 y=192 "50 mm"
+ g .sec-dim  
+  line . x1=288.55555555555554 x2=297 y1=172 y2=172 stroke=var(--text-muted) ""
+  line . x1=288.55555555555554 x2=288.55555555555554 y1=168 y2=176 stroke=var(--text-muted) ""
+  line . x1=297 x2=297 y1=168 y2=176 stroke=var(--text-muted) ""
+  line . x1=266.8 x2=266.8 y1=176 y2=198 stroke=var(--text-muted) ""
+  text .sec-dim-label x=266.8 y=208 "12.5 mm"
+ g .  
+  rect . x=240.77777777777777 y=50 width=10 height=112 stroke=var(--state-fail) ""
+  path . d=M 245.77777777777777 46 l -6 -12 h 12 z ""
+  line . x1=245.77777777777777 x2=245.77777777777777 y1=34 y2=24 stroke=var(--state-fail) ""
+  line . x1=245.77777777777777 x2=185.77777777777777 y1=24 y2=24 stroke=var(--state-fail) ""
+  text .sec-wet-label x=179.77777777777777 y=20 "gets wet here — January"
+
+#### SVG parent=.icon-button viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-arrow-up width=18 height=18 stroke=currentColor 
+ path . d=m5 12 7-7 7 7 ""
+ path . d=M12 19V5 ""
+
+#### SVG parent=.icon-button viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-arrow-down width=18 height=18 stroke=currentColor 
+ path . d=M12 5v14 ""
+ path . d=m19 12-7 7-7-7 ""
+
+#### SVG parent=.icon-button danger viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-trash2 width=18 height=18 stroke=currentColor 
+ path . d=M3 6h18 ""
+ path . d=M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6 ""
+ path . d=M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2 ""
+ line . x1=10 x2=10 y1=11 y2=17 ""
+ line . x1=14 x2=14 y1=11 y2=17 ""
+
+#### SVG parent=.icon-button viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-arrow-up width=18 height=18 stroke=currentColor 
+ path . d=m5 12 7-7 7 7 ""
+ path . d=M12 19V5 ""
+
+#### SVG parent=.icon-button viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-arrow-down width=18 height=18 stroke=currentColor 
+ path . d=M12 5v14 ""
+ path . d=m19 12-7 7-7-7 ""
+
+#### SVG parent=.icon-button danger viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-trash2 width=18 height=18 stroke=currentColor 
+ path . d=M3 6h18 ""
+ path . d=M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6 ""
+ path . d=M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2 ""
+ line . x1=10 x2=10 y1=11 y2=17 ""
+ line . x1=14 x2=14 y1=11 y2=17 ""
+
+#### SVG parent=.icon-button viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-arrow-up width=18 height=18 stroke=currentColor 
+ path . d=m5 12 7-7 7 7 ""
+ path . d=M12 19V5 ""
+
+#### SVG parent=.icon-button viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-arrow-down width=18 height=18 stroke=currentColor 
+ path . d=M12 5v14 ""
+ path . d=m19 12-7 7-7-7 ""
+
+#### SVG parent=.icon-button danger viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-trash2 width=18 height=18 stroke=currentColor 
+ path . d=M3 6h18 ""
+ path . d=M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6 ""
+ path . d=M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2 ""
+ line . x1=10 x2=10 y1=11 y2=17 ""
+ line . x1=14 x2=14 y1=11 y2=17 ""
+
+#### SVG parent=.pill-quiet viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-plus width=16 height=16 stroke=currentColor 
+ path . d=M5 12h14 ""
+ path . d=M12 5v14 ""
+
+#### SVG parent=.text-button viewBox=0 0 24 24 w=14 h=14
+svg .lucide lucide-rotate-ccw width=14 height=14 stroke=currentColor 
+ path . d=M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8 ""
+ path . d=M3 3v5h5 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-droplets width=16 height=16 stroke=currentColor 
+ path . d=M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.2 ""
+ path . d=M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-droplets width=16 height=16 stroke=currentColor 
+ path . d=M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.2 ""
+ path . d=M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-droplets width=16 height=16 stroke=currentColor 
+ path . d=M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.2 ""
+ path . d=M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-wind width=16 height=16 stroke=currentColor 
+ path . d=M12.8 19.6A2 2 0 1 0 14 16H2 ""
+ path . d=M17.5 8a2.5 2.5 0 1 1 2 4H2 ""
+ path . d=M9.8 4.4A2 2 0 1 1 11 8H2 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-wind width=16 height=16 stroke=currentColor 
+ path . d=M12.8 19.6A2 2 0 1 0 14 16H2 ""
+ path . d=M17.5 8a2.5 2.5 0 1 1 2 4H2 ""
+ path . d=M9.8 4.4A2 2 0 1 1 11 8H2 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-wind width=16 height=16 stroke=currentColor 
+ path . d=M12.8 19.6A2 2 0 1 0 14 16H2 ""
+ path . d=M17.5 8a2.5 2.5 0 1 1 2 4H2 ""
+ path . d=M9.8 4.4A2 2 0 1 1 11 8H2 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-wind width=16 height=16 stroke=currentColor 
+ path . d=M12.8 19.6A2 2 0 1 0 14 16H2 ""
+ path . d=M17.5 8a2.5 2.5 0 1 1 2 4H2 ""
+ path . d=M9.8 4.4A2 2 0 1 1 11 8H2 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-check width=16 height=16 stroke=currentColor 
+ path . d=M20 6 9 17l-5-5 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-check width=16 height=16 stroke=currentColor 
+ path . d=M20 6 9 17l-5-5 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-check width=16 height=16 stroke=currentColor 
+ path . d=M20 6 9 17l-5-5 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-droplets width=16 height=16 stroke=currentColor 
+ path . d=M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.2 ""
+ path . d=M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97 ""
+
+#### SVG parent=.m-signal viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-droplets width=16 height=16 stroke=currentColor 
+ path . d=M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.2 ""
+ path . d=M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97 ""
+
+#### SVG parent=.chart-holder viewBox=0 0 1004 330 w=1004 h=330
+svg . width=100% height=330 
+  pattern . width=6 height=6 
+   rect . width=6 height=6 ""
+   line . x1=0 x2=0 y1=0 y2=6 stroke=var(--state-fail) ""
+ g .  
+  line . x1=46 x2=946 y1=256.67998299864666 y2=256.67998299864666 stroke=var(--chart-grid) ""
+  text .chart-tick x=38 y=260.67998299864666 "5°C"
+ g .  
+  line . x1=46 x2=946 y1=181.50744859853677 y2=181.50744859853677 stroke=var(--chart-grid) ""
+  text .chart-tick x=38 y=185.50744859853677 "10°C"
+ g .  
+  line . x1=46 x2=946 y1=106.3349141984269 y2=106.3349141984269 stroke=var(--chart-grid) ""
+  text .chart-tick x=38 y=110.3349141984269 "15°C"
+ g .  
+  line . x1=46 x2=946 y1=31.162379798317005 y2=31.162379798317005 stroke=var(--chart-grid) ""
+  text .chart-tick x=38 y=35.162379798317005 "20°C"
+ text .chart-tick x=954 y=280 "0"
+ text .chart-tick x=954 y=173.59694612891346 "1000"
+ text .chart-tick x=954 y=67.19389225782692 "2000"
+ text .chart-tick x=954 y=14 "Pa"
+ line . x1=779.3333333333333 x2=779.3333333333333 y1=24 y2=276 stroke=var(--chart-grid) ""
+ line . x1=912.6666666666666 x2=912.6666666666666 y1=24 y2=276 stroke=var(--chart-grid) ""
+ polygon . points=342.35,173.08 779.33,135.42 779.33,160.17 342.35,173.08 ""
+ polygon . points=779.33,135.42 810.44,134.08 810.44,134.08 779.33,160.17 ""
+ polyline . points=46.00,181.83 779.33,160.17 912.67,48.34 946.00,42.67 stroke=var(--chart-saturation) ""
+ polyline . points=46.00,253.45 779.33,208.23 912.67,52.47 946.00,46.55 stroke=var(--chart-temp) ""
+ polyline . points=46.00,198.62 779.33,160.17 912.67,137.93 946.00,126.80 stroke=var(--chart-vapour) ""
+ g .  
+  line . x1=779.3333333333333 x2=779.3333333333333 y1=24 y2=276 stroke=var(--state-fail) ""
+  path . d=M 779.3333333333333 162.1748522613152 l -7 14 h 14 z ""
+ circle .  ""
+ circle .  ""
+ circle .  ""
+ circle .  ""
+ text .chart-label x=940 y=38.55176032003297 "Temperature"
+ text .chart-label x=52 y=214.61625558305673 "Water the air is holding"
+ text .chart-label x=52 y=173.82980719526722 "Water the air could hold"
+ line . x1=46 x2=946 y1=276 y2=276 stroke=var(--border-strong) ""
+ text .chart-tick x=58 y=294 "0"
+ text .chart-tick x=779.3333333333333 y=294 "275"
+ text .chart-tick x=912.6666666666666 y=294 "325"
+ text .chart-tick x=930 y=294 "338"
+ text .chart-axis-title x=496 y=322 "Depth through the wall, outside to room "
+
+#### SVG parent=.passfail fail viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-circle-x width=18 height=18 stroke=currentColor 
+ circle .  ""
+ path . d=m15 9-6 6 ""
+ path . d=m9 9 6 6 ""
+
+#### SVG parent=.gauge-end pass-end viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-circle-check width=16 height=16 stroke=currentColor 
+ circle .  ""
+ path . d=m9 12 2 2 4-4 ""
+
+#### SVG parent=.gauge-end fail-end viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-circle-x width=16 height=16 stroke=currentColor 
+ circle .  ""
+ path . d=m15 9-6 6 ""
+ path . d=m9 9 6 6 ""
+
+#### SVG parent=.passfail pass viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-circle-check width=18 height=18 stroke=currentColor 
+ circle .  ""
+ path . d=m9 12 2 2 4-4 ""
+
+#### SVG parent=.gauge-end fail-end viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-circle-x width=16 height=16 stroke=currentColor 
+ circle .  ""
+ path . d=m15 9-6 6 ""
+ path . d=m9 9 6 6 ""
+
+#### SVG parent=.gauge-end pass-end viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-circle-check width=16 height=16 stroke=currentColor 
+ circle .  ""
+ path . d=m9 12 2 2 4-4 ""
+
+#### SVG parent=.passfail pass viewBox=0 0 24 24 w=18 h=18
+svg .lucide lucide-circle-check width=18 height=18 stroke=currentColor 
+ circle .  ""
+ path . d=m9 12 2 2 4-4 ""
+
+#### SVG parent=.gauge-end fail-end viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-circle-x width=16 height=16 stroke=currentColor 
+ circle .  ""
+ path . d=m15 9-6 6 ""
+ path . d=m9 9 6 6 ""
+
+#### SVG parent=.gauge-end pass-end viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-circle-check width=16 height=16 stroke=currentColor 
+ circle .  ""
+ path . d=m9 12 2 2 4-4 ""
+
+#### SVG parent=.gauge-end fail-end viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-circle-x width=16 height=16 stroke=currentColor 
+ circle .  ""
+ path . d=m15 9-6 6 ""
+ path . d=m9 9 6 6 ""
+
+#### SVG parent=.gauge-end pass-end viewBox=0 0 24 24 w=16 h=16
+svg .lucide lucide-circle-check width=16 height=16 stroke=currentColor 
+ circle .  ""
+ path . d=m9 12 2 2 4-4 ""
+
+#### SVG parent=.pill-primary viewBox=0 0 24 24 w=17 h=17
+svg .lucide lucide-copy width=17 height=17 stroke=currentColor 
+ rect . x=8 y=8 width=14 height=14 ""
+ path . d=M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2 ""

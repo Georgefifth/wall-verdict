@@ -1,0 +1,72 @@
+[
+  {
+    "ins": "Rigid foam XPS — Jackodur",
+    "finish": "Gypsum plasterboard ",
+    "mm": 60,
+    "rh": 70,
+    "verdict": "No month gets this wall wet inside, and the inside surface also clears both mould-risk limits.",
+    "subline": "No month condenses; the closest the wall came was 104 Pa below the condensation threshold. Risk of black mould: clears both limits (fRsi 0.94, coldest inside surface 19.1 °C).",
+    "action": "What this means for you: this build-up clears the monthly screen. Keep the vapour-open layers on the warm side and re-run if you change any material.",
+    "strip": "Jan Dry 0 | Feb Dry 0 | Mar Dry 0 | Apr Dry 0 | May Dry 0 | Jun Dry 0 | Jul Dry 0 | Aug Dry 0 | Sep Dry 0 | Oct Dry 0 | Nov Dry 0 | Dec Dry 0"
+  },
+  {
+    "ins": "Rigid foam EPS — Jablite",
+    "finish": "Gypsum plasterboard ",
+    "mm": 60,
+    "rh": 70,
+    "verdict": "November to March: water forms between the solid brick and the expanded polystyrene, and it dries out again within the year.",
+    "subline": "Water trapped over the year: 171.5 g/m² (0.171 mm). How much it can dry out: 1107.8 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.94, coldest inside surface 19.1 °C).",
+    "action": "What this means for you: move the insulation to the outside face, or choose a more vapour-open insulation board — then run the check again and compare.",
+    "strip": "Jan Worst Wet +55.5 | Feb Wet +48.9 | Mar Wet +8.0 | Apr Drying −41.0 | May Drying −129.5 | Jun Drying −1.0 | Jul Dry 0 | Aug Dry 0 | Sep Dry 0 | Oct Dry 0 | Nov Wet +13.7 | Dec Wet +45.4"
+  },
+  {
+    "ins": "Wood-fibre board — STEICOinter",
+    "finish": "Lime plaster — Baumi",
+    "mm": 60,
+    "rh": 70,
+    "verdict": "October to April: water forms between the solid brick and the internal wood-fibre board, and it does not fully dry out over the year.",
+    "subline": "Water trapped over the year: 3355.4 g/m² (3.355 mm). How much it can dry out: 2265.6 g/m². 1089.8 g/m² is still stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.94, coldest inside surface 19.0 °C).",
+    "action": "What this means for you: move the insulation to the outside face, or choose a more vapour-open insulation board — then run the check again and compare.",
+    "strip": "Jan Worst Wet +691.5 | Feb Wet +634.4 | Mar Wet +514.4 | Apr Wet +317.8 | May Drying −70.6 | Jun Drying −432.6 | Jul Drying −753.1 | Aug Drying −700.2 | Sep Drying −309.1 | Oct Wet +122.3 | Nov Wet +456.9 | Dec Wet +618.2"
+  },
+  {
+    "ins": "Wood-fibre board — STEICOinter",
+    "finish": "Gypsum plasterboard ",
+    "mm": 25,
+    "rh": 70,
+    "verdict": "October to April: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+    "subline": "Water trapped over the year: 4011.9 g/m² (4.012 mm). How much it can dry out: 4043.9 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.89, coldest inside surface 18.3 °C).",
+    "action": "What this means for you: move the insulation to the outside face, or choose a more vapour-open insulation board — then run the check again and compare.",
+    "strip": "Jan Worst Wet +895.9 | Feb Wet +827.2 | Mar Wet +625.9 | Apr Wet +336.1 | May Drying −250.5 | Jun Drying −776.4 | Jul Drying −1240.2 | Aug Drying −1168.9 | Sep Drying −576.0 | Oct Wet +17.7 | Nov Wet +532.3 | Dec Wet +776.7"
+  },
+  {
+    "ins": "Wood-fibre board — STEICOinter",
+    "finish": "OSB sheathing — EGGE",
+    "mm": 60,
+    "rh": 60,
+    "verdict": "No month gets this wall wet inside, and the inside surface also clears both mould-risk limits.",
+    "subline": "No month condenses; the closest the wall came was 1 Pa below the condensation threshold. Risk of black mould: clears both limits (fRsi 0.94, coldest inside surface 19.1 °C).",
+    "action": "What this means for you: this build-up clears the monthly screen. Keep the vapour-open layers on the warm side and re-run if you change any material.",
+    "strip": "Jan Dry 0 | Feb Dry 0 | Mar Dry 0 | Apr Dry 0 | May Dry 0 | Jun Dry 0 | Jul Dry 0 | Aug Dry 0 | Sep Dry 0 | Oct Dry 0 | Nov Dry 0 | Dec Dry 0"
+  },
+  {
+    "ins": "Blown cellulose — Warmcel",
+    "finish": "OSB sheathing — EGGE",
+    "mm": 60,
+    "rh": 60,
+    "verdict": "January to February: water forms between the solid brick and the blown cellulose, and it dries out again within the year.",
+    "subline": "Water trapped over the year: 7.6 g/m² (0.008 mm). How much it can dry out: 1507.1 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.94, coldest inside surface 19.1 °C).",
+    "action": "What this means for you: move the insulation to the outside face, or choose a more vapour-open insulation board — then run the check again and compare.",
+    "strip": "Jan Worst Wet +4.7 | Feb Wet +2.9 | Mar Drying −7.6 | Apr Dry 0 | May Dry 0 | Jun Dry 0 | Jul Dry 0 | Aug Dry 0 | Sep Dry 0 | Oct Dry 0 | Nov Dry 0 | Dec Dry 0"
+  },
+  {
+    "ins": "Rigid foam PIR — Ediltec",
+    "finish": "Gypsum plasterboard ",
+    "mm": 60,
+    "rh": 60,
+    "verdict": "No month gets this wall wet inside, and the inside surface also clears both mould-risk limits.",
+    "subline": "No month condenses; the closest the wall came was 229 Pa below the condensation threshold. Risk of black mould: clears both limits (fRsi 0.96, coldest inside surface 19.4 °C).",
+    "action": "What this means for you: this build-up clears the monthly screen. Keep the vapour-open layers on the warm side and re-run if you change any material.",
+    "strip": "Jan Dry 0 | Feb Dry 0 | Mar Dry 0 | Apr Dry 0 | May Dry 0 | Jun Dry 0 | Jul Dry 0 | Aug Dry 0 | Sep Dry 0 | Oct Dry 0 | Nov Dry 0 | Dec Dry 0"
+  }
+]

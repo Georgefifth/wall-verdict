@@ -1,0 +1,18 @@
+Note on stranger-*-log.txt (written by the evaluator after the Round 2 runs)
+
+The line "verdict visible 30058 ms after click" in stranger-mobile-log.txt is the same script
+artefact as in Round 1: the script waits for a text pattern that does not match on the mobile layout
+and so hits a 30 s timeout. The mobile click was timed directly instead (click, then poll for
+`.verdict-sentence` plus twelve month cells with requestAnimationFrame polling): the verdict was in the
+DOM 126 ms after the click, placeholder gone, 0 spinner-like elements, 0 page errors
+(`stranger-mobile-03-timed-after-click.png`). The mobile case script agrees: "B verdict (17 ms)"
+(`mobile-case-results.json`, `buildupB_solveMs`).
+
+Likewise `orderOk:false` in `edge-results-2.json` comes from a crude sort of focus positions by y then
+x. Reading the sequence in the same file, focus follows the visual order (name, room air, room moisture,
+weather, then each layer row left to right), with a 3 px focus ring on every stop. Not filed.
+
+Two Round 1 scripts were adapted to the current build, not the product to the scripts:
+`slice-r2-case.mjs` no longer performs the "Move layer 1 towards the room" click after "Compare a
+second build-up" because the copy now keeps the layer order; `slice-r2-edge2.mjs` switches build-ups
+with the desktop "Edit this build-up" control because the segmented control is mobile-only.
