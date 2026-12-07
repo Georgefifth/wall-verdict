@@ -1,0 +1,110 @@
+[
+  {
+    "text": "Jan Worst Wet +377.6 g/m²",
+    "aria": "January: wet, +377.6 grams of water per square metre, worst month. Open the numbers for January.",
+    "rows": [
+      "span.m-worst:Worst",
+      "span.m-word:Wet",
+      "span.m-qty:+377.6 g/m²"
+    ]
+  },
+  {
+    "text": "Feb Wet +353.1 g/m²",
+    "aria": "February: wet, +353.1 grams of water per square metre. Open the numbers for February.",
+    "rows": [
+      "span.m-name:Feb",
+      "span.m-word:Wet",
+      "span.m-qty:+353.1 g/m²"
+    ]
+  },
+  {
+    "text": "Mar Wet +188.8 g/m²",
+    "aria": "March: wet, +188.8 grams of water per square metre. Open the numbers for March.",
+    "rows": [
+      "span.m-name:Mar",
+      "span.m-word:Wet",
+      "span.m-qty:+188.8 g/m²"
+    ]
+  },
+  {
+    "text": "Nov Wet +132.8 g/m²",
+    "aria": "November: wet, +132.8 grams of water per square metre. Open the numbers for November.",
+    "rows": [
+      "span.m-name:Nov",
+      "span.m-word:Wet",
+      "span.m-qty:+132.8 g/m²"
+    ]
+  },
+  {
+    "text": "Dec Wet +295.5 g/m²",
+    "aria": "December: wet, +295.5 grams of water per square metre. Open the numbers for December.",
+    "rows": [
+      "span.m-name:Dec",
+      "span.m-word:Wet",
+      "span.m-qty:+295.5 g/m²"
+    ]
+  },
+  {
+    "text": "Apr Drying −7.7 g/m²",
+    "aria": "April: drying, −7.7 grams of water per square metre. Open the numbers for April.",
+    "rows": [
+      "span.m-name:Apr",
+      "span.m-word:Drying",
+      "span.m-qty:−7.7 g/m²"
+    ]
+  },
+  {
+    "text": "May Drying −433.2 g/m²",
+    "aria": "May: drying, −433.2 grams of water per square metre. Open the numbers for May.",
+    "rows": [
+      "span.m-name:May",
+      "span.m-word:Drying",
+      "span.m-qty:−433.2 g/m²"
+    ]
+  },
+  {
+    "text": "Jun Drying −804.5 g/m²",
+    "aria": "June: drying, −804.5 grams of water per square metre. Open the numbers for June.",
+    "rows": [
+      "span.m-name:Jun",
+      "span.m-word:Drying",
+      "span.m-qty:−804.5 g/m²"
+    ]
+  },
+  {
+    "text": "Jul Drying −102.4 g/m²",
+    "aria": "July: drying, −102.4 grams of water per square metre. Open the numbers for July.",
+    "rows": [
+      "span.m-name:Jul",
+      "span.m-word:Drying",
+      "span.m-qty:−102.4 g/m²"
+    ]
+  },
+  {
+    "text": "Aug Dry 0 g/m²",
+    "aria": "August: dry, 0 grams of water per square metre. Open the numbers for August.",
+    "rows": [
+      "span.m-name:Aug",
+      "span.m-word:Dry",
+      "span.m-qty:0 g/m²"
+    ]
+  },
+  {
+    "text": "Sep Dry 0 g/m²",
+    "aria": "September: dry, 0 grams of water per square metre. Open the numbers for September.",
+    "rows": [
+      "span.m-name:Sep",
+      "span.m-word:Dry",
+      "span.m-qty:0 g/m²"
+    ]
+  },
+  {
+    "text": "Oct Dry 0 g/m²",
+    "aria": "October: dry, 0 grams of water per square metre. Open the numbers for October.",
+    "rows": [
+      "span.m-name:Oct",
+      "span.m-word:Dry",
+      "span.m-qty:0 g/m²"
+    ]
+  }
+]

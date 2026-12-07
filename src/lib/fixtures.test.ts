@@ -1,6 +1,6 @@
 import { afterAll, describe, expect, it } from 'vitest';
 // Computed specifier keeps tsc (no @types/node in this app project) out of the test-only file write.
-const fs = await import('node:' + 'fs') as { writeFileSync(path: string, data: string): void };
+const fs = await import('node:' + 'fs') as { existsSync(path: string): boolean; writeFileSync(path: string, data: string): void };
 import { profile, solveYear } from './glaser';
 import { validateInput } from './input';
 import { climates } from '../data/climates';
@@ -210,5 +210,7 @@ describe('Case 6 — 95 % indoor RH refusal (contract-derived synthetic edge cas
 });
 
 afterAll(() => {
-  fs.writeFileSync('evidence/slice/fixture-runs.json', `${JSON.stringify(observed, null, 2)}\n`);
+  if (fs.existsSync('evidence/slice')) {
+    fs.writeFileSync('evidence/slice/fixture-runs.json', `${JSON.stringify(observed, null, 2)}\n`);
+  }
 });

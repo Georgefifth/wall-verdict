@@ -1,0 +1,71 @@
+[
+ {
+  "rep": 0,
+  "afterTemp": "January outdoor relative humidity in percent",
+  "afterHum": "February outdoor temperature in degrees Cels",
+  "later": [
+   {
+    "at": 400,
+    "focus": "February outdoor temperature in degrees Cels"
+   },
+   {
+    "at": 1500,
+    "focus": "February outdoor temperature in degrees Cels"
+   }
+  ],
+  "afterCheck": "January outdoor relative humidity in percent",
+  "state": {
+   "tag": "custom climate",
+   "sentence": null,
+   "copy": 0,
+   "status": "Run the check to generate your report text.",
+   "activeInvalid": "true"
+  }
+ },
+ {
+  "rep": 1,
+  "afterTemp": "January outdoor relative humidity in percent",
+  "afterHum": "February outdoor temperature in degrees Cels",
+  "later": [
+   {
+    "at": 400,
+    "focus": "February outdoor temperature in degrees Cels"
+   },
+   {
+    "at": 1500,
+    "focus": "February outdoor temperature in degrees Cels"
+   }
+  ],
+  "afterCheck": "January outdoor relative humidity in percent",
+  "state": {
+   "tag": "custom climate",
+   "sentence": null,
+   "copy": 0,
+   "status": "Run the check to generate your report text.",
+   "activeInvalid": "true"
+  }
+ },
+ {
+  "rep": 2,
+  "afterTemp": "January outdoor relative humidity in percent",
+  "afterHum": "February outdoor temperature in degrees Cels",
+  "later": [
+   {
+    "at": 400,
+    "focus": "February outdoor temperature in degrees Cels"
+   },
+   {
+    "at": 1500,
+    "focus": "February outdoor temperature in degrees Cels"
+   }
+  ],
+  "afterCheck": "January outdoor relative humidity in percent",
+  "state": {
+   "tag": "custom climate",
+   "sentence": null,
+   "copy": 0,
+   "status": "Run the check to generate your report text.",
+   "activeInvalid": "true"
+  }
+ }
+]

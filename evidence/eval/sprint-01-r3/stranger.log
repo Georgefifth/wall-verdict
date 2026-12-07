@@ -1,0 +1,216 @@
+{
+ "laptop": {
+  "timeline": [
+   {
+    "t": 1713,
+    "step": "page opened; first screenshot at 1.5 s",
+    "bodyText": "Wall Verdict Will your wall get wet inside? See which month an insulated wall starts to condense, where the water forms, and whether it dries out again — chec"
+   },
+   {
+    "t": 5305,
+    "step": "5 s: what is on screen",
+    "pillTop": 527,
+    "pillBottom": 571,
+    "innerHeight": 625,
+    "fullyVisible": true,
+    "visiblePx": 44
+   },
+   {
+    "t": 5986,
+    "step": "clicked the dark pill; verdict appeared",
+    "ms": 672,
+    "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+    "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle rest",
+    "scrollY": 583
+   },
+   {
+    "t": 6071,
+    "step": "what the stranger sees in the result state",
+    "verdict": true,
+    "subline": true,
+    "limitation": true,
+    "monthStrip": true,
+    "climateToggleOnScreen": true,
+    "eqToggleOnScreen": true,
+    "eqToggleTop": 427
+   },
+   {
+    "t": 6073,
+    "step": "where the new controls are relative to the result view",
+    "climateToggle": {
+     "topInViewport": -318,
+     "pxToScroll": -899,
+     "visibleNow": false
+    },
+    "eqToggle": {
+     "topInViewport": 427,
+     "pxToScroll": -154,
+     "visibleNow": true
+    },
+    "copyReport": {
+     "topInViewport": 2950,
+     "pxToScroll": 2369,
+     "visibleNow": false
+    }
+   },
+   {
+    "t": 6458,
+    "step": "opened 'Customise monthly weather'",
+    "firstRowText": "Jan Outdoor °C % RH"
+   },
+   {
+    "t": 6888,
+    "step": "typed -5 into January",
+    "tag": "custom climate",
+    "note": "Your own outdoor weather, month by month. Values you change are labelled “custom climate” everywhere on this page and marked as user-entered in the copied report — they are never presented as publishe"
+   },
+   {
+    "t": 7220,
+    "step": "reached 'Show worked equations'",
+    "label": "Show worked equations",
+    "visibleText": "Compare a second build-up Where these numbers come from"
+   },
+   {
+    "t": 7652,
+    "step": "opened the worked equations",
+    "firstLines": [
+     "Every number on this sheet, with the formula behind it and this build-up's own values substituted. Symbols: R = resistance to heat flow, λ = how fast heat passes, U = heat leaking through the wall, fRsi = cold-surface factor, Tsi = inside surface temperature, sd = moisture blocked by this layer (m of air), μ = how much the material blocks moisture.",
+     "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+     "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+     "2. Internal wood-fibre board — STEICOinternal, 50 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.05 m ÷ 0.038 W/m·K = 1.316 m²K/W."
+    ]
+   },
+   {
+    "t": 8156,
+    "step": "copied the report",
+    "status": "Copied — this text is safe to paste into an email."
+   }
+  ],
+  "totalSeconds": 8
+ },
+ "mobile": {
+  "timeline": [
+   {
+    "t": 1669,
+    "step": "page opened; first screenshot at 1.5 s",
+    "bodyText": "Wall Verdict Will your wall get wet inside? See which month an insulated wall starts to condense, where the water forms, and whether it dries out again — chec"
+   },
+   {
+    "t": 5245,
+    "step": "5 s: what is on screen",
+    "pillTop": 0,
+    "pillBottom": 0,
+    "innerHeight": 760,
+    "fullyVisible": true,
+    "visiblePx": 0
+   },
+   {
+    "t": 5924,
+    "step": "clicked the dark pill; verdict appeared",
+    "ms": 669,
+    "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+    "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle rest",
+    "scrollY": 1509
+   },
+   {
+    "t": 5980,
+    "step": "what the stranger sees in the result state",
+    "verdict": true,
+    "subline": true,
+    "limitation": true,
+    "monthStrip": false,
+    "climateToggleOnScreen": true,
+    "eqToggleOnScreen": false,
+    "eqToggleTop": 861
+   },
+   {
+    "t": 5982,
+    "step": "where the new controls are relative to the result view",
+    "climateToggle": {
+     "topInViewport": -604,
+     "pxToScroll": -1320,
+     "visibleNow": false
+    },
+    "eqToggle": {
+     "topInViewport": 861,
+     "pxToScroll": 145,
+     "visibleNow": false
+    },
+    "copyReport": {
+     "topInViewport": 5152,
+     "pxToScroll": 4436,
+     "visibleNow": false
+    }
+   },
+   {
+    "t": 6364,
+    "step": "opened 'Customise monthly weather'",
+    "firstRowText": "Jan Outdoor °C % RH"
+   },
+   {
+    "t": 6801,
+    "step": "typed -5 into January",
+    "tag": "custom climate",
+    "note": "Your own outdoor weather, month by month. Values you change are labelled “custom climate” everywhere on this page and marked as user-entered in the copied report — they are never presented as publishe"
+   },
+   {
+    "t": 7115,
+    "step": "reached 'Show worked equations'",
+    "label": "Show worked equations",
+    "visibleText": "Compare a second build-up Where these numbers come from"
+   },
+   {
+    "t": 7541,
+    "step": "opened the worked equations",
+    "firstLines": [
+     "Every number on this sheet, with the formula behind it and this build-up's own values substituted. Symbols: R = resistance to heat flow, λ = how fast heat passes, U = heat leaking through the wall, fRsi = cold-surface factor, Tsi = inside surface temperature, sd = moisture blocked by this layer (m of air), μ = how much the material blocks moisture.",
+     "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+     "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+     "2. Internal wood-fibre board — STEICOinternal, 50 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.05 m ÷ 0.038 W/m·K = 1.316 m²K/W."
+    ]
+   },
+   {
+    "t": 8026,
+    "step": "copied the report",
+    "status": "Copied — this text is safe to paste into an email."
+   }
+  ],
+  "totalSeconds": 8
+ },
+ "edges": {
+  "doubleClickToggle": {
+   "expanded": "false",
+   "panelVisible": false
+  },
+  "tabOrderFromClimateSelect": [
+   "button:Customise monthly weather:true:outline=solid",
+   "input:January outdoor temperature in degrees C::outline=solid",
+   "input:January outdoor relative humidity in per::outline=solid",
+   "input:February outdoor temperature in degrees ::outline=solid",
+   "input:February outdoor relative humidity in pe::outline=solid",
+   "input:March outdoor temperature in degrees Cel::outline=solid",
+   "input:March outdoor relative humidity in perce::outline=solid"
+  ],
+  "reload": {
+   "tagBefore": "custom climate",
+   "tagAfter": "example data",
+   "disclosureAfter": "false",
+   "storage": {
+    "localStorage": 0,
+    "sessionStorage": 0
+   },
+   "verdictAfter": "Your answer will appear here, month by month."
+  },
+  "zoom200": {
+   "scrollWidth": 683,
+   "innerWidth": 683,
+   "editorWidth": 635,
+   "inputMinHeight": 44
+  },
+  "consoleErrors": [],
+  "slowNetwork": {
+   "textAt1500ms": "Wall Verdict — loading calculation sheet…",
+   "renderedAfter": true
+  }
+ }
+}

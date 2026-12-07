@@ -1,0 +1,358 @@
+{
+ "gaugeAnchors": {
+  "A 215 brick / 60 wood-fibre / 12.5 lime plaster, 55 % RH": {
+   "condensed": 763.2,
+   "retained": 0,
+   "u": 0.485,
+   "worstMonth": "January",
+   "coldestMonth": "February",
+   "minTsi": 19,
+   "fRsi": 0.937,
+   "wetDepthsInWorstMonth": [
+    215
+   ],
+   "perMonth": [
+    249.7,
+    235.3,
+    72.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    29.3,
+    176.3
+   ]
+  },
+  "B bundled example with plasterboard -> lime plaster, 70 % RH": {
+   "condensed": 3334.7,
+   "retained": 797.2,
+   "u": 0.532,
+   "worstMonth": "January",
+   "coldestMonth": "February",
+   "minTsi": 18.9,
+   "fRsi": 0.931,
+   "wetDepthsInWorstMonth": [
+    275
+   ],
+   "perMonth": [
+    703.7,
+    647.6,
+    515.2,
+    308.7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    88.8,
+    448.8,
+    621.8
+   ]
+  },
+  "C bundled example, 80 % RH": {
+   "condensed": 5901.6,
+   "retained": 4794.2,
+   "u": 0.521,
+   "worstMonth": "January",
+   "coldestMonth": "February",
+   "minTsi": 19,
+   "fRsi": 0.932,
+   "wetDepthsInWorstMonth": [
+    275
+   ],
+   "perMonth": [
+    1045.3,
+    956.2,
+    856.4,
+    638.5,
+    234.4,
+    0,
+    0,
+    0,
+    0,
+    428.7,
+    778.9,
+    963.2
+   ]
+  }
+ },
+ "edge4": {
+  "render 15 / wood-fibre 50 / plasterboard 12.5, 55 % RH": {
+   "condensed": 622.4,
+   "retained": 0,
+   "u": 0.644,
+   "worstMonth": "January",
+   "coldestMonth": "February",
+   "minTsi": 18.7,
+   "fRsi": 0.916,
+   "wetDepthsInWorstMonth": [
+    15
+   ],
+   "perMonth": [
+    242.6,
+    210.1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    169.7
+   ]
+  },
+  "totalThickness": 77.5
+ },
+ "gaugeScales": [
+  {
+   "value": 763.2,
+   "scale": {
+    "min": 0,
+    "max": 6000,
+    "limit": 0,
+    "value": 763.2,
+    "passIsAbove": false
+   },
+   "pct": null
+  },
+  {
+   "value": 3334.7,
+   "scale": {
+    "min": 0,
+    "max": 6000,
+    "limit": 0,
+    "value": 3334.7,
+    "passIsAbove": false
+   },
+   "pct": null
+  },
+  {
+   "value": 5901.6,
+   "scale": {
+    "min": 0,
+    "max": 6000,
+    "limit": 0,
+    "value": 5901.6,
+    "passIsAbove": false
+   },
+   "pct": null
+  },
+  {
+   "value": 7339.7,
+   "scale": {
+    "min": 0,
+    "max": 8000,
+    "limit": 0,
+    "value": 7339.7,
+    "passIsAbove": false
+   },
+   "pct": null
+  },
+  {
+   "value": 8318.6,
+   "scale": {
+    "min": 0,
+    "max": 10000,
+    "limit": 0,
+    "value": 8318.6,
+    "passIsAbove": false
+   },
+   "pct": null
+  },
+  {
+   "value": 95.4,
+   "scale": {
+    "min": 0,
+    "max": 6000,
+    "limit": 0,
+    "value": 95.4,
+    "passIsAbove": false
+   },
+   "pct": null
+  },
+  {
+   "value": 0.05,
+   "scale": {
+    "min": 0,
+    "max": 6000,
+    "limit": 0,
+    "value": 0.05,
+    "passIsAbove": false
+   },
+   "pct": null
+  },
+  {
+   "value": 100,
+   "scale": {
+    "min": 0,
+    "max": 6000,
+    "limit": 0,
+    "value": 100,
+    "passIsAbove": false
+   },
+   "pct": null
+  }
+ ],
+ "customClimate": {
+  "january": {
+   "name": "January",
+   "days": 31,
+   "temperature": -5,
+   "rh": 84
+  },
+  "name": "Custom monthly climate",
+  "columns": {
+   "Example wall (column 1)": {
+    "condensed": 2011.1,
+    "retained": 0,
+    "u": 0.521,
+    "worstMonth": "January",
+    "coldestMonth": "January",
+    "minTsi": 18.3,
+    "fRsi": 0.932,
+    "wetDepthsInWorstMonth": [
+     275
+    ],
+    "perMonth": [
+     1040.9,
+     353.1,
+     188.8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     132.8,
+     295.5
+    ]
+   },
+   "Example wall (copy) (column 2)": {
+    "condensed": 2011.1,
+    "retained": 0,
+    "u": 0.521,
+    "worstMonth": "January",
+    "coldestMonth": "January",
+    "minTsi": 18.3,
+    "fRsi": 0.932,
+    "wetDepthsInWorstMonth": [
+     275
+    ],
+    "perMonth": [
+     1040.9,
+     353.1,
+     188.8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     132.8,
+     295.5
+    ]
+   },
+   "Un-insulated baseline (column 3 = brick 275 + plasterboard 12.5, insulation removed)": {
+    "condensed": 0,
+    "retained": 0,
+    "u": 1.661,
+    "worstMonth": "August",
+    "coldestMonth": "January",
+    "minTsi": 14.6,
+    "fRsi": 0.784,
+    "wetDepthsInWorstMonth": [],
+    "perMonth": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "mainResultWithCustom": {
+   "condensed": 2011.1,
+   "retained": 0,
+   "u": 0.521,
+   "worstMonth": "January",
+   "coldestMonth": "January",
+   "minTsi": 18.3,
+   "fRsi": 0.932,
+   "wetDepthsInWorstMonth": [
+    275
+   ],
+   "perMonth": [
+    1040.9,
+    353.1,
+    188.8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    132.8,
+    295.5
+   ]
+  }
+ },
+ "workedBundled": {
+  "filmLine": "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+  "rLines": [
+   "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+   "2. Internal wood-fibre board — STEICOinternal, 50 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.05 m ÷ 0.038 W/m·K = 1.316 m²K/W.",
+   "3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.0125 m ÷ 0.25 W/m·K = 0.050 m²K/W."
+  ],
+  "rTotalLine": "Total resistance (R_total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 1.316 + 0.050 + 0.04 = 1.918 m²K/W.",
+  "uLine": "Heat leaking through the wall (U-value): U = 1 / R_total = 1 / 1.918 = 0.521 W/m²K.",
+  "frsiLine": "Cold-surface factor (fRsi) — how close the inside surface is to room temperature: fRsi = 1 − U × Rsi = 1 − 0.521 × 0.13 = 0.932.",
+  "tsiLine": "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.932 × (20 °C − 4.7 °C) = 19.0 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+  "monthNote": "Surface temperature is taken from February, the coldest month; condensation is worst in January.",
+  "sdHeader": "Moisture blocked by each layer (m of air), at the worst month (January): sd = μ × d, where μ is how much the material blocks moisture.",
+  "sdLines": [
+   "1. Solid brick — Wienerberger Sandown Class B: sd = μ × d = 10 × 0.275 m = 2.75 m of air.",
+   "2. Internal wood-fibre board — STEICOinternal: sd = μ × d = 5 × 0.05 m = 0.25 m of air.",
+   "3. Gypsum plasterboard — Rigips Die Leichte 25: sd = μ × d = 10 × 0.0125 m = 0.13 m of air."
+  ],
+  "sdTotalLine": "Total sd = 2.75 + 0.25 + 0.13 = 3.13 m of air — the whole wall resists vapour like 3.13 metres of still air.",
+  "coldestMonth": "February",
+  "worstMonth": "January"
+ },
+ "worked80mm": {
+  "filmLine": "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+  "rLines": [
+   "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+   "2. Internal wood-fibre board — STEICOinternal, 80 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.08 m ÷ 0.038 W/m·K = 2.105 m²K/W.",
+   "3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.0125 m ÷ 0.25 W/m·K = 0.050 m²K/W."
+  ],
+  "rTotalLine": "Total resistance (R_total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 2.105 + 0.050 + 0.04 = 2.707 m²K/W.",
+  "uLine": "Heat leaking through the wall (U-value): U = 1 / R_total = 1 / 2.707 = 0.369 W/m²K.",
+  "frsiLine": "Cold-surface factor (fRsi) — how close the inside surface is to room temperature: fRsi = 1 − U × Rsi = 1 − 0.369 × 0.13 = 0.952.",
+  "tsiLine": "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.952 × (20 °C − 4.7 °C) = 19.3 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+  "monthNote": "Surface temperature is taken from February, the coldest month; condensation is worst in January.",
+  "sdHeader": "Moisture blocked by each layer (m of air), at the worst month (January): sd = μ × d, where μ is how much the material blocks moisture.",
+  "sdLines": [
+   "1. Solid brick — Wienerberger Sandown Class B: sd = μ × d = 10 × 0.275 m = 2.75 m of air.",
+   "2. Internal wood-fibre board — STEICOinternal: sd = μ × d = 5 × 0.08 m = 0.40 m of air.",
+   "3. Gypsum plasterboard — Rigips Die Leichte 25: sd = μ × d = 10 × 0.0125 m = 0.13 m of air."
+  ],
+  "sdTotalLine": "Total sd = 2.75 + 0.40 + 0.13 = 3.27 m of air — the whole wall resists vapour like 3.27 metres of still air.",
+  "coldestMonth": "February",
+  "worstMonth": "January"
+ }
+}

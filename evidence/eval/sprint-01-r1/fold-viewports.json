@@ -1,0 +1,164 @@
+{
+  "1366x625": {
+    "scrollY": 0,
+    "innerHeight": 625,
+    "fonts": 7,
+    "pill": [
+      596,
+      640
+    ],
+    "pillClickable": true,
+    "rows": [
+      470,
+      523,
+      575
+    ],
+    "drawing": [
+      255,
+      525
+    ],
+    "disclosure": [
+      329,
+      373
+    ],
+    "lead": [
+      88,
+      142
+    ]
+  },
+  "1366x657": {
+    "scrollY": 0,
+    "innerHeight": 657,
+    "fonts": 7,
+    "pill": [
+      596,
+      640
+    ],
+    "pillClickable": true,
+    "rows": [
+      470,
+      523,
+      575
+    ],
+    "drawing": [
+      255,
+      525
+    ],
+    "disclosure": [
+      329,
+      373
+    ],
+    "lead": [
+      88,
+      142
+    ]
+  },
+  "1366x768": {
+    "scrollY": 0,
+    "innerHeight": 768,
+    "fonts": 7,
+    "pill": [
+      596,
+      640
+    ],
+    "pillClickable": true,
+    "rows": [
+      470,
+      523,
+      575
+    ],
+    "drawing": [
+      255,
+      525
+    ],
+    "disclosure": [
+      329,
+      373
+    ],
+    "lead": [
+      88,
+      142
+    ]
+  },
+  "1280x720": {
+    "scrollY": 0,
+    "innerHeight": 720,
+    "fonts": 7,
+    "pill": [
+      596,
+      640
+    ],
+    "pillClickable": true,
+    "rows": [
+      470,
+      523,
+      575
+    ],
+    "drawing": [
+      255,
+      525
+    ],
+    "disclosure": [
+      329,
+      373
+    ],
+    "lead": [
+      88,
+      142
+    ]
+  },
+  "1440x900": {
+    "scrollY": 0,
+    "innerHeight": 900,
+    "fonts": 7,
+    "pill": [
+      596,
+      640
+    ],
+    "pillClickable": true,
+    "rows": [
+      470,
+      523,
+      575
+    ],
+    "drawing": [
+      255,
+      525
+    ],
+    "disclosure": [
+      329,
+      373
+    ],
+    "lead": [
+      88,
+      142
+    ]
+  },
+  "1536x864": {
+    "scrollY": 0,
+    "innerHeight": 864,
+    "fonts": 7,
+    "pill": [
+      596,
+      640
+    ],
+    "pillClickable": true,
+    "rows": [
+      470,
+      523,
+      575
+    ],
+    "drawing": [
+      255,
+      525
+    ],
+    "disclosure": [
+      329,
+      373
+    ],
+    "lead": [
+      88,
+      142
+    ]
+  }
+}

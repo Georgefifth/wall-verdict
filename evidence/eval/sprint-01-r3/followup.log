@@ -1,0 +1,1062 @@
+{
+ "invalidRhTiming": {
+  "afterCustomTemp": {
+   "tag": "custom climate",
+   "total": "2011.1",
+   "sentence": "November to March: water forms between t",
+   "edited": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "janTemp": "-5",
+   "janRh": "84",
+   "invalid": 0,
+   "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+   "resetVisible": true
+  },
+  "steps": [
+   {
+    "typed": "100.5",
+    "t+30": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "100.5",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+200": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "100.5",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+800": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "100.5",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+2000": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "100.5",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    }
+   },
+   {
+    "typed": "100000",
+    "t+30": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "100000",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+200": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "100000",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+800": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "100000",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+2000": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "100000",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    }
+   },
+   {
+    "typed": "abc",
+    "t+30": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "abc",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+200": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "abc",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+800": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "abc",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+2000": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "abc",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    }
+   },
+   {
+    "typed": "9",
+    "t+30": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "9",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+200": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "9",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+800": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "9",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+2000": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "9",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    }
+   },
+   {
+    "typed": "84",
+    "t+30": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "84",
+     "invalid": 0,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+200": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "84",
+     "invalid": 0,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+800": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "84",
+     "invalid": 0,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+2000": {
+     "tag": "custom climate",
+     "total": "2011.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "-5",
+     "janRh": "84",
+     "invalid": 0,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    }
+   }
+  ]
+ },
+ "invalidTempTiming": {
+  "afterCustomRh": {
+   "tag": "custom climate",
+   "total": "1290.5",
+   "sentence": "November to March: water forms between t",
+   "edited": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "janTemp": "4.9",
+   "janRh": "50",
+   "invalid": 0,
+   "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+   "resetVisible": true
+  },
+  "steps": [
+   {
+    "typed": "-31",
+    "t+30": {
+     "tag": "custom climate",
+     "total": "1290.5",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+200": {
+     "tag": "custom climate",
+     "total": "1290.5",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+800": {
+     "tag": "custom climate",
+     "total": "1290.5",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+2000": {
+     "tag": "custom climate",
+     "total": "1290.5",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    }
+   },
+   {
+    "typed": "46",
+    "t+30": {
+     "tag": "custom climate",
+     "total": "1290.5",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+200": {
+     "tag": "custom climate",
+     "total": "1290.5",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+800": {
+     "tag": "custom climate",
+     "total": "1290.5",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+2000": {
+     "tag": "custom climate",
+     "total": "1290.5",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 1,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    }
+   },
+   {
+    "typed": "-5",
+    "t+30": {
+     "tag": "custom climate",
+     "total": "1876.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 0,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+200": {
+     "tag": "custom climate",
+     "total": "1876.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 0,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+800": {
+     "tag": "custom climate",
+     "total": "1876.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 0,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    },
+    "t+2000": {
+     "tag": "custom climate",
+     "total": "1876.1",
+     "sentence": "November to March: water forms between t",
+     "edited": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "janTemp": "4.9",
+     "janRh": "50",
+     "invalid": 0,
+     "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+     "resetVisible": true
+    }
+   }
+  ]
+ },
+ "invalidWithComparison": {
+  "before": {
+   "tag": "custom climate",
+   "total": "2011.1",
+   "sentence": "November to March: water forms between t",
+   "edited": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "janTemp": "-5",
+   "janRh": "84",
+   "invalid": 0,
+   "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+   "comparisonWeather": "Outside weather for every column: Custom monthly climate custom climate",
+   "resetVisible": true
+  },
+  "after": {
+   "tag": "custom climate",
+   "total": "2011.1",
+   "sentence": "November to March: water forms between t",
+   "edited": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "janTemp": "-5",
+   "janRh": "abc",
+   "invalid": 1,
+   "sourcesWeather": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK ·",
+   "comparisonWeather": "Outside weather for every column: Custom monthly climate custom climate",
+   "resetVisible": true
+  },
+  "reportLines": [
+   "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+   "The outdoor monthly figures below are user-entered, not published means.",
+   "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf)",
+   "Custom monthly climate — month | outdoor °C | % RH:",
+   "January | -5 | 84 | edited",
+   "Layers, outside → room:",
+   "Layers, outside → room:"
+  ]
+ },
+ "keyboard": {
+  "tabStopsToDisclosure": [
+   "Customise monthly weather [solid 3px]"
+  ],
+  "expandedAfterEnter": "true",
+  "firstStops": [
+   "January outdoor temperature in degrees Celsius",
+   "January outdoor relative humidity in percent",
+   "February outdoor temperature in degrees Celsius"
+  ],
+  "afterInvalid": {
+   "tag": "example data",
+   "total": "1347.8",
+   "sentence": "November to March: water forms between t",
+   "edited": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "janTemp": "4.9",
+   "janRh": "84",
+   "invalid": 1,
+   "sourcesWeather": "Outside weather: UK · London (Heathrow) — example data Example data: BRE IP 2/05, Table 2,",
+   "resetVisible": true,
+   "focus": "February outdoor relative humidity in percent"
+  },
+  "reached": "Check this wall, month by month",
+  "afterCheck": {
+   "tag": "example data",
+   "total": "1347.8",
+   "sentence": "November to March: water forms between t",
+   "edited": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "janTemp": "4.9",
+   "janRh": "84",
+   "invalid": 1,
+   "sourcesWeather": "Outside weather: UK · London (Heathrow) — example data Example data: BRE IP 2/05, Table 2,",
+   "resetVisible": true,
+   "focus": "February outdoor temperature in degrees Celsius"
+  },
+  "afterFix": {
+   "tag": "example data",
+   "total": "1347.8",
+   "sentence": "November to March: water forms between t",
+   "edited": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "janTemp": "4.9",
+   "janRh": "84",
+   "invalid": 1,
+   "sourcesWeather": "Outside weather: UK · London (Heathrow) — example data Example data: BRE IP 2/05, Table 2,",
+   "resetVisible": true
+  }
+ },
+ "tinyGauge": {
+  "rows": [
+   {
+    "rh": 48,
+    "ends": [
+     0,
+     6000
+    ],
+    "flag": "Pass · 0 g/m²",
+    "status": "Pass",
+    "total": 0,
+    "pct": 0,
+    "expected": 0
+   },
+   {
+    "rh": 49,
+    "ends": [
+     0,
+     6000
+    ],
+    "flag": "Fail · 31.9 g/m²",
+    "status": "Fail",
+    "total": 31.9,
+    "pct": 0.53,
+    "expected": 0.53
+   },
+   {
+    "rh": 49.5,
+    "ends": [
+     0,
+     6000
+    ],
+    "flag": "Fail · 63.7 g/m²",
+    "status": "Fail",
+    "total": 63.7,
+    "pct": 1.06,
+    "expected": 1.06
+   },
+   {
+    "rh": 49.8,
+    "ends": [
+     0,
+     6000
+    ],
+    "flag": "Fail · 82.7 g/m²",
+    "status": "Fail",
+    "total": 82.7,
+    "pct": 1.38,
+    "expected": 1.38
+   },
+   {
+    "rh": 49.9,
+    "ends": [
+     0,
+     6000
+    ],
+    "flag": "Fail · 89.1 g/m²",
+    "status": "Fail",
+    "total": 89.1,
+    "pct": 1.48,
+    "expected": 1.48
+   }
+  ],
+  "helper": null
+ }
+}

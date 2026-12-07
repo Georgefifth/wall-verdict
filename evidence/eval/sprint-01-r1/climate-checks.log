@@ -1,0 +1,768 @@
+{
+ "check4": {
+  "beforeExpanded": "false",
+  "afterExpanded": "true",
+  "editor": {
+   "present": true,
+   "visible": true,
+   "rows": 12,
+   "inputs": 24,
+   "nameInputs": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "dialogOpen": 0,
+   "belowToggle": true,
+   "insideForm": true,
+   "url": "https://stem-for-tomorrow.vercel.app/"
+  },
+  "presetValues": [
+   [
+    "4.9",
+    "84"
+   ],
+   [
+    "4.7",
+    "82"
+   ],
+   [
+    "6.9",
+    "77"
+   ],
+   [
+    "8.8",
+    "71"
+   ],
+   [
+    "12.6",
+    "69"
+   ],
+   [
+    "15.7",
+    "69"
+   ],
+   [
+    "17.9",
+    "68"
+   ],
+   [
+    "17.6",
+    "70"
+   ],
+   [
+    "14.9",
+    "75"
+   ],
+   [
+    "11.2",
+    "81"
+   ],
+   [
+    "7.6",
+    "84"
+   ],
+   [
+    "5.9",
+    "86"
+   ]
+  ],
+  "focusRing": {
+   "outlineStyle": "none",
+   "outlineWidth": "3px",
+   "boxShadow": "none"
+  },
+  "afterEnter": {
+   "expanded": "false",
+   "editorVisible": false
+  },
+  "afterSpace": {
+   "expanded": "true",
+   "editorVisible": true
+  }
+ },
+ "check5": {
+  "tagBefore": "example data",
+  "janBefore": "January: wet, +377.6 grams of water per square metre, worst month. Open the numbers for January.",
+  "sublineBefore": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).",
+  "edit": {
+   "tagAfter": "custom climate",
+   "tagMs": 27,
+   "updateMs": 29,
+   "janAfter": "January: wet, +1040.9 grams of water per square metre, worst month. Open the numbers for January.",
+   "janChanged": true,
+   "sublineAfter": "Water trapped over the year: 2011.1 g/m² (2.011 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 18.3 °C).",
+   "sublineChanged": true,
+   "requestsDuringEdit": [
+    "https://stem-for-tomorrow.vercel.app/",
+    "https://stem-for-tomorrow.vercel.app/assets/index-Z5Wv6gYK.js",
+    "https://stem-for-tomorrow.vercel.app/assets/index-DgObX4-J.css",
+    "https://stem-for-tomorrow.vercel.app/assets/fraunces-latin-600-normal-BFCDtZfi.woff2",
+    "https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-400-normal-8Rpg0ruU.woff2",
+    "https://stem-for-tomorrow.vercel.app/assets/spline-sans-mono-latin-400-normal-mUpA6Mve.woff2",
+    "https://stem-for-tomorrow.vercel.app/assets/fraunces-latin-700-normal-CEOla-zY.woff2",
+    "https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-600-normal-Fru-LXNs.woff2",
+    "https://stem-for-tomorrow.vercel.app/assets/spline-sans-mono-latin-500-normal-Cy_wwipl.woff2",
+    "https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-700-normal-BqJmxWdE.woff2",
+    "https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-ext-400-normal-mk90oQqJ.woff2"
+   ],
+   "editedTags": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "janField": "-5"
+  },
+  "requestsDuringEditAll": []
+ },
+ "check7": {
+  "chars": 5592,
+  "status": "Copied — this text is safe to paste into an email.",
+  "sameAsPre": true,
+  "hasCustomMonthlyClimate": true,
+  "hasUserEntered": true,
+  "monthsListed": [
+   {
+    "m": "January",
+    "found": false
+   },
+   {
+    "m": "February",
+    "found": false
+   },
+   {
+    "m": "March",
+    "found": false
+   },
+   {
+    "m": "April",
+    "found": false
+   },
+   {
+    "m": "May",
+    "found": false
+   },
+   {
+    "m": "June",
+    "found": false
+   },
+   {
+    "m": "July",
+    "found": false
+   },
+   {
+    "m": "August",
+    "found": false
+   },
+   {
+    "m": "September",
+    "found": false
+   },
+   {
+    "m": "October",
+    "found": false
+   },
+   {
+    "m": "November",
+    "found": false
+   },
+   {
+    "m": "December",
+    "found": false
+   }
+  ],
+  "editedMarked": [
+   "January | -5 | 84 | edited"
+  ],
+  "sourceLine": [
+   "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf)"
+  ],
+  "lines": [
+   "Wall Verdict — monthly wall screening report",
+   "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+   "The outdoor monthly figures below are user-entered, not published means.",
+   "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf)",
+   "Custom monthly climate — month | outdoor °C | % RH:",
+   "January | -5 | 84 | edited",
+   "February | 4.7 | 82",
+   "March | 6.9 | 77",
+   "April | 8.8 | 71",
+   "May | 12.6 | 69",
+   "June | 15.7 | 69",
+   "July | 17.9 | 68",
+   "August | 17.6 | 70",
+   "September | 14.9 | 75",
+   "October | 11.2 | 81",
+   "November | 7.6 | 84",
+   "December | 5.9 | 86",
+   "Method: monthly Glaser diffusion calculation (BS EN ISO 13788, section 6 method); not certified conformity or building-control approval.",
+   "Public worked-method reference: https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf",
+   "Heat flow: ISO 6946 series calculation, U = 1 / (0.13 + Σ(d/λ) + 0.04); d in metres.",
+   "Surface screening limits: fRsi ≥ 0.75 and Tsi ≥ 15 °C (fixed guidance thresholds, not a humidity-dependent mould prediction).",
+   "Threshold source: government Research into resistance to moisture in buildings, R1_M10 Research Summary: https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf",
+   "Water amounts: g/m²; 1000 g/m² = 1 mm water. Vapour permeability of air: 2 × 10⁻¹⁰ kg/(m·s·Pa).",
+   "Annual cycle starts at the first condensing month following a dry month, from dry interfaces. Potential drying assumes wet condensation planes; actual evaporation is limited by stored condensate.",
+   "One-dimensional steady state solved per month; no moisture storage, no rain, not a WUFI result.",
+   "Also excludes air leakage, capillary transport, junctions, built-in moisture and changing material properties. Product facings/membranes are not implicit. Confirm the actual assembly with a qualified professional.",
+   "",
+   "Example wall — brick, insulated inside",
+   "January, February, March, November, December: water forms between Solid brick — Wienerberger Sandown Class B and Internal wood-fibre board — STEICOinternal; it dries within the annual cycle.",
+   "Layers, outside → room:",
+   "1. Solid brick — Wienerberger (Solid brick — Wienerberger Sandown Class B), 275 mm; λ 0.72 W/(m·K); μ 10; sd 2.750 m. Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted): https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf",
+   "Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.",
+   "Dry brick-unit conductivity, not a measured whole-wall value. The sheet gives tabulated μ 5/10; this row uses 10, the higher endpoint. Mortar, moisture and historic brickwork can differ.",
+   "2. Wood-fibre board — STEICOinternal (Internal wood-fibre board — STEICOinternal), 50 mm; λ 0.038 W/(m·K); μ 5; sd 0.250 m. STEICOinternal, manufacturer technical specifications: https://www.steico.com/uk/products/insulation/internal-wall-insulation/render-boards-for-internal-insulation/steicointernal",
+   "Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.",
+   "Declared λD for the 160 kg/m³ internal insulation board, not solid timber. Intended for internal masonry insulation with a compatible finish. Moisture storage and capillary transport are not represented by the fixed μ.",
+   "3. Gypsum plasterboard — Rigips (Gypsum plasterboard — Rigips Die Leichte 25), 12.5 mm; λ 0.25 W/(m·K); μ 10; sd 0.125 m. Rigips Die Leichte 25 MR product sheet, September 2026, pp. 3–4: https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-mr-plasterboard.pdf",
+   "Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence.",
+   "Paper-faced, moisture-resistant H2 board supplied at 25 mm. Uses dry μ 10; wet μ is 4. The sheet lists sd 0.25 m dry and 0.10 m wet at 25 mm. Other thicknesses in a model are equivalent layers, not a claimed product size.",
+   "U-value: 0.521 W/m²K (ISO 6946 series calculation; no regulatory pass/fail).",
+   "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL.",
+   "Potential drying: 4414.7 g/m² (4.415 mm).",
+   "Retained at cycle end: 0 g/m², limit 0 g/m², PASS. Peak stored: 2011.1 g/m². Cycle begins November.",
+   "Surface: fRsi 0.932 against ≥ 0.75; coldest Tsi 18.3 °C against ≥ 15 °C; PASS.",
+   "Month | formed g/m² | evaporated g/m² | retained g/m² | condensing boundary",
+   "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+   "February | 353.1 | 0 | 1822.4 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+   "March | 188.8 | 0 | 2011.1 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+   "April | 0 | 7.7 | 2003.5 | None",
+   "May | 0 | 433.2 | 1570.2 | None",
+   "June | 0 | 804.5 | 765.7 | None",
+   "July | 0 | 765.7 | 0 | None",
+   "August | 0 | 0 | 0 | None",
+   "September | 0 | 0 | 0 | None",
+   "October | 0 | 0 | 0 | None",
+   "November | 132.8 | 0 | 132.8 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+   "December | 295.5 | 0 | 428.3 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal"
+  ]
+ },
+ "check6": {
+  "tagAfterReset": "example data",
+  "valuesAfterReset": [
+   [
+    "4.9",
+    "84"
+   ],
+   [
+    "4.7",
+    "82"
+   ],
+   [
+    "6.9",
+    "77"
+   ],
+   [
+    "8.8",
+    "71"
+   ],
+   [
+    "12.6",
+    "69"
+   ],
+   [
+    "15.7",
+    "69"
+   ],
+   [
+    "17.9",
+    "68"
+   ],
+   [
+    "17.6",
+    "70"
+   ],
+   [
+    "14.9",
+    "75"
+   ],
+   [
+    "11.2",
+    "81"
+   ],
+   [
+    "7.6",
+    "84"
+   ],
+   [
+    "5.9",
+    "86"
+   ]
+  ],
+  "editedAfterReset": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "verdictSame": true,
+  "sublineSame": true,
+  "monthsSame": true,
+  "checksSame": true,
+  "checksBefore": [
+   {
+    "head": "1 · Condensation, month by month Fail",
+    "flags": [
+     "Fail · 1347.8 g/m²"
+    ],
+    "status": "Fail"
+   },
+   {
+    "head": "2 · Dries out within the year Pass",
+    "flags": [
+     "can dry 4414.7 g/m²"
+    ],
+    "status": "Pass"
+   },
+   {
+    "head": "3 · Risk of black mould on the inside surface Pass",
+    "flags": [
+     "fRsi 0.932",
+     "Tsi 19.0 °C"
+    ],
+    "status": "Pass"
+   },
+   {
+    "head": "4 · Heat leaking through the wall (U-value)",
+    "flags": []
+   }
+  ],
+  "checksAfterReset": [
+   {
+    "head": "1 · Condensation, month by month Fail",
+    "flags": [
+     "Fail · 1347.8 g/m²"
+    ],
+    "status": "Fail"
+   },
+   {
+    "head": "2 · Dries out within the year Pass",
+    "flags": [
+     "can dry 4414.7 g/m²"
+    ],
+    "status": "Pass"
+   },
+   {
+    "head": "3 · Risk of black mould on the inside surface Pass",
+    "flags": [
+     "fRsi 0.932",
+     "Tsi 19.0 °C"
+    ],
+    "status": "Pass"
+   },
+   {
+    "head": "4 · Heat leaking through the wall (U-value)",
+    "flags": []
+   }
+  ],
+  "resetVisible": true
+ },
+ "edge1": {
+  "tempMinus31-blur": {
+   "value": "-31",
+   "commit": "blur",
+   "field": {
+    "value": "-31",
+    "ariaInvalid": "true",
+    "cls": "invalid",
+    "focused": true,
+    "describedBy": "err-climate-0-temperature",
+    "msg": "Enter an outdoor temperature between -30 °C and 45 °C.",
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   },
+   "solveUnchanged": true,
+   "tag": "example data",
+   "otherMonthsIntact": true
+  },
+  "temp46-enter": {
+   "value": "46",
+   "commit": "enter",
+   "field": {
+    "value": "6.9",
+    "ariaInvalid": null,
+    "cls": "",
+    "focused": false,
+    "describedBy": null,
+    "msg": null,
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   },
+   "solveUnchanged": true,
+   "tag": "example data",
+   "otherMonthsIntact": false
+  },
+  "rh9-blur": {
+   "value": "9",
+   "commit": "blur",
+   "field": {
+    "value": "71",
+    "ariaInvalid": null,
+    "cls": "",
+    "focused": false,
+    "describedBy": null,
+    "msg": null,
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   },
+   "solveUnchanged": true,
+   "tag": "example data",
+   "otherMonthsIntact": false
+  },
+  "rh101-blur": {
+   "value": "101",
+   "commit": "blur",
+   "field": {
+    "value": "69",
+    "ariaInvalid": null,
+    "cls": "",
+    "focused": false,
+    "describedBy": null,
+    "msg": null,
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   },
+   "solveUnchanged": true,
+   "tag": "example data",
+   "otherMonthsIntact": false
+  },
+  "tempAbc-blur": {
+   "value": "abc",
+   "commit": "blur",
+   "field": {
+    "value": "15.7",
+    "ariaInvalid": null,
+    "cls": "",
+    "focused": false,
+    "describedBy": null,
+    "msg": null,
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   },
+   "solveUnchanged": true,
+   "tag": "example data",
+   "otherMonthsIntact": false
+  },
+  "tagAfterInvalid": "example data",
+  "checkWithInvalid": {
+   "active": {
+    "aria": "January outdoor temperature in degrees Celsius",
+    "cls": "invalid"
+   },
+   "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).",
+   "unchanged": true
+  },
+  "boundaries": {
+   "temp-30": {
+    "value": "17.9",
+    "ariaInvalid": null,
+    "cls": "",
+    "focused": false,
+    "describedBy": null,
+    "msg": null,
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   },
+   "temp45": {
+    "value": "17.9",
+    "ariaInvalid": null,
+    "cls": "",
+    "focused": false,
+    "describedBy": null,
+    "msg": null,
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   },
+   "rh10": {
+    "value": "68",
+    "ariaInvalid": null,
+    "cls": "",
+    "focused": false,
+    "describedBy": null,
+    "msg": null,
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   },
+   "rh100": {
+    "value": "68",
+    "ariaInvalid": null,
+    "cls": "",
+    "focused": false,
+    "describedBy": null,
+    "msg": null,
+    "type": "text",
+    "inputMode": "decimal",
+    "fontSize": "16px",
+    "height": 44
+   }
+  },
+  "afterReset": {
+   "tag": "example data",
+   "invalidFields": 0
+  }
+ },
+ "edge2": {
+  "weatherLine": "Outside weather for every column: Custom monthly climate custom climate",
+  "weatherTag": "custom climate",
+  "exampleDataTagsInComparison": 0,
+  "sourceLinesInComparison": [],
+  "columns": [
+   {
+    "name": "Example wall — brick, insulated inside",
+    "figures": [
+     "Water trapped g/m² 2011.1",
+     "Left at cycle end g/m² 0",
+     "U W/m²K 0.521",
+     "Risk of black mould Clears limits"
+    ],
+    "months": [
+     "January: wet, +1040.9 grams of water per square metre, worst month",
+     "February: wet, +353.1 grams of water per square metre",
+     "March: wet, +188.8 grams of water per square metre",
+     "April: drying, −7.7 grams of water per square metre",
+     "May: drying, −433.2 grams of water per square metre",
+     "June: drying, −804.5 grams of water per square metre",
+     "July: drying, −765.7 grams of water per square metre",
+     "August: dry, 0 grams of water per square metre",
+     "September: dry, 0 grams of water per square metre",
+     "October: dry, 0 grams of water per square metre",
+     "November: wet, +132.8 grams of water per square metre",
+     "December: wet, +295.5 grams of water per square metre"
+    ]
+   },
+   {
+    "name": "Example wall — brick, insulated inside (copy)",
+    "figures": [
+     "Water trapped g/m² 2011.1",
+     "Left at cycle end g/m² 0",
+     "U W/m²K 0.521",
+     "Risk of black mould Clears limits"
+    ],
+    "months": [
+     "January: wet, +1040.9 grams of water per square metre, worst month",
+     "February: wet, +353.1 grams of water per square metre",
+     "March: wet, +188.8 grams of water per square metre",
+     "April: drying, −7.7 grams of water per square metre",
+     "May: drying, −433.2 grams of water per square metre",
+     "June: drying, −804.5 grams of water per square metre",
+     "July: drying, −765.7 grams of water per square metre",
+     "August: dry, 0 grams of water per square metre",
+     "September: dry, 0 grams of water per square metre",
+     "October: dry, 0 grams of water per square metre",
+     "November: wet, +132.8 grams of water per square metre",
+     "December: wet, +295.5 grams of water per square metre"
+    ]
+   },
+   {
+    "name": "Un-insulated baseline",
+    "figures": [
+     "Water trapped g/m² 0",
+     "Left at cycle end g/m² 0",
+     "U W/m²K 1.661",
+     "Risk of black mould Fails limits"
+    ],
+    "months": [
+     "January: dry, 0 grams of water per square metre",
+     "February: dry, 0 grams of water per square metre",
+     "March: dry, 0 grams of water per square metre",
+     "April: dry, 0 grams of water per square metre",
+     "May: dry, 0 grams of water per square metre",
+     "June: dry, 0 grams of water per square metre",
+     "July: dry, 0 grams of water per square metre",
+     "August: dry, 0 grams of water per square metre",
+     "September: dry, 0 grams of water per square metre",
+     "October: dry, 0 grams of water per square metre",
+     "November: dry, 0 grams of water per square metre",
+     "December: dry, 0 grams of water per square metre"
+    ]
+   }
+  ],
+  "tagsOnPage": [
+   "custom climate @ field",
+   "custom climate @ comparison",
+   "custom climate @ method-columns"
+  ],
+  "sourcesWeatherLine": "Outside weather: Custom monthly climate — custom climate User-entered monthly values, not published means. Starting point: UK · London (Heathrow), published long-term monthly means — Source: BRE IP 2/05 — https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf",
+  "mainResult": {
+   "verdict": "No month gets this wall wet inside, and the cold inside surface still fails the mould-risk screen.",
+   "subline": "No month condenses; the closest the wall came was 95 Pa below the condensation threshold. Risk of black mould: fails the inside-surface temperature limit (coldest inside surface 14.6 °C < 15 °C); fRsi passes (0.78 ≥ 0.75).",
+   "months": [
+    "January: dry, 0 grams of water per square metre. Open the numbers for January.",
+    "February: dry, 0 grams of water per square metre. Open the numbers for February.",
+    "March: dry, 0 grams of water per square metre. Open the numbers for March.",
+    "April: dry, 0 grams of water per square metre. Open the numbers for April.",
+    "May: dry, 0 grams of water per square metre. Open the numbers for May.",
+    "June: dry, 0 grams of water per square metre. Open the numbers for June.",
+    "July: dry, 0 grams of water per square metre. Open the numbers for July.",
+    "August: dry, 0 grams of water per square metre. Open the numbers for August.",
+    "September: dry, 0 grams of water per square metre. Open the numbers for September.",
+    "October: dry, 0 grams of water per square metre. Open the numbers for October.",
+    "November: dry, 0 grams of water per square metre. Open the numbers for November.",
+    "December: dry, 0 grams of water per square metre. Open the numbers for December."
+   ],
+   "checks": [
+    {
+     "head": "1 · Condensation, month by month Pass",
+     "flags": [
+      "Pass · 0 g/m²"
+     ],
+     "status": "Pass"
+    },
+    {
+     "head": "2 · Dries out within the year Pass",
+     "flags": [
+      "can dry 0 g/m²"
+     ],
+     "status": "Pass"
+    },
+    {
+     "head": "3 · Risk of black mould on the inside surface Fail",
+     "flags": [
+      "fRsi 0.784",
+      "Tsi 14.6 °C"
+     ],
+     "status": "Fail"
+    },
+    {
+     "head": "4 · Heat leaking through the wall (U-value)",
+     "flags": []
+    }
+   ]
+  }
+ },
+ "edge2AfterReset": {
+  "weatherLine": "Outside weather for every column: UK · London (Heathrow) example data",
+  "columns": [
+   {
+    "name": "Example wall — brick, insulated inside",
+    "figures": [
+     "Water trapped g/m² 1347.8",
+     "Left at cycle end g/m² 0",
+     "U W/m²K 0.521",
+     "Risk of black mould Clears limits"
+    ]
+   },
+   {
+    "name": "Example wall — brick, insulated inside (copy)",
+    "figures": [
+     "Water trapped g/m² 1347.8",
+     "Left at cycle end g/m² 0",
+     "U W/m²K 0.521",
+     "Risk of black mould Clears limits"
+    ]
+   },
+   {
+    "name": "Un-insulated baseline",
+    "figures": [
+     "Water trapped g/m² 0",
+     "Left at cycle end g/m² 0",
+     "U W/m²K 1.661",
+     "Risk of black mould Clears limits"
+    ]
+   }
+  ]
+ },
+ "edge3": {
+  "tagWithCustom": "custom climate",
+  "editedBefore": 1,
+  "after": {
+   "tag": "example data",
+   "preset": "edinburgh",
+   "values": [
+    [
+     "3.5",
+     "83"
+    ],
+    [
+     "3.7",
+     "81"
+    ],
+    [
+     "5.3",
+     "78"
+    ],
+    [
+     "7",
+     "75"
+    ],
+    [
+     "9.9",
+     "75"
+    ],
+    [
+     "12.8",
+     "75"
+    ],
+    [
+     "14.7",
+     "76"
+    ],
+    [
+     "14.4",
+     "78"
+    ],
+    [
+     "12.1",
+     "80"
+    ],
+    [
+     "9.2",
+     "82"
+    ],
+    [
+     "5.8",
+     "83"
+    ],
+    [
+     "4.3",
+     "84"
+    ]
+   ],
+   "edited": 0,
+   "janTemp": "3.5"
+  }
+ },
+ "consoleErrors": []
+}

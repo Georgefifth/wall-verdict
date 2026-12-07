@@ -1,0 +1,14 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'querySelector')
+    at eval (eval at evaluate (:370:30), <anonymous>:3:352)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at snap (/home/yap/Hack/stem-for-tomorrow/evaluation/scripts/sprint-01-r2-followup.mjs:13:29)
+    at /home/yap/Hack/stem-for-tomorrow/evaluation/scripts/sprint-01-r2-followup.mjs:75:30 {
+  log: []
+}
+
+Node.js v22.22.2

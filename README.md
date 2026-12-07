@@ -3,6 +3,7 @@
 Wall Verdict is a browser tool that tells you in plain language whether a wall build-up traps water or risks black mould — month by month, using the monthly Glaser method of BS EN ISO 13788 (heat conduction and vapour diffusion through the layers, solved once per month against a published climate of monthly means). It is a screening flag, not a WUFI result and not a building-control approval.
 
 Live: https://stem-for-tomorrow.vercel.app
+Source: https://github.com/Georgefifth/wall-verdict
 
 ## See it work in ten seconds
 
@@ -41,7 +42,7 @@ npm run test
 
 ## Tests
 
-134 unit tests (Vitest) cover the solver against published fixtures, the gauge scales, input validation, the custom climate draft (including every comparison column re-solved with the custom months), the worked-equation strings and the report text.
+137 unit tests (Vitest) cover the solver against published fixtures, the gauge scales, input validation, the custom climate draft (including every comparison column re-solved with the custom months), the worked-equation strings and the report text.
 
 ## License
 

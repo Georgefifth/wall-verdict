@@ -1,0 +1,10 @@
+WARN small-text     desktop: 41% of text is under 14px
+WARN jargon-ui      desktop: identifier-style labels such as "Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quot"
+WARN wall-of-text   desktop: 289 words above the fold
+WARN small-text     laptop: 41% of text is under 14px
+WARN jargon-ui      laptop: identifier-style labels such as "Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quot"
+WARN wall-of-text   laptop: 155 words above the fold
+WARN small-text     mobile: 54% of text is under 14px
+WARN jargon-ui      mobile: identifier-style labels such as "https://dam-assets.apps.travisperkins.group/K2BwG/wienerberg"
+
+PROBE OK (8 warnings). Details: evidence/eval/sprint-01-r3/latest.json

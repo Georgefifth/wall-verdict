@@ -1,0 +1,245 @@
+{
+ "report-one-invalid": {
+  "onScreen": {
+   "tag": "custom climate",
+   "total": "2011.1",
+   "jan": "-5/abc",
+   "invalid": 1,
+   "status": ""
+  },
+  "monthStrip": [
+   "+1040.9 grams",
+   "+353.1 grams",
+   "+188.8 grams",
+   "−7.7 grams",
+   "−433.2 grams",
+   "−804.5 grams",
+   "−765.7 grams",
+   null,
+   null,
+   null,
+   "+132.8 grams",
+   "+295.5 grams"
+  ],
+  "header": [
+   "Room: 20 °C, 60 % RH. Outside: UK · London (Heathrow).",
+   "Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year.",
+   "Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf"
+  ],
+  "waterLines": [
+   "Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf",
+   "Annual cycle starts at the first condensing month following a dry month, from dry interfaces. Potential drying assumes wet condensation planes; actual evaporation is limi",
+   "January, February, March, November, December: water forms between Solid brick — Wienerberger Sandown Class B and Internal wood-fibre board — STEICOinternal; it dries with"
+  ],
+  "januaryRows": [
+   "January | 377.6 | 0 | 805.9 | Solid brick — Wienerberger Sandown Class B / Internal wood-f"
+  ],
+  "totals": [
+   "Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year."
+  ],
+  "chars": 5251
+ },
+ "report-two-invalid": {
+  "onScreen": {
+   "tag": "example data",
+   "total": "1347.8",
+   "jan": "-5/abc",
+   "invalid": 1,
+   "status": ""
+  },
+  "monthStrip": [
+   "+377.6 grams",
+   "+353.1 grams",
+   "+188.8 grams",
+   "−7.7 grams",
+   "−433.2 grams",
+   "−804.5 grams",
+   "−102.4 grams",
+   null,
+   null,
+   null,
+   "+132.8 grams",
+   "+295.5 grams"
+  ],
+  "header": [
+   "Room: 20 °C, 60 % RH. Outside: UK · London (Heathrow).",
+   "Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year.",
+   "Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf"
+  ],
+  "waterLines": [
+   "Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf",
+   "Annual cycle starts at the first condensing month following a dry month, from dry interfaces. Potential drying assumes wet condensation planes; actual evaporation is limi",
+   "January, February, March, November, December: water forms between Solid brick — Wienerberger Sandown Class B and Internal wood-fibre board — STEICOinternal; it dries with"
+  ],
+  "januaryRows": [
+   "January | 377.6 | 0 | 805.9 | Solid brick — Wienerberger Sandown Class B / Internal wood-f"
+  ],
+  "totals": [
+   "Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year."
+  ],
+  "chars": 5251
+ },
+ "report-valid-custom": {
+  "onScreen": {
+   "tag": "custom climate",
+   "total": "2011.1",
+   "jan": "-5/84",
+   "invalid": 0,
+   "status": ""
+  },
+  "monthStrip": [
+   "+1040.9 grams",
+   "+353.1 grams",
+   "+188.8 grams",
+   "−7.7 grams",
+   "−433.2 grams",
+   "−804.5 grams",
+   "−765.7 grams",
+   null,
+   null,
+   null,
+   "+132.8 grams",
+   "+295.5 grams"
+  ],
+  "header": [
+   "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+   "The outdoor monthly figures below are user-entered, not published means.",
+   "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.nz/wp-content/uploads/2018/07/B",
+   "Custom monthly climate — month | outdoor °C | % RH:"
+  ],
+  "waterLines": [
+   "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-i",
+   "Annual cycle starts at the first condensing month following a dry month, from dry interfaces. Potential drying assumes wet condensation planes; actual evaporation is limi",
+   "January, February, March, November, December: water forms between Solid brick — Wienerberger Sandown Class B and Internal wood-fibre board — STEICOinternal; it dries with"
+  ],
+  "januaryRows": [
+   "January | -5 | 84 | edited",
+   "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Internal wood"
+  ],
+  "totals": [],
+  "chars": 5592
+ },
+ "keyboard": {
+  "tabStops": [
+   "Material for layer 1, outside to inside [solid 3px]",
+   "Thickness in millimetres for layer 1, Solid brick  [solid 3px]",
+   "Source for Solid brick — Wienerberger: Wienerberge [solid 3px]",
+   "Move layer 1 towards the room [solid 3px]",
+   "Remove layer 1, Solid brick — Wienerberger Sandown [solid 3px]",
+   "Material for layer 2, outside to inside [solid 3px]",
+   "Thickness in millimetres for layer 2, Wood-fibre b [solid 3px]",
+   "Source for Wood-fibre board — STEICOinternal: STEI [solid 3px]",
+   "Move layer 2 towards the outside [solid 3px]",
+   "Move layer 2 towards the room [solid 3px]",
+   "Remove layer 2, Internal wood-fibre board — STEICO [solid 3px]",
+   "Material for layer 3, outside to inside [solid 3px]",
+   "Customise monthly weather [solid 3px]"
+  ],
+  "tabCount": 13,
+  "found": true,
+  "expandedAfterEnter": "true",
+  "firstStops": [
+   "UK · London (Heathrow) UK · Edinburgh (Turnhouse)",
+   "January outdoor temperature in degrees Celsius",
+   "January outdoor relative humidity in percent"
+  ],
+  "afterInvalid": {
+   "tag": "example data",
+   "total": "1347.8",
+   "jan": "4.9/84",
+   "invalid": 0,
+   "status": "",
+   "focus": "UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+  },
+  "reached": "Check this wall, month by month",
+  "afterCheck": {
+   "tag": "example data",
+   "total": "1347.8",
+   "jan": "4.9/84",
+   "invalid": 0,
+   "status": "",
+   "focus": "Check this wall, month by month"
+  },
+  "afterFix": {
+   "tag": "example data",
+   "total": "1347.8",
+   "jan": "4.9/84",
+   "invalid": 0,
+   "status": ""
+  }
+ },
+ "tinyGauge": [
+  {
+   "rh": 48,
+   "ends": [
+    0,
+    6000
+   ],
+   "flag": "Pass · 0 g/m²",
+   "status": "Pass",
+   "total": 0,
+   "pct": 0,
+   "expected": 0
+  },
+  {
+   "rh": 49,
+   "ends": [
+    0,
+    6000
+   ],
+   "flag": "Fail · 31.9 g/m²",
+   "status": "Fail",
+   "total": 31.9,
+   "pct": 0.53,
+   "expected": 0.53
+  },
+  {
+   "rh": 49.5,
+   "ends": [
+    0,
+    6000
+   ],
+   "flag": "Fail · 63.7 g/m²",
+   "status": "Fail",
+   "total": 63.7,
+   "pct": 1.06,
+   "expected": 1.06
+  },
+  {
+   "rh": 49.8,
+   "ends": [
+    0,
+    6000
+   ],
+   "flag": "Fail · 82.7 g/m²",
+   "status": "Fail",
+   "total": 82.7,
+   "pct": 1.38,
+   "expected": 1.38
+  },
+  {
+   "rh": 49.9,
+   "ends": [
+    0,
+    6000
+   ],
+   "flag": "Fail · 89.1 g/m²",
+   "status": "Fail",
+   "total": 89.1,
+   "pct": 1.48,
+   "expected": 1.48
+  },
+  {
+   "rh": 49.95,
+   "ends": [
+    0,
+    6000
+   ],
+   "flag": "Fail · 92.2 g/m²",
+   "status": "Fail",
+   "total": 92.2,
+   "pct": 1.54,
+   "expected": 1.54
+  }
+ ]
+}

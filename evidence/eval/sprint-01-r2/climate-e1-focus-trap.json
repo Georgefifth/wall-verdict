@@ -1,0 +1,284 @@
+{
+  "390": [
+    {
+      "step": "start",
+      "fields": [
+        "4.9/84",
+        "4.7/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": null,
+      "errors": [],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "Jan typed -31, Tab",
+      "fields": [
+        "-31!/84",
+        "4.7/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "January outdoor relative humidity in percent",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "user clicks February temperature",
+      "fields": [
+        "-31!/84",
+        "4.7/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "February outdoor temperature in degrees Celsius",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "user types 10 (meant for February)",
+      "fields": [
+        "-31!/84",
+        "104.7/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "February outdoor temperature in degrees Celsius",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "Tab",
+      "fields": [
+        "-31!/84",
+        "104.7!/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "February outdoor relative humidity in percent",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "user clicks March, types 7, Tab",
+      "fields": [
+        "-31!/84",
+        "104.7!/82",
+        "76.9!/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "March outdoor relative humidity in percent",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    }
+  ],
+  "1366": [
+    {
+      "step": "start",
+      "fields": [
+        "4.9/84",
+        "4.7/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": null,
+      "errors": [],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "Jan typed -31, Tab",
+      "fields": [
+        "-31!/84",
+        "4.7/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "January outdoor relative humidity in percent",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "user clicks February temperature",
+      "fields": [
+        "-31!/84",
+        "4.7/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "February outdoor temperature in degrees Celsius",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "user types 10 (meant for February)",
+      "fields": [
+        "-31!/84",
+        "104.7/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "February outdoor temperature in degrees Celsius",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "Tab",
+      "fields": [
+        "-31!/84",
+        "104.7!/82",
+        "6.9/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "February outdoor relative humidity in percent",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    },
+    {
+      "step": "user clicks March, types 7, Tab",
+      "fields": [
+        "-31!/84",
+        "104.7!/82",
+        "76.9!/77",
+        "8.8/71",
+        "12.6/69",
+        "15.7/69",
+        "17.9/68",
+        "17.6/70",
+        "14.9/75",
+        "11.2/81",
+        "7.6/84",
+        "5.9/86"
+      ],
+      "focus": "March outdoor relative humidity in percent",
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C)."
+    }
+  ]
+}

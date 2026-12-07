@@ -19,14 +19,14 @@ solver output. Everything re-solves offline in the browser; no new network depen
 
 ### Defect fixes
 
-- [ ] Given the live page at 1366x625, when the visitor clicks "Check this wall, month by month" on
+- [x] Given the live page at 1366x625, when the visitor clicks "Check this wall, month by month" on
   the bundled example and the section drawing shows the red wet boundary, then the "gets wet here —
   <Month>" label and its leader line do not intersect the bounding boxes of the "Outside" or "Room"
   labels (measured with `getBoundingClientRect`, 0 px overlap, checked stable at 250 ms and 1.5 s
   after the click), the label's bounding box lies inside the drawing's SVG box, overlaps no other
   text element in the drawing, is not clipped, and its colour against the drawing fill measures at
   least 4.5:1; and the same holds at 1440x900 and at 390x760. Removes Round-2 defect 1 (`evidence/eval/slice-r2/wet-label-laptop-2x.png`).
-- [ ] Given the live page at 1366x625 with the default example build-up, when the visitor reads the
+- [x] Given the live page at 1366x625 with the default example build-up, when the visitor reads the
   closed material pickers, then the second row shows "Wood-fibre board — STEICOinternal" complete —
   no mid-word truncation, no ellipsis inside the visible label (measured as in
   `evidence/eval/slice-r2/fix-checks.json`: the label's text width in the picker's computed font,
@@ -34,7 +34,7 @@ solver output. Everything re-solves offline in the browser; no new network depen
   2x screenshot shows the whole string) — and selecting each of the other 16 picker options one by
   one shows its full `pickerLabel` the same way at 1366x625. Removes Round-2 defect 2
   (`evidence/eval/slice-r2/form-row-2x.png`, `fix-checks.json` `pickerFit[1]`).
-- [ ] Given a solved build-up whose failing condensed total is ≥ 100 g/m², when the condensation
+- [x] Given a solved build-up whose failing condensed total is ≥ 100 g/m², when the condensation
   gauge is drawn, then the rule is one linear scale whose two endpoints are printed on screen, and
   the value pill's centre lies within 1 percentage point of (total − lower endpoint) / (upper
   endpoint − lower endpoint) of the rule, measured with `getBoundingClientRect`. On that scale the
@@ -52,22 +52,22 @@ solver output. Everything re-solves offline in the browser; no new network depen
 
 ### Custom monthly climate editor
 
-- [ ] Given the live page, when the visitor activates the "Customise monthly weather" disclosure
+- [x] Given the live page, when the visitor activates the "Customise monthly weather" disclosure
   under Outside weather, then it expands in place (no new screen, no dialog required) to twelve
   month rows, each with an outdoor temperature field and a relative-humidity field pre-filled from
   the currently selected preset, and the disclosure is keyboard-operable with `aria-expanded`
   reflecting its state.
-- [ ] Given a solved result for the bundled example is on screen with the London preset and the
+- [x] Given a solved result for the bundled example is on screen with the London preset and the
   disclosure is expanded, when the visitor changes January's outdoor temperature to −5 °C and
   leaves the field, then with no further click the climate tag beside "Outside weather" switches
   from "example data" to "custom climate", the January figure in the month strip or the verdict
   sub-line changes within 1 s, and the browser makes 0 network requests between the edit and the
   update (verified with a Playwright request listener — no weather API, no fetch of any kind).
-- [ ] Given a custom climate is active, when the visitor clicks the one-click reset control
+- [x] Given a custom climate is active, when the visitor clicks the one-click reset control
   ("Back to <preset name>"), then all twenty-four fields return to the selected preset's published
   values, the tag switches back from "custom climate" to "example data", and the verdict sentence
   and the four check values are identical to those captured before the edit.
-- [ ] Given a custom climate with at least one edited month, when the visitor copies the report,
+- [x] Given a custom climate with at least one edited month, when the visitor copies the report,
   then the report text contains "Custom monthly climate" (not the preset's source attribution as if
   it were measured data), lists all twelve monthly temperature/RH pairs and marks which months
   were edited, and states that the figures are user-entered rather than published means; the
@@ -75,7 +75,7 @@ solver output. Everything re-solves offline in the browser; no new network depen
 
 ### Worked calculation breakdown
 
-- [ ] Given a solved build-up, when the visitor activates "Show worked equations" on the result,
+- [x] Given a solved build-up, when the visitor activates "Show worked equations" on the result,
   then an inline panel expands (no new screen) showing, with the active build-up's own numbers
   substituted: (a) each layer's resistance R = d/λ and R_total = Rsi + ΣR + Rse with Rsi 0.13 and
   Rse 0.04 m²K/W printed; (b) U = 1/R_total; (c) fRsi = 1 − U·Rsi; (d) Tsi = Te + fRsi·(Ti − Te)
@@ -92,7 +92,7 @@ solver output. Everything re-solves offline in the browser; no new network depen
   line carries the plain words from the `design/ux-contract.md` glossary beside its symbol
   (inside and outside surface film for Rsi and Rse, cold-surface factor for fRsi, "moisture
   blocked by this layer (m of air)" for sd), so no symbol appears alone.
-- [ ] Given the worked-equations panel is open, when the visitor edits a layer thickness or
+- [x] Given the worked-equations panel is open, when the visitor edits a layer thickness or
   material and re-checks, then the panel's substituted numbers update to the new build-up; and the
   toggle is keyboard-operable (Enter and Space toggle it) and shows a focus ring when reached by
   keyboard (computed `outline-style` or `box-shadow` is not `none`), and its collapse returns the
@@ -100,7 +100,7 @@ solver output. Everything re-solves offline in the browser; no new network depen
 
 ### Regressions for the two new controls
 
-- [ ] Given the landing page with the new disclosure and the new toggle, at 1366x625 and
+- [x] Given the landing page with the new disclosure and the new toggle, at 1366x625 and
   390x760, then at 1366x625 the section drawing, the three layer-table rows and the primary
   pill are fully above the fold (each bottom edge ≤ 625 px, `getBoundingClientRect`), and at
   390x760 the headline, the one-sentence purpose, the section drawing and the primary pill are
@@ -108,12 +108,12 @@ solver output. Everything re-solves offline in the browser; no new network depen
   `design/direction.md`; there is no horizontal scrolling (`document.documentElement.scrollWidth`
   ≤ `window.innerWidth`); and exactly one visible button has the primary pill's dark fill
   (`rgb(27, 26, 23)` computed background), so neither new control is a filled dark button.
-- [ ] Given the disclosure is expanded at 390x760, then the twelve month rows fit with no
+- [x] Given the disclosure is expanded at 390x760, then the twelve month rows fit with no
   horizontal scrolling, and every field is at least 44 px tall with text of 16 px or more.
 
 ## Edge cases
 
-- [ ] Given a solved result is on screen and the custom climate disclosure is expanded, when the
+- [x] Given a solved result is on screen and the custom climate disclosure is expanded, when the
   visitor enters an out-of-range or non-numeric value — outdoor temperature −31 or 46 °C (allowed
   range −30 °C to 45 °C), RH 9 or 101 % (allowed range 10 % to 100 %), or "abc" — and leaves the
   field (blur or Enter) or presses "Check this wall, month by month", then validation follows the
@@ -123,16 +123,16 @@ solver output. Everything re-solves offline in the browser; no new network depen
   last valid solve stays on screen (no nonsense is computed from the invalid row), and correcting
   the value re-solves. Unit-tested in an `input.test.ts`-style test for the new climate range
   function.
-- [ ] Given a custom climate is active for build-up B, when the visitor adds a comparison build-up
+- [x] Given a custom climate is active for build-up B, when the visitor adds a comparison build-up
   or the un-insulated baseline, then every column's figures equal a fresh solve of that column's stack against the custom
   climate (`npx vitest run` includes a test that runs `solveYear` for each column's stack with
   the custom climate and compares the printed totals), the weather line above the columns
   carries the same "custom climate" tag as the "Outside weather" row, and no column shows the
   "example data" tag or a preset's source line of its own.
-- [ ] Given a custom climate is active, when the visitor picks a different preset from the climate
+- [x] Given a custom climate is active, when the visitor picks a different preset from the climate
   dropdown, then the custom values are replaced by the newly selected preset (tag returns to
   "example data") — one obvious behaviour, no half-merged state.
-- [ ] Given the stack 15 mm cement-lime render, 50 mm wood-fibre board and 12.5 mm gypsum
+- [x] Given the stack 15 mm cement-lime render, 50 mm wood-fibre board and 12.5 mm gypsum
   plasterboard (outside to inside), room 20 °C / 55 % RH, London preset — which
   `src/lib/glaser.ts` solves as condensing at the render/wood-fibre interface, 15 mm of
   77.5 mm from the outside face, worst month January, 622.4 g/m² over the year — when the
@@ -141,14 +141,14 @@ solver output. Everything re-solves offline in the browser; no new network depen
   end-label row), neither it nor its leader line overlaps the "Outside" or "Room" label
   (0 px, `getBoundingClientRect`, checked 250 ms and 1.5 s after the click), and it never
   leaves the drawing's bounds.
-- [ ] Given the condensation gauge, when the failing total is very large (≥ 5900 g/m²) or very
+- [x] Given the condensation gauge, when the failing total is very large (≥ 5900 g/m²) or very
   small (0.05–100 g/m²), then the pill's centre is within 1 percentage point of the linear
   position computed from the printed endpoints (or, above the printed maximum, the endpoints
   have changed as the gauge check describes), the word "Fail" is shown, and two different totals
   do not share a pill position unless they are within 1 percentage point of each other on the
   scale — the rescale must not become a new autofit where the pill is pinned and only the axis
   numbers move.
-- [ ] Given the worked-equations panel is open, when an edit changes the worst-condensation month
+- [x] Given the worked-equations panel is open, when an edit changes the worst-condensation month
   (e.g. January → November), then the sd table switches to the new month and names it; and when
   an edit changes the coldest month, the Tsi line switches to it and names it.
 

@@ -1,0 +1,218 @@
+[
+  {
+    "mode": "keyboard",
+    "rep": 0,
+    "afterType": {
+      "focus": "February outdoor temperature in degrees Cels",
+      "vals": {
+        "0": "4.9",
+        "1": "abc",
+        "2": "10",
+        "3": "82",
+        "4": "6.9",
+        "5": "77"
+      }
+    },
+    "later": [
+      {
+        "at": 300,
+        "focus": "February outdoor temperature in degrees Cels"
+      },
+      {
+        "at": 1500,
+        "focus": "February outdoor temperature in degrees Cels"
+      }
+    ],
+    "invalid": 1
+  },
+  {
+    "mode": "keyboard",
+    "rep": 1,
+    "afterType": {
+      "focus": "February outdoor temperature in degrees Cels",
+      "vals": {
+        "0": "4.9",
+        "1": "abc",
+        "2": "10",
+        "3": "82",
+        "4": "6.9",
+        "5": "77"
+      }
+    },
+    "later": [
+      {
+        "at": 300,
+        "focus": "February outdoor temperature in degrees Cels"
+      },
+      {
+        "at": 1500,
+        "focus": "February outdoor temperature in degrees Cels"
+      }
+    ],
+    "invalid": 1
+  },
+  {
+    "mode": "click-next",
+    "rep": 0,
+    "afterType": {
+      "focus": "February outdoor temperature in degrees Cels",
+      "vals": {
+        "0": "4.9",
+        "1": "abc",
+        "2": "104.7",
+        "3": "82",
+        "4": "6.9",
+        "5": "77"
+      }
+    },
+    "later": [
+      {
+        "at": 300,
+        "focus": "February outdoor temperature in degrees Cels"
+      },
+      {
+        "at": 1500,
+        "focus": "February outdoor temperature in degrees Cels"
+      }
+    ],
+    "invalid": 1
+  },
+  {
+    "mode": "click-next",
+    "rep": 1,
+    "afterType": {
+      "focus": "February outdoor temperature in degrees Cels",
+      "vals": {
+        "0": "4.9",
+        "1": "abc",
+        "2": "104.7",
+        "3": "82",
+        "4": "6.9",
+        "5": "77"
+      }
+    },
+    "later": [
+      {
+        "at": 300,
+        "focus": "February outdoor temperature in degrees Cels"
+      },
+      {
+        "at": 1500,
+        "focus": "February outdoor temperature in degrees Cels"
+      }
+    ],
+    "invalid": 1
+  },
+  {
+    "mode": "click-other-month",
+    "rep": 0,
+    "afterType": {
+      "focus": "June outdoor temperature in degrees Celsius",
+      "vals": {
+        "0": "4.9",
+        "1": "abc",
+        "2": "4.7",
+        "3": "82",
+        "4": "6.9",
+        "5": "77"
+      }
+    },
+    "later": [
+      {
+        "at": 300,
+        "focus": "June outdoor temperature in degrees Celsius"
+      },
+      {
+        "at": 1500,
+        "focus": "June outdoor temperature in degrees Celsius"
+      }
+    ],
+    "invalid": 1
+  },
+  {
+    "mode": "click-other-month",
+    "rep": 1,
+    "afterType": {
+      "focus": "June outdoor temperature in degrees Celsius",
+      "vals": {
+        "0": "4.9",
+        "1": "abc",
+        "2": "4.7",
+        "3": "82",
+        "4": "6.9",
+        "5": "77"
+      }
+    },
+    "later": [
+      {
+        "at": 300,
+        "focus": "June outdoor temperature in degrees Celsius"
+      },
+      {
+        "at": 1500,
+        "focus": "June outdoor temperature in degrees Celsius"
+      }
+    ],
+    "invalid": 1
+  },
+  {
+    "mode": "back-to-back",
+    "rep": 0,
+    "focusSeries": [
+      {
+        "at": 50,
+        "focus": "February outdoor temperature in degrees Cels"
+      },
+      {
+        "at": 300,
+        "focus": "February outdoor temperature in degrees Cels"
+      },
+      {
+        "at": 1000,
+        "focus": "February outdoor temperature in degrees Cels"
+      }
+    ],
+    "afterType": {
+      "focus": "February outdoor temperature in degrees Cels",
+      "vals": {
+        "0": "-5",
+        "1": "abc",
+        "2": "10",
+        "3": "82",
+        "4": "6.9",
+        "5": "77"
+      }
+    },
+    "invalid": 1
+  },
+  {
+    "mode": "back-to-back",
+    "rep": 1,
+    "focusSeries": [
+      {
+        "at": 50,
+        "focus": "February outdoor temperature in degrees Cels"
+      },
+      {
+        "at": 300,
+        "focus": "February outdoor temperature in degrees Cels"
+      },
+      {
+        "at": 1000,
+        "focus": "February outdoor temperature in degrees Cels"
+      }
+    ],
+    "afterType": {
+      "focus": "February outdoor temperature in degrees Cels",
+      "vals": {
+        "0": "-5",
+        "1": "abc",
+        "2": "10",
+        "3": "82",
+        "4": "6.9",
+        "5": "77"
+      }
+    },
+    "invalid": 1
+  }
+]

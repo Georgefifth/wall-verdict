@@ -1,0 +1,461 @@
+{
+  "invalid": {
+    "jan-t--31-fill-blur": {
+      "afterType": {
+        "value": "-31",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "-31",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C."
+      },
+      "at450": {
+        "value": "-31",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C."
+      },
+      "errorsOnPage": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 498
+    },
+    "mar-t-46-fill-enter": {
+      "afterType": {
+        "value": "46",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "46",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C."
+      },
+      "at450": {
+        "value": "46",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C."
+      },
+      "errorsOnPage": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 498
+    },
+    "mar-t-46-typed-enter": {
+      "afterType": {
+        "value": "46",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "46",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C."
+      },
+      "at450": {
+        "value": "46",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C."
+      },
+      "errorsOnPage": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 488
+    },
+    "apr-rh-9-typed-blur": {
+      "afterType": {
+        "value": "9",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "9",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter a relative humidity between 10 % and 100 %."
+      },
+      "at450": {
+        "value": "9",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter a relative humidity between 10 % and 100 %."
+      },
+      "errorsOnPage": [
+        "Enter a relative humidity between 10 % and 100 %."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 509
+    },
+    "may-rh-101-typed-blur": {
+      "afterType": {
+        "value": "101",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "101",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter a relative humidity between 10 % and 100 %."
+      },
+      "at450": {
+        "value": "101",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter a relative humidity between 10 % and 100 %."
+      },
+      "errorsOnPage": [
+        "Enter a relative humidity between 10 % and 100 %."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 497
+    },
+    "jun-t-abc-typed-blur": {
+      "afterType": {
+        "value": "abc",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "abc",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9."
+      },
+      "at450": {
+        "value": "abc",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9."
+      },
+      "errorsOnPage": [
+        "Outdoor temperature is in degrees Celsius, for example 4.9."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 495
+    },
+    "jul-t-abc-fill-blur": {
+      "afterType": {
+        "value": "abc",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "abc",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9."
+      },
+      "at450": {
+        "value": "abc",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9."
+      },
+      "errorsOnPage": [
+        "Outdoor temperature is in degrees Celsius, for example 4.9."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 507
+    },
+    "aug-rh-9-fill-blur": {
+      "afterType": {
+        "value": "9",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "9",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter a relative humidity between 10 % and 100 %."
+      },
+      "at450": {
+        "value": "9",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter a relative humidity between 10 % and 100 %."
+      },
+      "errorsOnPage": [
+        "Enter a relative humidity between 10 % and 100 %."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 498
+    },
+    "sep-t-blank-typed-blur": {
+      "afterType": {
+        "value": "",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": true,
+        "msg": null
+      },
+      "at60": {
+        "value": "",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9."
+      },
+      "at450": {
+        "value": "",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9."
+      },
+      "errorsOnPage": [
+        "Outdoor temperature is in degrees Celsius, for example 4.9."
+      ],
+      "tag": "example data",
+      "sublineUnchanged": true,
+      "otherMonthsSurvive": true,
+      "ms": 493
+    },
+    "sequence": {
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).",
+      "afterJanInvalid": {
+        "value": "-31",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C."
+      },
+      "afterFebInvalid": {
+        "value": "4.7",
+        "ariaInvalid": null,
+        "cls": "",
+        "focused": false,
+        "msg": null
+      },
+      "janStillInvalid": {
+        "value": "46",
+        "ariaInvalid": "true",
+        "cls": "invalid",
+        "focused": true,
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C."
+      },
+      "validEditWhileInvalid": {
+        "mar": {
+          "value": "77",
+          "ariaInvalid": null,
+          "cls": "",
+          "focused": false,
+          "msg": null
+        },
+        "tag": "example data",
+        "sublineUnchanged": true
+      },
+      "afterCorrectingJan": {
+        "jan": {
+          "value": "-5",
+          "ariaInvalid": null,
+          "cls": "",
+          "focused": false,
+          "msg": null
+        },
+        "feb": {
+          "value": "4.7",
+          "ariaInvalid": null,
+          "cls": "",
+          "focused": false,
+          "msg": null
+        },
+        "errors": [],
+        "tag": "custom climate",
+        "subline": "Water trapped over the year: 2011.1 g/m² (2.011 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 18.3 °C).",
+        "resolved": true
+      },
+      "checkWhileInvalid": {
+        "active": null,
+        "subline": "Water trapped over the year: 2011.1 g/m² (2.011 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 18.3 °C)."
+      },
+      "afterCorrectingFeb": {
+        "feb": {
+          "value": "4.7",
+          "ariaInvalid": null,
+          "cls": "",
+          "focused": false,
+          "msg": null
+        },
+        "tag": "custom climate",
+        "subline": "Water trapped over the year: 2011.1 g/m² (2.011 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 18.3 °C)."
+      }
+    }
+  },
+  "network": {
+    "allRequests": [
+      {
+        "t": 1796673338872,
+        "url": "https://stem-for-tomorrow.vercel.app/",
+        "type": "document",
+        "done": 1796673338944,
+        "sinceLoad": 1,
+        "sinceEdit": -1765,
+        "dur": 72
+      },
+      {
+        "t": 1796673338940,
+        "url": "NAVIGATED https://stem-for-tomorrow.vercel.app/",
+        "sinceLoad": 69,
+        "sinceEdit": -1697,
+        "dur": null
+      },
+      {
+        "t": 1796673338944,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/index-Z5Wv6gYK.js",
+        "type": "script",
+        "done": 1796673338990,
+        "sinceLoad": 73,
+        "sinceEdit": -1693,
+        "dur": 46
+      },
+      {
+        "t": 1796673338944,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/index-DgObX4-J.css",
+        "type": "stylesheet",
+        "done": 1796673338991,
+        "sinceLoad": 73,
+        "sinceEdit": -1693,
+        "dur": 47
+      },
+      {
+        "t": 1796673339031,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/fraunces-latin-600-normal-BFCDtZfi.woff2",
+        "type": "font",
+        "done": 1796673339049,
+        "sinceLoad": 160,
+        "sinceEdit": -1606,
+        "dur": 18
+      },
+      {
+        "t": 1796673339031,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-400-normal-8Rpg0ruU.woff2",
+        "type": "font",
+        "done": 1796673339061,
+        "sinceLoad": 160,
+        "sinceEdit": -1606,
+        "dur": 30
+      },
+      {
+        "t": 1796673339031,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/spline-sans-mono-latin-400-normal-mUpA6Mve.woff2",
+        "type": "font",
+        "done": 1796673339050,
+        "sinceLoad": 160,
+        "sinceEdit": -1606,
+        "dur": 19
+      },
+      {
+        "t": 1796673339031,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/fraunces-latin-700-normal-CEOla-zY.woff2",
+        "type": "font",
+        "done": 1796673339056,
+        "sinceLoad": 160,
+        "sinceEdit": -1606,
+        "dur": 25
+      },
+      {
+        "t": 1796673339031,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-600-normal-Fru-LXNs.woff2",
+        "type": "font",
+        "done": 1796673339051,
+        "sinceLoad": 160,
+        "sinceEdit": -1606,
+        "dur": 20
+      },
+      {
+        "t": 1796673339031,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/spline-sans-mono-latin-500-normal-Cy_wwipl.woff2",
+        "type": "font",
+        "done": 1796673339053,
+        "sinceLoad": 160,
+        "sinceEdit": -1606,
+        "dur": 22
+      },
+      {
+        "t": 1796673339031,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-700-normal-BqJmxWdE.woff2",
+        "type": "font",
+        "done": 1796673339052,
+        "sinceLoad": 160,
+        "sinceEdit": -1606,
+        "dur": 21
+      },
+      {
+        "t": 1796673339127,
+        "url": "https://stem-for-tomorrow.vercel.app/assets/public-sans-latin-ext-400-normal-mk90oQqJ.woff2",
+        "type": "font",
+        "done": 1796673339151,
+        "sinceLoad": 256,
+        "sinceEdit": -1510,
+        "dur": 24
+      }
+    ],
+    "requestsAfterSettled": 0,
+    "serviceWorker": {
+      "serviceWorker": false,
+      "controllers": 1
+    },
+    "resourceEntriesAfterEdit": [],
+    "tag": "custom climate"
+  }
+}

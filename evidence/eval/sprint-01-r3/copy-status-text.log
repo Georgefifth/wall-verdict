@@ -1,0 +1,19 @@
+{
+ "beforeCopy": {
+  "status": "",
+  "tag": "custom climate",
+  "total": "2011.1",
+  "reportCond": "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+ },
+ "buttonEnabled": true,
+ "afterCopy": {
+  "status": "Copied — this text is safe to paste into an email.",
+  "tag": "custom climate",
+  "total": "2011.1",
+  "reportCond": "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+ },
+ "clipboard": {
+  "cond": "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL.",
+  "chars": 5571
+ }
+}

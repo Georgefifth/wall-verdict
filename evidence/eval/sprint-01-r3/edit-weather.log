@@ -1,0 +1,156 @@
+{
+ "keyboard": {
+  "focused": "Edit weather",
+  "expandedBefore": "false",
+  "editWeatherAria": {
+   "expanded": null,
+   "controls": null,
+   "describedby": null
+  },
+  "afterEnter": {
+   "focus": "Edit weather",
+   "expanded": "true",
+   "janTop": 101
+  },
+  "tabAfterEnter": [
+   "January: wet, +377.6 grams of water per square met",
+   "February: wet, +353.1 grams of water per square me",
+   "March: wet, +188.8 grams of water per square metre",
+   "April: drying, −7.7 grams of water per square metr"
+  ],
+  "shiftTabToFirstMonthField": {
+   "presses": 22,
+   "stops": [
+    "Load the example wall",
+    "Add a layer",
+    "Change these layers",
+    "Same wall, insulation outside",
+    "Check this wall, month by month",
+    "Remove layer 3, Gypsum plasterboard — Rigips Die L",
+    "Move layer 3 towards the outside",
+    "Source for Gypsum plasterboard — Rigips: Rigips Di",
+    "Thickness in millimetres for layer 3, Gypsum plast",
+    "Material for layer 3, outside to inside",
+    "Remove layer 2, Internal wood-fibre board — STEICO",
+    "Move layer 2 towards the room",
+    "Move layer 2 towards the outside",
+    "Source for Wood-fibre board — STEICOinternal: STEI",
+    "Thickness in millimetres for layer 2, Wood-fibre b",
+    "Material for layer 2, outside to inside",
+    "Remove layer 1, Solid brick — Wienerberger Sandown",
+    "Move layer 1 towards the room",
+    "Source for Solid brick — Wienerberger: Wienerberge",
+    "Thickness in millimetres for layer 1, Solid brick ",
+    "Material for layer 1, outside to inside",
+    "December outdoor relative humidity in percent"
+   ]
+  }
+ },
+ "editWeatherFlow": {
+  "afterFirstClick": {
+   "form": "example data",
+   "result": "example data",
+   "weather": "Outside weather used: UK · London (Heathrow) example data Edit weather",
+   "total": "1347.8",
+   "expanded": "true",
+   "resetButtons": []
+  },
+  "buttonStillThere": 1,
+  "buttonText": "Edit weather",
+  "afterSecondClick": {
+   "form": "example data",
+   "result": "example data",
+   "weather": "Outside weather used: UK · London (Heathrow) example data Edit weather",
+   "total": "1347.8",
+   "expanded": "true",
+   "resetButtons": []
+  },
+  "afterEdit": {
+   "form": "custom climate",
+   "result": "custom climate",
+   "weather": "Outside weather used: your custom monthly values custom climate Edit weather",
+   "total": "2011.1",
+   "expanded": "true",
+   "resetButtons": [
+    "Back to UK · London (Heathrow)"
+   ]
+  },
+  "afterReset": {
+   "form": "example data",
+   "result": "example data",
+   "weather": "Outside weather used: UK · London (Heathrow) example data Edit weather",
+   "total": "1347.8",
+   "expanded": "true",
+   "resetButtons": []
+  }
+ },
+ "climateSelectFit": {
+  "1366x625": [
+   {
+    "text": "UK · London (Heathrow)",
+    "textPx": 175,
+    "clientPx": 276,
+    "fits": true,
+    "sparePx": 73
+   },
+   {
+    "text": "UK · Edinburgh (Turnhouse)",
+    "textPx": 202,
+    "clientPx": 276,
+    "fits": true,
+    "sparePx": 46
+   }
+  ],
+  "390x760": [
+   {
+    "text": "UK · London (Heathrow)",
+    "textPx": 175,
+    "clientPx": 356,
+    "fits": true,
+    "sparePx": 153
+   },
+   {
+    "text": "UK · Edinburgh (Turnhouse)",
+    "textPx": 202,
+    "clientPx": 356,
+    "fits": true,
+    "sparePx": 126
+   }
+  ]
+ },
+ "editWeatherComparison": {
+  "afterEdit": {
+   "form": "custom climate",
+   "result": "custom climate",
+   "weather": "Outside weather used: your custom monthly values custom climate Edit weather",
+   "total": "2011.1",
+   "expanded": "true",
+   "resetButtons": [
+    "Back to UK · London (Heathrow)"
+   ]
+  },
+  "comparison": {
+   "tags": [
+    "custom climate",
+    "custom climate",
+    "custom climate"
+   ],
+   "texts": [
+    "Outside weather for every column: Custom monthly climate custom climate",
+    "custom climate"
+   ],
+   "totals": [
+    "2011.1"
+   ]
+  },
+  "afterPresetSwitch": {
+   "form": "example data",
+   "result": "example data",
+   "weather": "Outside weather used: UK · Edinburgh (Turnhouse) example data Edit weather",
+   "total": "2134.9",
+   "expanded": "true",
+   "resetButtons": [],
+   "selected": "UK · Edinburgh (Turnhouse)"
+  }
+ }
+}

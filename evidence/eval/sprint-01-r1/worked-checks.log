@@ -1,0 +1,434 @@
+{
+ "check8": {
+  "toggleLabelBefore": "Show worked equations",
+  "expandedBefore": "false",
+  "panelBefore": 0,
+  "expandedAfter": "true",
+  "labelAfter": "Hide worked equations",
+  "intro": "Every number on this sheet, with the formula behind it and this build-up's own values substituted. Symbols: R = resistance to heat flow, λ = how fast heat passes, U = heat leaking through the wall, fRsi = cold-surface factor, Tsi = inside surface temperature, sd = moisture blocked by this layer (m of air), μ = how much the material blocks moisture.",
+  "lines": [
+   "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+   "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+   "2. Internal wood-fibre board — STEICOinternal, 50 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.05 m ÷ 0.038 W/m·K = 1.316 m²K/W.",
+   "3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.0125 m ÷ 0.25 W/m·K = 0.050 m²K/W.",
+   "Total resistance (R_total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 1.316 + 0.050 + 0.04 = 1.918 m²K/W.",
+   "Heat leaking through the wall (U-value): U = 1 / R_total = 1 / 1.918 = 0.521 W/m²K.",
+   "Cold-surface factor (fRsi) — how close the inside surface is to room temperature: fRsi = 1 − U × Rsi = 1 − 0.521 × 0.13 = 0.932.",
+   "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.932 × (20 °C − 4.7 °C) = 19.0 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+   "Surface temperature is taken from February, the coldest month; condensation is worst in January.",
+   "Moisture blocked by each layer (m of air), at the worst month (January): sd = μ × d, where μ is how much the material blocks moisture.",
+   "1. Solid brick — Wienerberger Sandown Class B: sd = μ × d = 10 × 0.275 m = 2.75 m of air.",
+   "2. Internal wood-fibre board — STEICOinternal: sd = μ × d = 5 × 0.05 m = 0.25 m of air.",
+   "3. Gypsum plasterboard — Rigips Die Leichte 25: sd = μ × d = 10 × 0.0125 m = 0.13 m of air.",
+   "Total sd = 2.75 + 0.25 + 0.13 = 3.13 m of air — the whole wall resists vapour like 3.13 metres of still air."
+  ],
+  "facts": {
+   "u": "4 · Heat leaking through the wall (U-value) U = 0.521 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.",
+   "flags": [
+    "Fail · 1347.8 g/m²",
+    "can dry 4414.7 g/m²",
+    "fRsi 0.932",
+    "Tsi 19.0 °C"
+   ],
+   "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).",
+   "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+   "worst": "January: wet, +377.6 grams of water per square metre, worst month. Open the numbers for January.",
+   "layers": [
+    "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+    "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+    "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X"
+   ],
+   "inputs": [
+    "275",
+    "50",
+    "12.5"
+   ],
+   "selects": [
+    "Solid brick — Wienerberger",
+    "Wood-fibre board — STEICOinternal",
+    "Gypsum plasterboard — Rigips"
+   ]
+  },
+  "symbols": [
+   {
+    "text": "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+    "hasR": true,
+    "hasRsi": true,
+    "hasRse": true,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+    "hasR": true,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "2. Internal wood-fibre board — STEICOinternal, 50 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.05 m ÷ 0.038 W/m·K = 1.316 m²K/W.",
+    "hasR": true,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.0125 m ÷ 0.25 W/m·K = 0.050 m²K/W.",
+    "hasR": true,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "Total resistance (R_total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 1.316 + 0.050 + 0.04 = 1.918 m²K/W.",
+    "hasR": true,
+    "hasRsi": true,
+    "hasRse": true,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "Heat leaking through the wall (U-value): U = 1 / R_total = 1 / 1.918 = 0.521 W/m²K.",
+    "hasR": false,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": true,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "Cold-surface factor (fRsi) — how close the inside surface is to room temperature: fRsi = 1 − U × Rsi = 1 − 0.521 × 0.13 = 0.932.",
+    "hasR": false,
+    "hasRsi": true,
+    "hasRse": false,
+    "hasU": true,
+    "hasFrsi": true,
+    "hasTsi": false,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.932 × (20 °C − 4.7 °C) = 19.0 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+    "hasR": false,
+    "hasRsi": true,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": true,
+    "hasTsi": true,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "Surface temperature is taken from February, the coldest month; condensation is worst in January.",
+    "hasR": false,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": false,
+    "words": true
+   },
+   {
+    "text": "Moisture blocked by each layer (m of air), at the worst month (January): sd = μ × d, where μ is how much the material blocks moisture.",
+    "hasR": false,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": true,
+    "words": true
+   },
+   {
+    "text": "1. Solid brick — Wienerberger Sandown Class B: sd = μ × d = 10 × 0.275 m = 2.75 m of air.",
+    "hasR": false,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": true,
+    "words": false
+   },
+   {
+    "text": "2. Internal wood-fibre board — STEICOinternal: sd = μ × d = 5 × 0.05 m = 0.25 m of air.",
+    "hasR": false,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": true,
+    "words": false
+   },
+   {
+    "text": "3. Gypsum plasterboard — Rigips Die Leichte 25: sd = μ × d = 10 × 0.0125 m = 0.13 m of air.",
+    "hasR": false,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": true,
+    "words": false
+   },
+   {
+    "text": "Total sd = 2.75 + 0.25 + 0.13 = 3.13 m of air — the whole wall resists vapour like 3.13 metres of still air.",
+    "hasR": false,
+    "hasRsi": false,
+    "hasRse": false,
+    "hasU": false,
+    "hasFrsi": false,
+    "hasTsi": false,
+    "hasSd": true,
+    "words": false
+   }
+  ],
+  "url": "https://stem-for-tomorrow.vercel.app/"
+ },
+ "check9": {
+  "afterThicknessEdit": {
+   "lines": [
+    "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+    "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+    "2. Internal wood-fibre board — STEICOinternal, 80 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.08 m ÷ 0.038 W/m·K = 2.105 m²K/W.",
+    "3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.0125 m ÷ 0.25 W/m·K = 0.050 m²K/W.",
+    "Total resistance (R_total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 2.105 + 0.050 + 0.04 = 2.707 m²K/W.",
+    "Heat leaking through the wall (U-value): U = 1 / R_total = 1 / 2.707 = 0.369 W/m²K.",
+    "Cold-surface factor (fRsi) — how close the inside surface is to room temperature: fRsi = 1 − U × Rsi = 1 − 0.369 × 0.13 = 0.952.",
+    "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.952 × (20 °C − 4.7 °C) = 19.3 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+    "Surface temperature is taken from February, the coldest month; condensation is worst in January.",
+    "Moisture blocked by each layer (m of air), at the worst month (January): sd = μ × d, where μ is how much the material blocks moisture.",
+    "1. Solid brick — Wienerberger Sandown Class B: sd = μ × d = 10 × 0.275 m = 2.75 m of air.",
+    "2. Internal wood-fibre board — STEICOinternal: sd = μ × d = 5 × 0.08 m = 0.40 m of air.",
+    "3. Gypsum plasterboard — Rigips Die Leichte 25: sd = μ × d = 10 × 0.0125 m = 0.13 m of air.",
+    "Total sd = 2.75 + 0.40 + 0.13 = 3.27 m of air — the whole wall resists vapour like 3.27 metres of still air."
+   ],
+   "facts": {
+    "u": "4 · Heat leaking through the wall (U-value) U = 0.369 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.",
+    "flags": [
+     "Fail · 1300.2 g/m²",
+     "can dry 3093.5 g/m²",
+     "fRsi 0.952",
+     "Tsi 19.3 °C"
+    ],
+    "subline": "Water trapped over the year: 1300.2 g/m² (1.300 mm). How much it can dry out: 3093.5 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.95, coldest inside surface 19.3 °C).",
+    "verdict": "November to April: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+    "worst": "January: wet, +334.3 grams of water per square metre, worst month. Open the numbers for January.",
+    "layers": [
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X"
+    ],
+    "inputs": [
+     "275",
+     "80",
+     "12.5"
+    ],
+    "selects": [
+     "Solid brick — Wienerberger",
+     "Wood-fibre board — STEICOinternal",
+     "Gypsum plasterboard — Rigips"
+    ]
+   },
+   "expanded": "true"
+  },
+  "afterRestore": {
+   "lines": [
+    "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+    "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+    "2. Internal wood-fibre board — STEICOinternal, 50 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.05 m ÷ 0.038 W/m·K = 1.316 m²K/W.",
+    "3. Gypsum plasterboard — Rigips Die Leichte 25, 12.5 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.0125 m ÷ 0.25 W/m·K = 0.050 m²K/W.",
+    "Total resistance (R_total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 1.316 + 0.050 + 0.04 = 1.918 m²K/W.",
+    "Heat leaking through the wall (U-value): U = 1 / R_total = 1 / 1.918 = 0.521 W/m²K.",
+    "Cold-surface factor (fRsi) — how close the inside surface is to room temperature: fRsi = 1 − U × Rsi = 1 − 0.521 × 0.13 = 0.932.",
+    "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.932 × (20 °C − 4.7 °C) = 19.0 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+    "Surface temperature is taken from February, the coldest month; condensation is worst in January.",
+    "Moisture blocked by each layer (m of air), at the worst month (January): sd = μ × d, where μ is how much the material blocks moisture.",
+    "1. Solid brick — Wienerberger Sandown Class B: sd = μ × d = 10 × 0.275 m = 2.75 m of air.",
+    "2. Internal wood-fibre board — STEICOinternal: sd = μ × d = 5 × 0.05 m = 0.25 m of air.",
+    "3. Gypsum plasterboard — Rigips Die Leichte 25: sd = μ × d = 10 × 0.0125 m = 0.13 m of air.",
+    "Total sd = 2.75 + 0.25 + 0.13 = 3.13 m of air — the whole wall resists vapour like 3.13 metres of still air."
+   ]
+  },
+  "arrivedByKeyboard": {
+   "label": "Hide worked equations",
+   "cls": "eq-toggle",
+   "outlineStyle": "solid",
+   "outlineWidth": "3px",
+   "outlineColor": "rgb(20, 81, 107)",
+   "boxShadow": "none",
+   "focusVisible": true
+  },
+  "afterEnter": {
+   "expanded": "false",
+   "label": "Show worked equations",
+   "panelVisible": false,
+   "verdictH": {
+    "x": 117,
+    "y": -1734,
+    "width": 1132,
+    "height": 1861.6875
+   },
+   "sentenceSame": true
+  },
+  "afterSpace": {
+   "expanded": "true",
+   "label": "Hide worked equations",
+   "panelVisible": true,
+   "verdictH": {
+    "x": 117,
+    "y": -1734,
+    "width": 1132,
+    "height": 2577.6875
+   }
+  },
+  "heights": {
+   "beforeCollapse": 2577.6875,
+   "afterCollapse": 1861.6875,
+   "afterReopen": 2577.6875,
+   "delta": -716
+  }
+ },
+ "disclosureFocus": {
+  "label": "Customise monthly weather",
+  "outlineStyle": "solid",
+  "outlineWidth": "3px",
+  "boxShadow": "none",
+  "focusVisible": true
+ },
+ "edge6": {
+  "start": {
+   "facts": {
+    "u": "4 · Heat leaking through the wall (U-value) U = 0.521 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.",
+    "flags": [
+     "Fail · 1347.8 g/m²",
+     "can dry 4414.7 g/m²",
+     "fRsi 0.932",
+     "Tsi 19.0 °C"
+    ],
+    "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).",
+    "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+    "worst": "January: wet, +377.6 grams of water per square metre, worst month. Open the numbers for January.",
+    "layers": [
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X"
+    ],
+    "inputs": [
+     "275",
+     "50",
+     "12.5"
+    ],
+    "selects": [
+     "Solid brick — Wienerberger",
+     "Wood-fibre board — STEICOinternal",
+     "Gypsum plasterboard — Rigips"
+    ]
+   },
+   "note": [
+    "Surface temperature is taken from February, the coldest month; condensation is worst in January."
+   ],
+   "sdHead": [
+    "Moisture blocked by each layer (m of air), at the worst month (January): sd = μ × d, where μ is how much the material blocks moisture."
+   ],
+   "tsi": [
+    "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.932 × (20 °C − 4.7 °C) = 19.0 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+    "Surface temperature is taken from February, the coldest month; condensation is worst in January."
+   ]
+  },
+  "afterNovember": {
+   "facts": {
+    "u": "4 · Heat leaking through the wall (U-value) U = 0.521 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.",
+    "flags": [
+     "Fail · 2480.2 g/m²",
+     "can dry 4414.7 g/m²",
+     "fRsi 0.932",
+     "Tsi 18.0 °C"
+    ],
+    "subline": "Water trapped over the year: 2480.2 g/m² (2.480 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 18.0 °C).",
+    "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+    "worst": "November: wet, +1265.1 grams of water per square metre, worst month. Open the numbers for November.",
+    "layers": [
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X"
+    ],
+    "inputs": [
+     "275",
+     "50",
+     "12.5"
+    ],
+    "selects": [
+     "Solid brick — Wienerberger",
+     "Wood-fibre board — STEICOinternal",
+     "Gypsum plasterboard — Rigips"
+    ]
+   },
+   "note": [],
+   "sdHead": [
+    "Moisture blocked by each layer (m of air), at the worst month (November): sd = μ × d, where μ is how much the material blocks moisture."
+   ],
+   "tsi": [
+    "Inside surface temperature (Tsi) in November, the coldest month: Tsi = Te + fRsi × (Ti − Te) = -10 °C + 0.932 × (20 °C − -10 °C) = 18.0 °C. Te is the outdoor temperature of November; Ti is the room temperature."
+   ]
+  },
+  "afterMarchCold": {
+   "facts": {
+    "u": "4 · Heat leaking through the wall (U-value) U = 0.521 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.",
+    "flags": [
+     "Fail · 4038.8 g/m²",
+     "can dry 4414.7 g/m²",
+     "fRsi 0.932",
+     "Tsi 16.9 °C"
+    ],
+    "subline": "Water trapped over the year: 4038.8 g/m² (4.039 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 16.9 °C).",
+    "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+    "worst": "March: wet, +1747.4 grams of water per square metre, worst month. Open the numbers for March.",
+    "layers": [
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X",
+     "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam X"
+    ],
+    "inputs": [
+     "275",
+     "50",
+     "12.5"
+    ],
+    "selects": [
+     "Solid brick — Wienerberger",
+     "Wood-fibre board — STEICOinternal",
+     "Gypsum plasterboard — Rigips"
+    ]
+   },
+   "note": [],
+   "sdHead": [
+    "Moisture blocked by each layer (m of air), at the worst month (March): sd = μ × d, where μ is how much the material blocks moisture."
+   ],
+   "tsi": [
+    "Inside surface temperature (Tsi) in March, the coldest month: Tsi = Te + fRsi × (Ti − Te) = -25 °C + 0.932 × (20 °C − -25 °C) = 16.9 °C. Te is the outdoor temperature of March; Ti is the room temperature."
+   ]
+  }
+ }
+}

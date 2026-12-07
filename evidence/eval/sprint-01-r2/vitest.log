@@ -1,0 +1,29 @@
+
+ RUN  v2.1.9 /home/yap/Hack/stem-for-tomorrow
+
+ ✓ src/lib/uvalue.test.ts (11 tests) 3ms
+ ✓ src/data/climates.test.ts (2 tests) 3ms
+ ✓ src/lib/gauge.test.ts (7 tests) 5ms
+ ✓ src/lib/input.test.ts (45 tests) 7ms
+stdout | src/lib/representative.test.ts > representative case (spec §Product value) > solves all three build-ups and prints the observed numbers
+foam: U=0.308 condensed=0.0 g/m² drying=0.0 retained=0.0 peak=0.0 wetMonths=0 fRsi=0.960 minTsi=19.4
+fibre: U=0.485 condensed=763.2 g/m² drying=4875.6 retained=0.0 peak=763.2 wetMonths=5 fRsi=0.937 minTsi=19.0
+baseline: U=1.928 condensed=0.0 g/m² drying=0.0 retained=0.0 peak=0.0 wetMonths=0 fRsi=0.749 minTsi=16.2
+
+stdout | src/lib/representative.test.ts > representative case (spec §Product value) > gives the foam build-up a verdict distinct from the bundled example wall
+bundled example: condensed=1347.8 retained=0.0 wetMonths=January,February,March,November,December worst=January interfaces=1
+outside-insulated: condensed=0.0 wetMonths=0
+
+ ✓ src/lib/representative.test.ts (3 tests) 5ms
+ ✓ src/lib/fixtures.test.ts (6 tests) 3ms
+ ✓ src/lib/glaser.test.ts (40 tests) 25ms
+ ✓ src/lib/report.test.ts (5 tests) 8ms
+ ✓ src/lib/equations.test.ts (4 tests) 14ms
+ ✓ src/lib/climate.test.ts (5 tests) 12ms
+ ✓ src/lib/uiVerdict.test.ts (6 tests) 3ms
+
+ Test Files  11 passed (11)
+      Tests  134 passed (134)
+   Start at  04:31:06
+   Duration  288ms (transform 434ms, setup 0ms, collect 916ms, tests 88ms, environment 1ms, prepare 482ms)
+

@@ -1,0 +1,857 @@
+{
+  "caret": {
+    "width": 104,
+    "height": 44,
+    "textAlign": "right",
+    "dir": "ltr",
+    "value": "4.7",
+    "afterCentreClick": {
+      "start": 0,
+      "end": 0,
+      "value": "4.7"
+    },
+    "afterLeftClick": {
+      "start": 0,
+      "end": 0,
+      "value": "4.7"
+    },
+    "afterEndAndType": "4.71"
+  },
+  "hostile": {
+    "base": {
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).",
+      "sentence": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "invalid": 0,
+      "errors": [],
+      "resetVisible": false,
+      "focus": "BUTTON"
+    },
+    "temp": [
+      {
+        "typed": "12345678901234567890",
+        "value": "12345678901234567890",
+        "invalid": "true",
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "1e5",
+        "value": "1e5",
+        "invalid": "true",
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "4,7",
+        "value": "4,7",
+        "invalid": "true",
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": " 5 ",
+        "value": " 5 ",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      },
+      {
+        "typed": "+5",
+        "value": "+5",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      },
+      {
+        "typed": "--5",
+        "value": "--5",
+        "invalid": "true",
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9.",
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      },
+      {
+        "typed": "4.7.3",
+        "value": "4.7.3",
+        "invalid": "true",
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "-30.0",
+        "value": "-30.0",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "2795.7"
+      },
+      {
+        "typed": "45.0",
+        "value": "45.0",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1153.7"
+      },
+      {
+        "typed": "45.5",
+        "value": "45.5",
+        "invalid": "true",
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1153.7"
+      },
+      {
+        "typed": "-30.5",
+        "value": "-30.5",
+        "invalid": "true",
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "45.0001",
+        "value": "45.0001",
+        "invalid": "true",
+        "msg": "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "0",
+        "value": "0",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1715.9"
+      },
+      {
+        "typed": "-0",
+        "value": "-0",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1715.9"
+      },
+      {
+        "typed": "NaN",
+        "value": "NaN",
+        "invalid": "true",
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9.",
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1715.9"
+      },
+      {
+        "typed": "Infinity",
+        "value": "Infinity",
+        "invalid": "true",
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "５",
+        "value": "５",
+        "invalid": "true",
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "١٢",
+        "value": "١٢",
+        "invalid": "true",
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9.",
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": ".5",
+        "value": ".5",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1682.1"
+      },
+      {
+        "typed": "-.5",
+        "value": "-.5",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1748.6"
+      },
+      {
+        "typed": "5.",
+        "value": "5.",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      },
+      {
+        "typed": "00005",
+        "value": "00005",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      },
+      {
+        "typed": "5e0",
+        "value": "5e0",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      },
+      {
+        "typed": "0x5",
+        "value": "0x5",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      },
+      {
+        "typed": "1_000",
+        "value": "1_000",
+        "invalid": "true",
+        "msg": "Outdoor temperature is in degrees Celsius, for example 4.9.",
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      },
+      {
+        "typed": "5\t",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1339.4"
+      }
+    ],
+    "rh": [
+      {
+        "typed": "100.0",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1366.6"
+      },
+      {
+        "typed": "10.0",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1213.7"
+      },
+      {
+        "typed": "9.999",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1213.7"
+      },
+      {
+        "typed": "100.5",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "10.5",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1214.6"
+      },
+      {
+        "typed": "0",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1214.6"
+      },
+      {
+        "typed": "55",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1290.2"
+      },
+      {
+        "typed": "1e2",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1366.6"
+      },
+      {
+        "typed": "55%",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "sublineChanged": true,
+        "total": "1366.6"
+      },
+      {
+        "typed": "١٠٠",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      },
+      {
+        "typed": "100000",
+        "value": "5\t",
+        "invalid": null,
+        "msg": null,
+        "tag": "example data",
+        "sublineChanged": false,
+        "total": "1347.8"
+      }
+    ]
+  },
+  "invalidDraft": {
+    "afterTwoInvalid": {
+      "tag": "example data",
+      "subline": "Water trapped over the year: 1347.8 g/m² (1.348 mm). How much it can dry out: 4414.7 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 19.0 °C).",
+      "sentence": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "invalid": 2,
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C.",
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "resetVisible": true,
+      "focus": "March outdoor temperature in degrees Celsius"
+    },
+    "reportWhileInvalid": {
+      "chars": 5251,
+      "lines": [
+        "Room: 20 °C, 60 % RH. Outside: UK · London (Heathrow).",
+        "Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year.",
+        "Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf",
+        "January, February, March, November, December: water forms between Solid brick — Wienerberger Sandown Class B and Internal wood-fibre board — STEICOinternal; it dries within the annual cycle.",
+        "Layers, outside → room:",
+        "January | 377.6 | 0 | 805.9 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+        "February | 353.1 | 0 | 1159.1 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal"
+      ]
+    },
+    "afterCopy": {
+      "tag": "example data",
+      "invalid": 2
+    },
+    "afterPresetSwitch": {
+      "tag": "example data",
+      "subline": "Water trapped over the year: 2134.9 g/m² (2.135 mm). How much it can dry out: 2198.8 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 18.9 °C).",
+      "sentence": "November to April: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "invalid": 0,
+      "errors": [],
+      "resetVisible": false,
+      "focus": "BUTTON",
+      "jan": "3.5",
+      "febRh": "3.7"
+    },
+    "presetOptions": [
+      "UK · London (Heathrow)",
+      "UK · Edinburgh (Turnhouse)"
+    ],
+    "invalidOnlyNoEdit": {
+      "tag": "example data",
+      "subline": "Water trapped over the year: 2134.9 g/m² (2.135 mm). How much it can dry out: 2198.8 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.93, coldest inside surface 18.9 °C).",
+      "sentence": "November to April: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "invalid": 1,
+      "errors": [
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "resetVisible": false,
+      "focus": "January outdoor relative humidity in percent",
+      "resetCount": 0,
+      "jan": "46",
+      "afterResetClick": null,
+      "janAfter": "46"
+    }
+  },
+  "reportCustomColumns": {
+    "chars": 11522,
+    "customLines": [
+      "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+      "The outdoor monthly figures below are user-entered, not published means.",
+      "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf)",
+      "Custom monthly climate — month | outdoor °C | % RH:"
+    ],
+    "monthRows": [
+      "January | -5 | 84 | edited",
+      "February | 4.7 | 82",
+      "March | 6.9 | 77",
+      "April | 8.8 | 71",
+      "May | 12.6 | 69",
+      "June | 15.7 | 69",
+      "July | 17.9 | 68",
+      "August | 17.6 | 70",
+      "September | 14.9 | 75",
+      "October | 11.2 | 81",
+      "November | 7.6 | 84",
+      "December | 5.9 | 86",
+      "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "February | 353.1 | 0 | 1822.4 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "March | 188.8 | 0 | 2011.1 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "April | 0 | 7.7 | 2003.5 | None",
+      "May | 0 | 433.2 | 1570.2 | None",
+      "June | 0 | 804.5 | 765.7 | None",
+      "July | 0 | 765.7 | 0 | None",
+      "August | 0 | 0 | 0 | None",
+      "September | 0 | 0 | 0 | None",
+      "October | 0 | 0 | 0 | None",
+      "November | 132.8 | 0 | 132.8 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "December | 295.5 | 0 | 428.3 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "February | 353.1 | 0 | 1822.4 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "March | 188.8 | 0 | 2011.1 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "April | 0 | 7.7 | 2003.5 | None",
+      "May | 0 | 433.2 | 1570.2 | None",
+      "June | 0 | 804.5 | 765.7 | None",
+      "July | 0 | 765.7 | 0 | None",
+      "August | 0 | 0 | 0 | None",
+      "September | 0 | 0 | 0 | None",
+      "October | 0 | 0 | 0 | None",
+      "November | 132.8 | 0 | 132.8 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "December | 295.5 | 0 | 428.3 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal",
+      "January | 0 | 0 | 0 | None",
+      "February | 0 | 0 | 0 | None",
+      "March | 0 | 0 | 0 | None",
+      "April | 0 | 0 | 0 | None",
+      "May | 0 | 0 | 0 | None",
+      "June | 0 | 0 | 0 | None",
+      "July | 0 | 0 | 0 | None",
+      "August | 0 | 0 | 0 | None",
+      "September | 0 | 0 | 0 | None",
+      "October | 0 | 0 | 0 | None",
+      "November | 0 | 0 | 0 | None",
+      "December | 0 | 0 | 0 | None"
+    ],
+    "exampleDataMentions": 0,
+    "columnsOnPage": [
+      "Example wall — brick, insulated inside November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year. Jan Worst Wet Feb Wet Mar Wet Apr Drying May Drying Jun Drying Jul Drying Aug Dry Sep Dry O",
+      "Example wall — brick, insulated inside November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year. Jan Worst Wet Feb Wet Mar Wet Apr Drying May Drying Jun Drying Jul Drying Aug Dry Sep Dry O",
+      "Example wall — brick, insulated inside (copy) November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year. Jan Worst Wet Feb Wet Mar Wet Apr Drying May Drying Jun Drying Jul Drying Aug Dry Se",
+      "Un-insulated baselineediting above No month gets this wall wet inside, and the cold inside surface still fails the mould-risk screen. Jan Dry Feb Dry Mar Dry Apr Dry May Dry Jun Dry Jul Dry Aug Dry Sep Dry Oct Dry Nov Dry Dec Dry Water trapped g/m² 0 Left at c"
+    ]
+  },
+  "panel390": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "lineCount": 15,
+    "minFont": 14,
+    "maxLineRight": 357,
+    "panelWidth": 358,
+    "toggleFont": "14px",
+    "toggleH": 44
+  },
+  "panel-4-layers": {
+    "rows": 4,
+    "selects": [
+      "Solid brick — Wienerberger",
+      "Wood-fibre board — STEICOinternal",
+      "Gypsum plasterboard — Rigips",
+      "Cement-lime render — Baumit"
+    ],
+    "inputs": [
+      "275",
+      "50",
+      "12.5",
+      "10"
+    ],
+    "hasToggle": true,
+    "msg": [],
+    "lineCount": 16,
+    "numbered": 8,
+    "first": "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+    "total": "Total resistance (R total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 1.316 + 0.050 + 0.011 + 0.04 = 1.929 m²K/W — how much the whole wall, including both air films, slows down heat.",
+    "tsi": "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.933 × (20 °C − 4.7 °C) = 19.0 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+    "sdTotal": "Total sd = 2.75 + 0.25 + 0.13 + 0.20 = 3.33 m of air — the whole wall resists vapour like 3.33 metres of still air.",
+    "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year."
+  },
+  "panel-2-layers-buttons": [
+    "Move layer 1 towards the outside",
+    "Move layer 1 towards the room",
+    "Remove layer 1, Solid brick — Wienerberger Sandown Class B",
+    "Move layer 2 towards the outside",
+    "Move layer 2 towards the room",
+    "Remove layer 2, Internal wood-fibre board — STEICOinternal",
+    "Move layer 3 towards the outside",
+    "Move layer 3 towards the room",
+    "Remove layer 3, Gypsum plasterboard — Rigips Die Leichte 25"
+  ],
+  "panel-2-layers": {
+    "rows": 2,
+    "selects": [
+      "Solid brick — Wienerberger",
+      "Wood-fibre board — STEICOinternal"
+    ],
+    "inputs": [
+      "275",
+      "50"
+    ],
+    "hasToggle": true,
+    "msg": [],
+    "lineCount": 12,
+    "numbered": 4,
+    "first": "1. Solid brick — Wienerberger Sandown Class B, 275 mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = 0.275 m ÷ 0.72 W/m·K = 0.382 m²K/W.",
+    "total": "Total resistance (R total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 1.316 + 0.04 = 1.868 m²K/W — how much the whole wall, including both air films, slows down heat.",
+    "tsi": "Inside surface temperature (Tsi) in February, the coldest month: Tsi = Te + fRsi × (Ti − Te) = 4.7 °C + 0.930 × (20 °C − 4.7 °C) = 18.9 °C. Te is the outdoor temperature of February; Ti is the room temperature.",
+    "sdTotal": "Total sd = 2.75 + 0.25 = 3.00 m of air — the whole wall resists vapour like 3.00 metres of still air.",
+    "verdict": "November to April: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year."
+  },
+  "panel-1-layers-buttons": [
+    "Move layer 1 towards the outside",
+    "Move layer 1 towards the room",
+    "Remove layer 1, Solid brick — Wienerberger Sandown Class B",
+    "Move layer 2 towards the outside",
+    "Move layer 2 towards the room",
+    "Remove layer 2, Internal wood-fibre board — STEICOinternal",
+    "Move layer 3 towards the outside",
+    "Move layer 3 towards the room",
+    "Remove layer 3, Gypsum plasterboard — Rigips Die Leichte 25"
+  ],
+  "panel-1-layers": {
+    "rows": 1,
+    "selects": [
+      "Solid brick — Wienerberger"
+    ],
+    "inputs": [
+      "275"
+    ],
+    "hasToggle": false,
+    "msg": [
+      "A wall needs at least two layers. Add a layer, or load the example wall.",
+      "That is outside what this method can answer.\n\nA wall needs at least two layers. Add a layer, or load the example wall.\n\nFix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.\n\nLoad the example wall"
+    ],
+    "lineCount": 0,
+    "numbered": 0,
+    "verdict": null
+  },
+  "gaugeSweep": [
+    {
+      "rh": 50,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 95.4 g/m²",
+      "total": 95.4,
+      "pct": 1.59,
+      "expected": 1.59
+    },
+    {
+      "rh": 51,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 159.0 g/m²",
+      "total": 159,
+      "pct": 2.65,
+      "expected": 2.65
+    },
+    {
+      "rh": 52,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 251.0 g/m²",
+      "total": 251,
+      "pct": 4.18,
+      "expected": 4.18
+    },
+    {
+      "rh": 53,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 347.9 g/m²",
+      "total": 347.9,
+      "pct": 5.8,
+      "expected": 5.8
+    },
+    {
+      "rh": 54,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 444.8 g/m²",
+      "total": 444.8,
+      "pct": 7.41,
+      "expected": 7.41
+    },
+    {
+      "rh": 55,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 563.6 g/m²",
+      "total": 563.6,
+      "pct": 9.39,
+      "expected": 9.39
+    },
+    {
+      "rh": 56,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 697.4 g/m²",
+      "total": 697.4,
+      "pct": 11.62,
+      "expected": 11.62
+    },
+    {
+      "rh": 57,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 860.0 g/m²",
+      "total": 860,
+      "pct": 14.33,
+      "expected": 14.33
+    },
+    {
+      "rh": 58,
+      "ends": [
+        0,
+        6000
+      ],
+      "flag": "Fail · 1022.6 g/m²",
+      "total": 1022.6,
+      "pct": 17.04,
+      "expected": 17.04
+    }
+  ],
+  "gaugeFine": [],
+  "keyboard": {
+    "tabFromSelect": {
+      "label": "Material for layer 1, outside to inside",
+      "outline": "solid"
+    },
+    "expandedAfterEnter": "false",
+    "tabStops": [
+      "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+      {
+        "label": "Source for Solid brick — Wienerberger: Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted)",
+        "outline": "solid",
+        "width": "3px"
+      }
+    ],
+    "afterInvalid": {
+      "tag": "example data",
+      "invalid": 0,
+      "focus": "Move layer 1 towards the room"
+    },
+    "reached": "Check this wall, month by month",
+    "afterCheck": {
+      "tag": "example data",
+      "invalid": 0,
+      "focus": "BUTTON"
+    },
+    "afterFix": {
+      "tag": "example data",
+      "invalid": 0,
+      "total": "1347.8"
+    }
+  },
+  "regress": {
+    "indoorRh91": {
+      "errors": [
+        "That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment.",
+        "That is outside what this method can answer.\n\nThat humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment.\n\nFix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept."
+      ]
+    },
+    "doubleClickCheck": {
+      "sentence": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "verdictPanels": 1,
+      "eqToggles": 1
+    },
+    "editor360": {
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "minInputH": 44,
+      "overflowing": 0
+    }
+  },
+  "invalidRhWithCustomTemp": {
+    "applied": {
+      "tag": "custom climate",
+      "total": "2011.1"
+    },
+    "rows": [
+      {
+        "typed": "100.5",
+        "value": "100.5",
+        "invalid": "true",
+        "msg": "Enter a relative humidity between 10 % and 100 %.",
+        "tag": "custom climate",
+        "total": "2011.1",
+        "janTemp": "-5",
+        "errors": 1
+      },
+      {
+        "typed": "100000",
+        "value": "100000",
+        "invalid": "true",
+        "msg": "Enter a relative humidity between 10 % and 100 %.",
+        "tag": "example data",
+        "total": "1347.8",
+        "janTemp": "-5",
+        "errors": 1
+      },
+      {
+        "typed": "١٢",
+        "value": "١٢",
+        "invalid": "true",
+        "msg": "Relative humidity is a percentage, for example 84.",
+        "tag": "example data",
+        "total": "1347.8",
+        "janTemp": "-5",
+        "errors": 1
+      },
+      {
+        "typed": "abc",
+        "value": "abc",
+        "invalid": "true",
+        "msg": "Relative humidity is a percentage, for example 84.",
+        "tag": "example data",
+        "total": "1347.8",
+        "janTemp": "-5",
+        "errors": 1
+      },
+      {
+        "typed": "0",
+        "value": "0",
+        "invalid": "true",
+        "msg": "Enter a relative humidity between 10 % and 100 %.",
+        "tag": "example data",
+        "total": "1347.8",
+        "janTemp": "-5",
+        "errors": 1
+      },
+      {
+        "typed": "9.999",
+        "value": "9.999",
+        "invalid": "true",
+        "msg": "Enter a relative humidity between 10 % and 100 %.",
+        "tag": "example data",
+        "total": "1347.8",
+        "janTemp": "-5",
+        "errors": 1
+      },
+      {
+        "typed": "101",
+        "value": "101",
+        "invalid": "true",
+        "msg": "Enter a relative humidity between 10 % and 100 %.",
+        "tag": "example data",
+        "total": "1347.8",
+        "janTemp": "-5",
+        "errors": 1
+      },
+      {
+        "typed": "-5",
+        "value": "-5",
+        "invalid": "true",
+        "msg": "Enter a relative humidity between 10 % and 100 %.",
+        "tag": "example data",
+        "total": "1347.8",
+        "janTemp": "-5",
+        "errors": 1
+      },
+      {
+        "typed": "10",
+        "value": "10",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "total": "1953.3",
+        "janTemp": "-5",
+        "errors": 0
+      },
+      {
+        "typed": "100",
+        "value": "100",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "total": "2023.6",
+        "janTemp": "-5",
+        "errors": 0
+      },
+      {
+        "typed": "99.5",
+        "value": "99.5",
+        "invalid": null,
+        "msg": null,
+        "tag": "custom climate",
+        "total": "2023.2",
+        "janTemp": "-5",
+        "errors": 0
+      }
+    ]
+  }
+}

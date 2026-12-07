@@ -1,0 +1,175 @@
+{
+  "networkReplication": {
+    "totalRequests": 12,
+    "requestsDuringEdit": [],
+    "afterScreenshot": 0,
+    "afterCopy": 0,
+    "perfResourceEntriesSinceEdit": 0,
+    "url": "https://stem-for-tomorrow.vercel.app/",
+    "navCount": 1,
+    "allWithStatus": [
+      {
+        "url": "",
+        "type": "document",
+        "status": 200
+      },
+      {
+        "url": "rcel.app/"
+      },
+      {
+        "url": "ssets/index-Z5Wv6gYK.js",
+        "type": "script",
+        "status": 200
+      },
+      {
+        "url": "ssets/index-DgObX4-J.css",
+        "type": "stylesheet",
+        "status": 200
+      },
+      {
+        "url": "ssets/fraunces-latin-600-normal-BFCDtZfi.w",
+        "type": "font",
+        "status": 200
+      },
+      {
+        "url": "ssets/public-sans-latin-400-normal-8Rpg0ru",
+        "type": "font",
+        "status": 200
+      },
+      {
+        "url": "ssets/spline-sans-mono-latin-400-normal-mU",
+        "type": "font",
+        "status": 200
+      },
+      {
+        "url": "ssets/fraunces-latin-700-normal-CEOla-zY.w",
+        "type": "font",
+        "status": 200
+      },
+      {
+        "url": "ssets/public-sans-latin-600-normal-Fru-LXN",
+        "type": "font",
+        "status": 200
+      },
+      {
+        "url": "ssets/spline-sans-mono-latin-500-normal-Cy",
+        "type": "font",
+        "status": 200
+      },
+      {
+        "url": "ssets/public-sans-latin-700-normal-BqJmxWd",
+        "type": "font",
+        "status": 200
+      },
+      {
+        "url": "ssets/public-sans-latin-ext-400-normal-mk9",
+        "type": "font",
+        "status": 200
+      }
+    ]
+  },
+  "secondInvalid": {
+    "steps": [
+      {
+        "step": "start",
+        "fields": "0:4.9/84 1:4.7/82 2:6.9/77 3:8.8/71 4:12.6/69 5:15.7/69 6:17.9/68 7:17.6/70 8:14.9/75 9:11.2/81 10:7.6/84 11:5.9/86"
+      },
+      {
+        "step": "typed -31 in Jan (no commit)",
+        "fields": "0:-31/84 1:4.7/82 2:6.9/77 3:8.8/71 4:12.6/69 5:15.7/69 6:17.9/68 7:17.6/70 8:14.9/75 9:11.2/81 10:7.6/84 11:5.9/86",
+        "focus": "January outdoor temperature in degrees Celsius"
+      },
+      {
+        "step": "Tab out of Jan",
+        "fields": "0:-31!/84 1:4.7/82 2:6.9/77 3:8.8/71 4:12.6/69 5:15.7/69 6:17.9/68 7:17.6/70 8:14.9/75 9:11.2/81 10:7.6/84 11:5.9/86",
+        "jan": {
+          "value": "-31",
+          "ariaInvalid": "true",
+          "focused": true,
+          "label": "January outdoor temperature in degrees Celsius"
+        },
+        "focus": "January outdoor temperature in degrees Celsius"
+      },
+      {
+        "step": "clicked Feb",
+        "focus": "January outdoor temperature in degrees Celsius"
+      },
+      {
+        "step": "typed 46 in Feb (no commit)",
+        "fields": "0:46/84 1:4.7/82 2:6.9/77 3:8.8/71 4:12.6/69 5:15.7/69 6:17.9/68 7:17.6/70 8:14.9/75 9:11.2/81 10:7.6/84 11:5.9/86",
+        "jan": {
+          "value": "46",
+          "ariaInvalid": null,
+          "focused": true,
+          "label": "January outdoor temperature in degrees Celsius"
+        },
+        "feb": {
+          "value": "4.7",
+          "ariaInvalid": null,
+          "focused": false,
+          "label": "February outdoor temperature in degrees Celsius"
+        },
+        "focus": "January outdoor temperature in degrees Celsius"
+      },
+      {
+        "step": "Tab out of Feb",
+        "fields": "0:46!/84 1:4.7/82 2:6.9/77 3:8.8/71 4:12.6/69 5:15.7/69 6:17.9/68 7:17.6/70 8:14.9/75 9:11.2/81 10:7.6/84 11:5.9/86",
+        "jan": {
+          "value": "46",
+          "ariaInvalid": "true",
+          "focused": true,
+          "label": "January outdoor temperature in degrees Celsius"
+        },
+        "feb": {
+          "value": "4.7",
+          "ariaInvalid": null,
+          "focused": false,
+          "label": "February outdoor temperature in degrees Celsius"
+        },
+        "focus": "January outdoor temperature in degrees Celsius"
+      },
+      {
+        "step": "corrected Jan to -20",
+        "fields": "0:-20/84 1:4.7/82 2:6.9/77 3:8.8/71 4:12.6/69 5:15.7/69 6:17.9/68 7:17.6/70 8:14.9/75 9:11.2/81 10:7.6/84 11:5.9/86",
+        "tag": "custom climate"
+      },
+      {
+        "step": "clicked Feb (valid state)",
+        "focus": "February outdoor temperature in degrees Celsius"
+      },
+      {
+        "step": "typed 46 in Feb",
+        "fields": "0:-20/84 1:46/82 2:6.9/77 3:8.8/71 4:12.6/69 5:15.7/69 6:17.9/68 7:17.6/70 8:14.9/75 9:11.2/81 10:7.6/84 11:5.9/86",
+        "jan": {
+          "value": "-20",
+          "ariaInvalid": null,
+          "focused": false,
+          "label": "January outdoor temperature in degrees Celsius"
+        },
+        "feb": {
+          "value": "46",
+          "ariaInvalid": null,
+          "focused": true,
+          "label": "February outdoor temperature in degrees Celsius"
+        }
+      },
+      {
+        "step": "Tab out of Feb",
+        "fields": "0:-20/84 1:46!/82 2:6.9/77 3:8.8/71 4:12.6/69 5:15.7/69 6:17.9/68 7:17.6/70 8:14.9/75 9:11.2/81 10:7.6/84 11:5.9/86",
+        "jan": {
+          "value": "-20",
+          "ariaInvalid": null,
+          "focused": false,
+          "label": "January outdoor temperature in degrees Celsius"
+        },
+        "feb": {
+          "value": "46",
+          "ariaInvalid": "true",
+          "focused": true,
+          "label": "February outdoor temperature in degrees Celsius"
+        },
+        "focus": "February outdoor temperature in degrees Celsius"
+      }
+    ]
+  }
+}

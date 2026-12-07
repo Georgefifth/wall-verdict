@@ -1,0 +1,111 @@
+{
+  "afterValidTemp_noCheck": {
+    "focus": "January outdoor relative humidity in percent",
+    "tag": "custom climate",
+    "edited": 1,
+    "invalid": 0,
+    "jan": "-5/84/4.7",
+    "feb": "82/6.9",
+    "subline": 0,
+    "total": null
+  },
+  "afterInvalidTab": [
+    {
+      "at": 50,
+      "focus": "February outdoor temperature in degrees Celsius",
+      "tag": "custom climate",
+      "edited": 1,
+      "invalid": 1,
+      "jan": "-5/abc/4.7",
+      "feb": "82/6.9",
+      "subline": 0,
+      "total": null
+    },
+    {
+      "at": 200,
+      "focus": "February outdoor temperature in degrees Celsius",
+      "tag": "custom climate",
+      "edited": 1,
+      "invalid": 1,
+      "jan": "-5/abc/4.7",
+      "feb": "82/6.9",
+      "subline": 0,
+      "total": null
+    },
+    {
+      "at": 600,
+      "focus": "February outdoor temperature in degrees Celsius",
+      "tag": "custom climate",
+      "edited": 1,
+      "invalid": 1,
+      "jan": "-5/abc/4.7",
+      "feb": "82/6.9",
+      "subline": 0,
+      "total": null
+    },
+    {
+      "at": 1500,
+      "focus": "February outdoor temperature in degrees Celsius",
+      "tag": "custom climate",
+      "edited": 1,
+      "invalid": 1,
+      "jan": "-5/abc/4.7",
+      "feb": "82/6.9",
+      "subline": 0,
+      "total": null
+    }
+  ],
+  "afterClickHeadline": {
+    "focus": "Wall Verdict Will your wall get wet inside? See which month ",
+    "tag": "example data",
+    "edited": 1,
+    "invalid": 1,
+    "jan": "-5/abc/4.7",
+    "feb": "82/6.9",
+    "subline": 0,
+    "total": null
+  },
+  "afterFebClickType": {
+    "focus": "February outdoor relative humidity in percent",
+    "tag": "example data",
+    "edited": 2,
+    "invalid": 1,
+    "jan": "-5/abc/10",
+    "feb": "82/6.9",
+    "subline": 0,
+    "total": null
+  },
+  "afterCheckWhileInvalid": {
+    "focus": "January outdoor relative humidity in percent",
+    "tag": "example data",
+    "edited": 2,
+    "invalid": 1,
+    "jan": "-5/abc/10",
+    "feb": "82/6.9",
+    "subline": 0,
+    "total": null,
+    "sentence": null,
+    "copy": 0,
+    "reportStatus": "Run the check to generate your report text."
+  },
+  "afterFix_noCheck": {
+    "focus": "February outdoor temperature in degrees Celsius",
+    "tag": "custom climate",
+    "edited": 2,
+    "invalid": 0,
+    "jan": "-5/84/10",
+    "feb": "82/6.9",
+    "subline": 0,
+    "total": null
+  },
+  "afterCheckValid": {
+    "focus": "Check this wall, month by month",
+    "tag": "custom climate",
+    "edited": 2,
+    "invalid": 0,
+    "jan": "-5/84/10",
+    "feb": "82/6.9",
+    "subline": 1,
+    "total": "1658.0"
+  }
+}

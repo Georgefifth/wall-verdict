@@ -1,0 +1,1132 @@
+{
+  "A-one-invalid-copy": {
+    "viewport": "1366x625",
+    "afterCheck": {
+      "tagForm": "example data",
+      "tagResult": "example data",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: UK · London (Heathrow) example data Edit weather",
+      "total": "1347.8",
+      "jan": "4.9/84",
+      "janMonthCell": "+377.6 grams",
+      "invalidCount": 0,
+      "invalidMsg": [],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: UK · London (Heathrow).",
+        "Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-desig",
+        "Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialconde"
+      ],
+      "reportCustom": false,
+      "reportLondon": true,
+      "reportTotalLines": [
+        "Condensation: 1347.8 g/m² (1.348 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | 377.6 | 0 | 805.9 | Solid brick — Wienerberger Sandown Class B / Inter"
+      ],
+      "reportHas1347": true,
+      "reportHas2011": false
+    },
+    "afterValidEdit": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/84",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 0,
+      "invalidMsg": [],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterInvalid": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterInvalid2s": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterCopy": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "clipboard": {
+      "custom": true,
+      "londonOutside": false,
+      "has1347": false,
+      "has2011": true,
+      "head": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "totals": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "jan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "chars": 5571
+    }
+  },
+  "B-rh-100_5": {
+    "viewport": "1366x625",
+    "afterValidEdit": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/84",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 0,
+      "invalidMsg": [],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterInvalid": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/100.5",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Enter a relative humidity between 10 % and 100 %."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterCopy": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/100.5",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Enter a relative humidity between 10 % and 100 %."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "clipboard": {
+      "custom": true,
+      "londonOutside": false,
+      "has1347": false,
+      "has2011": true,
+      "head": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "totals": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "jan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "chars": 5571
+    }
+  },
+  "C-two-invalid-headline-copy": {
+    "viewport": "1366x625",
+    "afterFirstInvalid": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterSecondInvalid": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 2,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84.",
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterHeadline2s": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 2,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84.",
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterCopy": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 2,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84.",
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "clipboard": {
+      "custom": true,
+      "londonOutside": false,
+      "has1347": false,
+      "has2011": true,
+      "head": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "totals": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "jan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "chars": 5571
+    },
+    "afterCopy2s": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 2,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84.",
+        "Enter an outdoor temperature between -30 °C and 45 °C."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    }
+  },
+  "D-invalid-then-check": {
+    "viewport": "1366x625",
+    "afterCheck": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true,
+      "focus": "January outdoor relative humidity in percent"
+    },
+    "afterCopy": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "clipboard": {
+      "custom": true,
+      "londonOutside": false,
+      "has1347": false,
+      "has2011": true,
+      "head": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "totals": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "jan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "chars": 5571
+    }
+  },
+  "E-blur-click-and-month-cell": {
+    "viewport": "1366x625",
+    "afterBlurClick": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterMonthCell": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterCopy": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "clipboard": {
+      "custom": true,
+      "londonOutside": false,
+      "has1347": false,
+      "has2011": true,
+      "head": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "totals": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "jan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "chars": 5571
+    }
+  },
+  "F-enter-commit-double-copy": {
+    "viewport": "1366x625",
+    "afterEnterInvalid": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterDoubleClick": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "clipboard": {
+      "custom": true,
+      "londonOutside": false,
+      "has1347": false,
+      "has2011": true,
+      "head": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "totals": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "jan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "chars": 5571
+    }
+  },
+  "G-invalid-with-comparison": {
+    "viewport": "1366x625",
+    "afterValidEdit": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [
+        "custom climate"
+      ],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/84",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 0,
+      "invalidMsg": [],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL.",
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterInvalid": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [
+        "custom climate"
+      ],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL.",
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterInvalid2s": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [
+        "custom climate"
+      ],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL.",
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterCopy": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [
+        "custom climate"
+      ],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL.",
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "clipboard": {
+      "custom": true,
+      "londonOutside": false,
+      "has1347": false,
+      "has2011": true,
+      "head": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "totals": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL.",
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "jan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "chars": 9189
+    }
+  },
+  "H-correct-after-invalid": {
+    "viewport": "1366x625",
+    "afterCorrect": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "1992.4",
+      "jan": "-5/60",
+      "janMonthCell": "+1022.2 grams",
+      "invalidCount": 0,
+      "invalidMsg": [],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 1992.4 g/m² (1.992 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 60 | edited",
+        "January | 1022.2 | 0 | 1450.5 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": false
+    }
+  },
+  "I-first-check-while-invalid": {
+    "viewport": "1366x625",
+    "afterValidEditNoCheck": {
+      "tagForm": "custom climate",
+      "tagResult": null,
+      "tagComparison": [],
+      "weatherLine": null,
+      "total": null,
+      "jan": "-5/84",
+      "janMonthCell": null,
+      "invalidCount": 0,
+      "invalidMsg": [],
+      "status": "Run the check to generate your report text.",
+      "reportHead": null,
+      "reportCustom": null,
+      "reportLondon": null,
+      "reportTotalLines": null,
+      "reportJan": null,
+      "reportHas1347": null,
+      "reportHas2011": null
+    },
+    "afterInvalidNoCheck": {
+      "tagForm": "custom climate",
+      "tagResult": null,
+      "tagComparison": [],
+      "weatherLine": null,
+      "total": null,
+      "jan": "-5/abc",
+      "janMonthCell": null,
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "Run the check to generate your report text.",
+      "reportHead": null,
+      "reportCustom": null,
+      "reportLondon": null,
+      "reportTotalLines": null,
+      "reportJan": null,
+      "reportHas1347": null,
+      "reportHas2011": null
+    },
+    "afterCheck": {
+      "tagForm": "custom climate",
+      "tagResult": null,
+      "tagComparison": [],
+      "weatherLine": null,
+      "total": null,
+      "jan": "-5/abc",
+      "janMonthCell": null,
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "Run the check to generate your report text.",
+      "reportHead": null,
+      "reportCustom": null,
+      "reportLondon": null,
+      "reportTotalLines": null,
+      "reportJan": null,
+      "reportHas1347": null,
+      "reportHas2011": null,
+      "focus": "January outdoor relative humidity in percent"
+    }
+  },
+  "J-phone-one-invalid-copy": {
+    "viewport": "390x760",
+    "afterValidEdit": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/84",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 0,
+      "invalidMsg": [],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterInvalid": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "afterCopy": {
+      "tagForm": "custom climate",
+      "tagResult": "custom climate",
+      "tagComparison": [],
+      "weatherLine": "Outside weather used: your custom monthly values custom climate Edit weather",
+      "total": "2011.1",
+      "jan": "-5/abc",
+      "janMonthCell": "+1040.9 grams",
+      "invalidCount": 1,
+      "invalidMsg": [
+        "Relative humidity is a percentage, for example 84."
+      ],
+      "status": "Copied — this text is safe to paste into an email.",
+      "reportHead": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "reportCustom": true,
+      "reportLondon": false,
+      "reportTotalLines": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "reportJan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "reportHas1347": false,
+      "reportHas2011": true
+    },
+    "clipboard": {
+      "custom": true,
+      "londonOutside": false,
+      "has1347": false,
+      "has2011": true,
+      "head": [
+        "Wall Verdict — monthly wall screening report",
+        "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+        "The outdoor monthly figures below are user-entered, not published means.",
+        "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.n"
+      ],
+      "totals": [
+        "Condensation: 2011.1 g/m² (2.011 mm), limit 0 g/m², FAIL."
+      ],
+      "jan": [
+        "January | -5 | 84 | edited",
+        "January | 1040.9 | 0 | 1469.2 | Solid brick — Wienerberger Sandown Class B / Int"
+      ],
+      "chars": 5571
+    }
+  }
+}

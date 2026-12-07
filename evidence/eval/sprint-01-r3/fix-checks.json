@@ -1,0 +1,1404 @@
+{
+  "wetLabel": {
+    "bundled-1366x625": {
+      "at250ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 244.5,
+          "y": -269,
+          "w": 150,
+          "h": 15,
+          "right": 394.5,
+          "bottom": -254
+        },
+        "svg": {
+          "x": 130,
+          "y": -292,
+          "w": 290,
+          "h": 236,
+          "right": 420,
+          "bottom": -56
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 146,
+            "y": -289,
+            "w": 44,
+            "h": 14,
+            "right": 190,
+            "bottom": -275
+          },
+          {
+            "text": "Room",
+            "x": 371,
+            "y": -289,
+            "w": 33,
+            "h": 14,
+            "right": 404,
+            "bottom": -275
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 356.22222900390625,
+            "y": -261,
+            "w": 0,
+            "h": 12,
+            "right": 356.22222900390625,
+            "bottom": -249
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "at1500ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 244.5,
+          "y": -308,
+          "w": 150,
+          "h": 15,
+          "right": 394.5,
+          "bottom": -293
+        },
+        "svg": {
+          "x": 130,
+          "y": -331,
+          "w": 290,
+          "h": 236,
+          "right": 420,
+          "bottom": -95
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 146,
+            "y": -328,
+            "w": 44,
+            "h": 14,
+            "right": 190,
+            "bottom": -314
+          },
+          {
+            "text": "Room",
+            "x": 371,
+            "y": -328,
+            "w": 33,
+            "h": 14,
+            "right": 404,
+            "bottom": -314
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 356.22222900390625,
+            "y": -300,
+            "w": 0,
+            "h": 12,
+            "right": 356.22222900390625,
+            "bottom": -288
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "stable": false
+    },
+    "render-1366x625": {
+      "at250ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 156.5,
+          "y": -257,
+          "w": 150,
+          "h": 15,
+          "right": 306.5,
+          "bottom": -242
+        },
+        "svg": {
+          "x": 130,
+          "y": -280,
+          "w": 290,
+          "h": 236,
+          "right": 420,
+          "bottom": -44
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 146,
+            "y": -277,
+            "w": 44,
+            "h": 14,
+            "right": 190,
+            "bottom": -263
+          },
+          {
+            "text": "Room",
+            "x": 371,
+            "y": -277,
+            "w": 33,
+            "h": 14,
+            "right": 404,
+            "bottom": -263
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 195.93548583984375,
+            "y": -249,
+            "w": 0,
+            "h": 12,
+            "right": 195.93548583984375,
+            "bottom": -237
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "at1500ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 156.5,
+          "y": -308,
+          "w": 150,
+          "h": 15,
+          "right": 306.5,
+          "bottom": -293
+        },
+        "svg": {
+          "x": 130,
+          "y": -331,
+          "w": 290,
+          "h": 236,
+          "right": 420,
+          "bottom": -95
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 146,
+            "y": -328,
+            "w": 44,
+            "h": 14,
+            "right": 190,
+            "bottom": -314
+          },
+          {
+            "text": "Room",
+            "x": 371,
+            "y": -328,
+            "w": 33,
+            "h": 14,
+            "right": 404,
+            "bottom": -314
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 195.93548583984375,
+            "y": -300,
+            "w": 0,
+            "h": 12,
+            "right": 195.93548583984375,
+            "bottom": -288
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "stable": false,
+      "verdict": "Water trapped over the year: 1279.6 g/m² (1.280 mm). How much it can dry out: 8551.2 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.92, coldest inside surface 18.7 °C).",
+      "gaugeFlag": "Fail · 1279.6 g/m²"
+    },
+    "bundled-1440x900": {
+      "at250ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 281.5,
+          "y": -269,
+          "w": 150,
+          "h": 15,
+          "right": 431.5,
+          "bottom": -254
+        },
+        "svg": {
+          "x": 167,
+          "y": -292,
+          "w": 290,
+          "h": 236,
+          "right": 457,
+          "bottom": -56
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 183,
+            "y": -289,
+            "w": 44,
+            "h": 14,
+            "right": 227,
+            "bottom": -275
+          },
+          {
+            "text": "Room",
+            "x": 408,
+            "y": -289,
+            "w": 33,
+            "h": 14,
+            "right": 441,
+            "bottom": -275
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 393.22222900390625,
+            "y": -261,
+            "w": 0,
+            "h": 12,
+            "right": 393.22222900390625,
+            "bottom": -249
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "at1500ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 281.5,
+          "y": -308,
+          "w": 150,
+          "h": 15,
+          "right": 431.5,
+          "bottom": -293
+        },
+        "svg": {
+          "x": 167,
+          "y": -331,
+          "w": 290,
+          "h": 236,
+          "right": 457,
+          "bottom": -95
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 183,
+            "y": -328,
+            "w": 44,
+            "h": 14,
+            "right": 227,
+            "bottom": -314
+          },
+          {
+            "text": "Room",
+            "x": 408,
+            "y": -328,
+            "w": 33,
+            "h": 14,
+            "right": 441,
+            "bottom": -314
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 393.22222900390625,
+            "y": -300,
+            "w": 0,
+            "h": 12,
+            "right": 393.22222900390625,
+            "bottom": -288
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "stable": false
+    },
+    "render-1440x900": {
+      "at250ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 193.5,
+          "y": -269,
+          "w": 150,
+          "h": 15,
+          "right": 343.5,
+          "bottom": -254
+        },
+        "svg": {
+          "x": 167,
+          "y": -292,
+          "w": 290,
+          "h": 236,
+          "right": 457,
+          "bottom": -56
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 183,
+            "y": -289,
+            "w": 44,
+            "h": 14,
+            "right": 227,
+            "bottom": -275
+          },
+          {
+            "text": "Room",
+            "x": 408,
+            "y": -289,
+            "w": 33,
+            "h": 14,
+            "right": 441,
+            "bottom": -275
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 232.93548583984375,
+            "y": -261,
+            "w": 0,
+            "h": 12,
+            "right": 232.93548583984375,
+            "bottom": -249
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "at1500ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 193.5,
+          "y": -308,
+          "w": 150,
+          "h": 15,
+          "right": 343.5,
+          "bottom": -293
+        },
+        "svg": {
+          "x": 167,
+          "y": -331,
+          "w": 290,
+          "h": 236,
+          "right": 457,
+          "bottom": -95
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 183,
+            "y": -328,
+            "w": 44,
+            "h": 14,
+            "right": 227,
+            "bottom": -314
+          },
+          {
+            "text": "Room",
+            "x": 408,
+            "y": -328,
+            "w": 33,
+            "h": 14,
+            "right": 441,
+            "bottom": -314
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 232.93548583984375,
+            "y": -300,
+            "w": 0,
+            "h": 12,
+            "right": 232.93548583984375,
+            "bottom": -288
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "stable": false,
+      "verdict": "Water trapped over the year: 1279.6 g/m² (1.280 mm). How much it can dry out: 8551.2 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.92, coldest inside surface 18.7 °C).",
+      "gaugeFlag": "Fail · 1279.6 g/m²"
+    },
+    "bundled-390x760": {
+      "at250ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 185.5,
+          "y": -697.703125,
+          "w": 150,
+          "h": 15,
+          "right": 335.5,
+          "bottom": -682.703125
+        },
+        "svg": {
+          "x": 29,
+          "y": -720.703125,
+          "w": 332,
+          "h": 236,
+          "right": 361,
+          "bottom": -484.703125
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 45,
+            "y": -717.703125,
+            "w": 44,
+            "h": 14,
+            "right": 89,
+            "bottom": -703.703125
+          },
+          {
+            "text": "Room",
+            "x": 312,
+            "y": -717.703125,
+            "w": 33,
+            "h": 14,
+            "right": 345,
+            "bottom": -703.703125
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 289.4444580078125,
+            "y": -689.703125,
+            "w": 0,
+            "h": 12,
+            "right": 289.4444580078125,
+            "bottom": -677.703125
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "at1500ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 185.5,
+          "y": -1087.703125,
+          "w": 150,
+          "h": 15,
+          "right": 335.5,
+          "bottom": -1072.703125
+        },
+        "svg": {
+          "x": 29,
+          "y": -1110.703125,
+          "w": 332,
+          "h": 236,
+          "right": 361,
+          "bottom": -874.703125
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 45,
+            "y": -1107.703125,
+            "w": 44,
+            "h": 14,
+            "right": 89,
+            "bottom": -1093.703125
+          },
+          {
+            "text": "Room",
+            "x": 312,
+            "y": -1107.703125,
+            "w": 33,
+            "h": 14,
+            "right": 345,
+            "bottom": -1093.703125
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 289.4444580078125,
+            "y": -1079.703125,
+            "w": 0,
+            "h": 12,
+            "right": 289.4444580078125,
+            "bottom": -1067.703125
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "stable": false
+    },
+    "render-390x760": {
+      "at250ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 55.5,
+          "y": -706.703125,
+          "w": 150,
+          "h": 15,
+          "right": 205.5,
+          "bottom": -691.703125
+        },
+        "svg": {
+          "x": 29,
+          "y": -729.703125,
+          "w": 332,
+          "h": 236,
+          "right": 361,
+          "bottom": -493.703125
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 45,
+            "y": -726.703125,
+            "w": 44,
+            "h": 14,
+            "right": 89,
+            "bottom": -712.703125
+          },
+          {
+            "text": "Room",
+            "x": 312,
+            "y": -726.703125,
+            "w": 33,
+            "h": 14,
+            "right": 345,
+            "bottom": -712.703125
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 103.06451416015625,
+            "y": -698.703125,
+            "w": 0,
+            "h": 12,
+            "right": 103.06451416015625,
+            "bottom": -686.703125
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "at1500ms": {
+        "present": true,
+        "text": "gets wet here — January",
+        "wet": {
+          "x": 55.5,
+          "y": -1087.703125,
+          "w": 150,
+          "h": 15,
+          "right": 205.5,
+          "bottom": -1072.703125
+        },
+        "svg": {
+          "x": 29,
+          "y": -1110.703125,
+          "w": 332,
+          "h": 236,
+          "right": 361,
+          "bottom": -874.703125
+        },
+        "ends": [
+          {
+            "text": "Outside",
+            "x": 45,
+            "y": -1107.703125,
+            "w": 44,
+            "h": 14,
+            "right": 89,
+            "bottom": -1093.703125
+          },
+          {
+            "text": "Room",
+            "x": 312,
+            "y": -1107.703125,
+            "w": 33,
+            "h": 14,
+            "right": 345,
+            "bottom": -1093.703125
+          }
+        ],
+        "overlapEnds": [
+          {
+            "text": "Outside",
+            "px": 0
+          },
+          {
+            "text": "Room",
+            "px": 0
+          }
+        ],
+        "leaderCount": 1,
+        "leader": [
+          {
+            "x": 103.06451416015625,
+            "y": -1079.703125,
+            "w": 0,
+            "h": 12,
+            "right": 103.06451416015625,
+            "bottom": -1067.703125
+          }
+        ],
+        "leaderOverlapEnds": [
+          [
+            {
+              "text": "Outside",
+              "px": 0
+            },
+            {
+              "text": "Room",
+              "px": 0
+            }
+          ]
+        ],
+        "otherTextOverlaps": [],
+        "leaderTextOverlaps": [
+          []
+        ],
+        "insideSvg": true,
+        "clippedBySvg": false,
+        "fill": "rgb(168, 50, 42)",
+        "fontSize": "13px",
+        "bgFill": "rgb(244, 227, 225)",
+        "svgBg": "rgba(0, 0, 0, 0)",
+        "contrastOnBg": 5.36,
+        "contrastOnSvg": 3.15,
+        "textLength": 149
+      },
+      "stable": false,
+      "verdict": "Water trapped over the year: 1279.6 g/m² (1.280 mm). How much it can dry out: 8551.2 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.92, coldest inside surface 18.7 °C).",
+      "gaugeFlag": "Fail · 1279.6 g/m²"
+    }
+  },
+  "pickerFit": [
+    {
+      "label": "Solid brick — Wienerberger",
+      "text": "Solid brick — Wienerberger",
+      "textPx": 199,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 83
+    },
+    {
+      "label": "Aircrete block — Celcon",
+      "text": "Aircrete block — Celcon",
+      "textPx": 175,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 107
+    },
+    {
+      "label": "Rigid foam PIR — Ediltec",
+      "text": "Rigid foam PIR — Ediltec",
+      "textPx": 177,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 105
+    },
+    {
+      "label": "Wood-fibre board — STEICOinternal",
+      "text": "Wood-fibre board — STEICOinternal",
+      "textPx": 256,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 26
+    },
+    {
+      "label": "Blown mineral wool — Knauf",
+      "text": "Blown mineral wool — Knauf",
+      "textPx": 206,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 76
+    },
+    {
+      "label": "Blown cellulose — Warmcel",
+      "text": "Blown cellulose — Warmcel",
+      "textPx": 201,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 81
+    },
+    {
+      "label": "Rigid foam EPS — Jablite",
+      "text": "Rigid foam EPS — Jablite",
+      "textPx": 180,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 102
+    },
+    {
+      "label": "Rigid foam XPS — Jackodur",
+      "text": "Rigid foam XPS — Jackodur",
+      "textPx": 196,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 86
+    },
+    {
+      "label": "Calcium silicate board — redstone",
+      "text": "Calcium silicate board — redstone",
+      "textPx": 246,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 36
+    },
+    {
+      "label": "Hemp-jute mat — HempFlax",
+      "text": "Hemp-jute mat — HempFlax",
+      "textPx": 204,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 78
+    },
+    {
+      "label": "Cork board — Amorim",
+      "text": "Cork board — Amorim",
+      "textPx": 156,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 126
+    },
+    {
+      "label": "Wood-fibre board, rigid — STEICO",
+      "text": "Wood-fibre board, rigid — STEICO",
+      "textPx": 240,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 42
+    },
+    {
+      "label": "Gypsum plasterboard — Rigips",
+      "text": "Gypsum plasterboard — Rigips",
+      "textPx": 222,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 60
+    },
+    {
+      "label": "OSB sheathing — EGGER",
+      "text": "OSB sheathing — EGGER",
+      "textPx": 181,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 101
+    },
+    {
+      "label": "Gypsum fibreboard — fermacell",
+      "text": "Gypsum fibreboard — fermacell",
+      "textPx": 230,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 52
+    },
+    {
+      "label": "Lime plaster — Baumit",
+      "text": "Lime plaster — Baumit",
+      "textPx": 165,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 117
+    },
+    {
+      "label": "Cement-lime render — Baumit",
+      "text": "Cement-lime render — Baumit",
+      "textPx": 220,
+      "clientPx": 310,
+      "arrowPx": 28,
+      "fits": true,
+      "sparePx": 62
+    }
+  ],
+  "gauge": {
+    "A-763": {
+      "linear": true,
+      "ends": [
+        "0 g/m²",
+        "6000 g/m²"
+      ],
+      "lower": 0,
+      "upper": 6000,
+      "flag": "Fail · 763.2 g/m²",
+      "pillCentrePct": 12.72,
+      "pillLeftPct": 4.26,
+      "rule": {
+        "x": 222,
+        "w": 810
+      },
+      "status": "Fail",
+      "caption": "Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 6000 g/m² · water forms in January, February, March, November, December — total 763.2 g/m² formed (0.763 mm)",
+      "total": 763.2,
+      "expectedPct": 12.72,
+      "deltaPct": 0
+    },
+    "B-3334": {
+      "linear": true,
+      "ends": [
+        "0 g/m²",
+        "6000 g/m²"
+      ],
+      "lower": 0,
+      "upper": 6000,
+      "flag": "Fail · 3334.7 g/m²",
+      "pillCentrePct": 55.58,
+      "pillLeftPct": 46.69,
+      "rule": {
+        "x": 222,
+        "w": 810
+      },
+      "status": "Fail",
+      "caption": "Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 6000 g/m² · water forms in January, February, March, April, October, November, December — total 3334.7 g/m² formed (3.335 mm)",
+      "total": 3334.7,
+      "expectedPct": 55.58,
+      "deltaPct": 0
+    },
+    "C-5901": {
+      "linear": true,
+      "ends": [
+        "0 g/m²",
+        "6000 g/m²"
+      ],
+      "lower": 0,
+      "upper": 6000,
+      "flag": "Fail · 5901.6 g/m²",
+      "pillCentrePct": 98.36,
+      "pillLeftPct": 94.65,
+      "rule": {
+        "x": 222,
+        "w": 810
+      },
+      "status": "Fail",
+      "caption": "Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 6000 g/m² · water forms in January, February, March, April, May, October, November, December — total 5901.6 g/m² formed (5.902 mm)",
+      "total": 5901.6,
+      "expectedPct": 98.36,
+      "deltaPct": 0
+    },
+    "D-622-render": {
+      "linear": true,
+      "ends": [
+        "0 g/m²",
+        "6000 g/m²"
+      ],
+      "lower": 0,
+      "upper": 6000,
+      "flag": "Fail · 1279.6 g/m²",
+      "pillCentrePct": 21.33,
+      "pillLeftPct": 12.44,
+      "rule": {
+        "x": 222,
+        "w": 810
+      },
+      "status": "Fail",
+      "caption": "Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 6000 g/m² · water forms in January, February, March, November, December — total 1279.6 g/m² formed (1.280 mm)",
+      "total": 1279.6,
+      "expectedPct": 21.33,
+      "deltaPct": 0
+    },
+    "E-rh85-over-max": {
+      "linear": true,
+      "ends": [
+        "0 g/m²",
+        "8000 g/m²"
+      ],
+      "lower": 0,
+      "upper": 8000,
+      "flag": "Fail · 7339.7 g/m²",
+      "pillCentrePct": 91.75,
+      "pillLeftPct": 87.62,
+      "rule": {
+        "x": 222,
+        "w": 810
+      },
+      "status": "Fail",
+      "caption": "Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 8000 g/m² · water forms in January, February, March, April, May, June, September, October, November, December — total 7339.7 g/m² formed (7.340 mm)",
+      "total": 7339.7,
+      "expectedPct": 91.75,
+      "deltaPct": 0
+    },
+    "F-rh88-over-max": {
+      "linear": true,
+      "ends": [
+        "0 g/m²",
+        "10000 g/m²"
+      ],
+      "lower": 0,
+      "upper": 10000,
+      "flag": "Fail · 8318.6 g/m²",
+      "pillCentrePct": 83.18,
+      "pillLeftPct": 74.78,
+      "rule": {
+        "x": 222,
+        "w": 810
+      },
+      "status": "Fail",
+      "caption": "Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 10000 g/m² · water forms in January, February, March, April, May, June, September, October, November, December — total 8318.6 g/m² formed (8.319 mm)",
+      "total": 8318.6,
+      "expectedPct": 83.19,
+      "deltaPct": -0.01
+    },
+    "G-small-7": {
+      "linear": true,
+      "ends": [
+        "0 g/m²",
+        "6000 g/m²"
+      ],
+      "lower": 0,
+      "upper": 6000,
+      "flag": "Pass · 0 g/m²",
+      "pillCentrePct": 0,
+      "pillLeftPct": -6.73,
+      "rule": {
+        "x": 222,
+        "w": 810
+      },
+      "status": "Pass",
+      "caption": "Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 6000 g/m² · no month forms water at any layer boundary",
+      "total": 0,
+      "expectedPct": 0,
+      "deltaPct": 0
+    },
+    "H-pass-0": {
+      "linear": true,
+      "ends": [
+        "0 g/m²",
+        "6000 g/m²"
+      ],
+      "lower": 0,
+      "upper": 6000,
+      "flag": "Fail · 95.4 g/m²",
+      "pillCentrePct": 1.59,
+      "pillLeftPct": -6.44,
+      "rule": {
+        "x": 222,
+        "w": 810
+      },
+      "status": "Fail",
+      "caption": "Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 6000 g/m² · water forms in January, February — total 95.4 g/m² formed (0.095 mm)",
+      "total": 95.4,
+      "expectedPct": 1.59,
+      "deltaPct": 0
+    }
+  },
+  "pickerLabels": [
+    "Solid brick — Wienerberger",
+    "Aircrete block — Celcon",
+    "Rigid foam PIR — Ediltec",
+    "Wood-fibre board — STEICOinternal",
+    "Blown mineral wool — Knauf",
+    "Blown cellulose — Warmcel",
+    "Rigid foam EPS — Jablite",
+    "Rigid foam XPS — Jackodur",
+    "Calcium silicate board — redstone",
+    "Hemp-jute mat — HempFlax",
+    "Cork board — Amorim",
+    "Wood-fibre board, rigid — STEICO",
+    "Gypsum plasterboard — Rigips",
+    "OSB sheathing — EGGER",
+    "Gypsum fibreboard — fermacell",
+    "Lime plaster — Baumit",
+    "Cement-lime render — Baumit"
+  ]
+}

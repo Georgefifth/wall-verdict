@@ -1,0 +1,279 @@
+{
+  "url": "https://stem-for-tomorrow.vercel.app",
+  "seed": 42,
+  "steps_per_viewport": 20,
+  "checked_at": "2026-12-07T20:32:18.666Z",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 13,
+          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 15,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Customise monthly weather"
+        },
+        {
+          "step": 4,
+          "action": "fill",
+          "targetIdx": 11,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:April outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 36,
+          "label": "button:Remove layer 2, Gypsum plasterboard — Rigips Die Leichte 25"
+        },
+        {
+          "step": 6,
+          "action": "fill",
+          "targetIdx": 9,
+          "value": "-999999",
+          "label": "input:March outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 7,
+          "action": "fill",
+          "targetIdx": 28,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:December outdoor relative humidity in percent"
+        },
+        {
+          "step": 8,
+          "action": "fill",
+          "targetIdx": 7,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:February outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 9,
+          "action": "fill",
+          "targetIdx": 26,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:November outdoor relative humidity in percent"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 19,
+          "label": "button:Same wall, insulation outside"
+        },
+        {
+          "step": 13,
+          "action": "dblclick",
+          "targetIdx": 46,
+          "label": "button:December: wet, +295.5 grams of water per square metre. Open "
+        },
+        {
+          "step": 14,
+          "action": "dblclick",
+          "targetIdx": 21,
+          "label": "button:February: dry, 0 grams of water per square metre. Open the n"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 14,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 16,
+          "action": "dblclick",
+          "targetIdx": 42,
+          "label": "button:August: dry, 0 grams of water per square metre. Open the num"
+        },
+        {
+          "step": 17,
+          "action": "fill",
+          "targetIdx": 13,
+          "value": "-999999",
+          "label": "input:Thickness in millimetres for layer 2, Gypsum plasterboard — "
+        },
+        {
+          "step": 18,
+          "action": "click",
+          "targetIdx": 39,
+          "label": "button:May: drying, −433.2 grams of water per square metre. Open th"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 25,
+          "label": "button:June: dry, 0 grams of water per square metre. Open the numbe"
+        },
+        {
+          "step": 20,
+          "action": "dblclick",
+          "targetIdx": 2,
+          "label": "button:Build-up 3"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 12,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 2,
+          "action": "select",
+          "targetIdx": 5,
+          "optionIdx": 6,
+          "label": "select:Material for layer 1, outside to inside"
+        },
+        {
+          "step": 3,
+          "action": "select",
+          "targetIdx": 4,
+          "optionIdx": 3,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 16,
+          "label": "button:Move layer 3 towards the outside"
+        },
+        {
+          "step": 5,
+          "action": "dblclick",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 6,
+          "action": "fill",
+          "targetIdx": 6,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:Thickness in millimetres for layer 1, Rigid foam EPS — Jabli"
+        },
+        {
+          "step": 7,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
+        },
+        {
+          "step": 8,
+          "action": "fill",
+          "targetIdx": 15,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Thickness in millimetres for layer 3, Gypsum plasterboard — "
+        },
+        {
+          "step": 9,
+          "action": "dblclick",
+          "targetIdx": 21,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 21,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 21,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 13,
+          "action": "fill",
+          "targetIdx": 2,
+          "value": "",
+          "label": "input:input"
+        },
+        {
+          "step": 14,
+          "action": "click",
+          "targetIdx": 8,
+          "label": "button:Remove layer 1, Solid brick — Wienerberger Sandown Class B"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 16,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
+        },
+        {
+          "step": 17,
+          "action": "dblclick",
+          "targetIdx": 16,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 18,
+          "action": "dblclick",
+          "targetIdx": 16,
+          "label": "button:Move layer 3 towards the outside"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 20,
+          "action": "fill",
+          "targetIdx": 2,
+          "value": "-999999",
+          "label": "input:input"
+        }
+      ]
+    }
+  ],
+  "status": "ok",
+  "reproduced": null,
+  "flaky_warning": false,
+  "replay_command": "node scripts/browser/explore.mjs \"https://stem-for-tomorrow.vercel.app\" --seed 42 --steps 20 --out \"evidence/eval/sprint-01-r2/explore\""
+}

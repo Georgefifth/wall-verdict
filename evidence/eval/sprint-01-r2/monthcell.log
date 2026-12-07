@@ -1,0 +1,29 @@
+[
+ {
+  "text": "Jan Worst Wet +377.6 g/m²",
+  "aria": "January: wet, +377.6 grams of water per square metre, worst month. Open the numbers for January.",
+  "rows": [
+   "span.m-worst:Worst",
+   "span.m-word:Wet",
+   "span.m-qty:+377.6 g/m²"
+  ]
+ },
+ {
+  "text": "Feb Wet +353.1 g/m²",
+  "aria": "February: wet, +353.1 grams of water per square metre. Open the numbers for February.",
+  "rows": [
+   "span.m-name:Feb",
+   "span.m-word:Wet",
+   "span.m-qty:+353.1 g/m²"
+  ]
+ },
+ {
+  "text": "Mar Wet +188.8 g/m²",
+  "aria": "March: wet, +188.8 grams of water per square metre. Open the numbers for March.",
+  "rows": [
+   "span.m-name:Mar",
+   "span.m-word:Wet",
+   "span.m-qty:+188.8 g/m²"
+  ]
+ }
+]

@@ -1,0 +1,519 @@
+{
+ "fold": {
+  "1366x625": {
+   "landing": {
+    "headline": {
+     "top": 34,
+     "bottom": 80,
+     "h": 46,
+     "w": 1132
+    },
+    "lead": {
+     "top": 84,
+     "bottom": 138,
+     "h": 54,
+     "w": 828
+    },
+    "drawing": {
+     "top": 239,
+     "bottom": 509,
+     "h": 270,
+     "w": 340
+    },
+    "rows": [
+     {
+      "top": 393,
+      "bottom": 446
+     },
+     {
+      "top": 446,
+      "bottom": 499
+     },
+     {
+      "top": 499,
+      "bottom": 551
+     }
+    ],
+    "primaryPills": [
+     {
+      "text": "Check this wall, month by month",
+      "top": 568,
+      "bottom": 612,
+      "inFold": true,
+      "position": "static"
+     }
+    ],
+    "filledDark": [
+     {
+      "text": "Check this wall, month by month",
+      "bg": "rgb(27, 26, 23)",
+      "color": "rgb(252, 251, 248)",
+      "cls": "pill-primary"
+     }
+    ],
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "disclosure": {
+     "top": 265,
+     "bottom": 309,
+     "h": 44,
+     "w": 221
+    },
+    "togglePresent": false,
+    "scrollY": 0
+   },
+   "fontsLoaded": [
+    "Fraunces 600",
+    "Fraunces 700",
+    "Public Sans 400",
+    "Public Sans 600",
+    "Public Sans 700",
+    "Spline Sans Mono 400",
+    "Spline Sans Mono 500"
+   ],
+   "result": {
+    "verdict": {
+     "top": 16,
+     "bottom": 81
+    },
+    "subline": {
+     "top": 93,
+     "bottom": 144
+    },
+    "strip": {
+     "top": 282,
+     "bottom": 355
+    },
+    "eqToggle": {
+     "top": 1738,
+     "bottom": 1782
+    },
+    "scrollWidth": 1366,
+    "scrollY": 624
+   }
+  },
+  "390x760": {
+   "landing": {
+    "headline": {
+     "top": 34,
+     "bottom": 103,
+     "h": 69,
+     "w": 358
+    },
+    "lead": {
+     "top": 107,
+     "bottom": 215,
+     "h": 108,
+     "w": 358
+    },
+    "drawing": {
+     "top": 386,
+     "bottom": 656,
+     "h": 270,
+     "w": 358
+    },
+    "rows": [
+     {
+      "top": 959,
+      "bottom": 1060
+     },
+     {
+      "top": 1060,
+      "bottom": 1161
+     },
+     {
+      "top": 1161,
+      "bottom": 1261
+     }
+    ],
+    "primaryPills": [
+     {
+      "text": "Check this wall, month by month",
+      "top": 704,
+      "bottom": 748,
+      "inFold": true,
+      "position": "static"
+     }
+    ],
+    "filledDark": [
+     {
+      "text": "Check this wall, month by month",
+      "bg": "rgb(27, 26, 23)",
+      "color": "rgb(252, 251, 248)",
+      "cls": "pill-primary"
+     }
+    ],
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "disclosure": {
+     "top": 854,
+     "bottom": 898,
+     "h": 44,
+     "w": 221
+    },
+    "togglePresent": false,
+    "scrollY": 0
+   },
+   "fontsLoaded": [
+    "Fraunces 600",
+    "Fraunces 700",
+    "Public Sans 400",
+    "Public Sans 600",
+    "Public Sans 700",
+    "Spline Sans Mono 400",
+    "Spline Sans Mono 500"
+   ],
+   "result": {
+    "verdict": {
+     "top": 119,
+     "bottom": 229
+    },
+    "subline": {
+     "top": 241,
+     "bottom": 394
+    },
+    "strip": {
+     "top": 634,
+     "bottom": 841
+    },
+    "eqToggle": {
+     "top": 2867,
+     "bottom": 2911
+    },
+    "scrollWidth": 390,
+    "scrollY": 1399
+   }
+  }
+ },
+ "collapse": {
+  "before": 1853.6875,
+  "sentenceBefore": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+  "open": 2653.6875,
+  "afterCollapse": 1853.6875,
+  "sentenceAfter": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+  "delta": 0
+ },
+ "e4": {
+  "1366x625": {
+   "at250": {
+    "wet": {
+     "x": 156.5,
+     "y": -349,
+     "right": 306.5,
+     "bottom": -334
+    },
+    "ends": [
+     {
+      "t": "Outside",
+      "x": 146,
+      "y": -369,
+      "right": 190,
+      "bottom": -355
+     },
+     {
+      "t": "Room",
+      "x": 395,
+      "y": -369,
+      "right": 428,
+      "bottom": -355
+     }
+    ],
+    "overlap": [
+     0,
+     0
+    ],
+    "leaderOverlap": [
+     [
+      0,
+      0
+     ]
+    ],
+    "leader": [
+     {
+      "x": 200.5806427001953,
+      "y": -341,
+      "right": 200.5806427001953,
+      "bottom": -329
+     }
+    ],
+    "otherText": [],
+    "inside": true,
+    "svg": {
+     "x": 130,
+     "y": -372,
+     "right": 444,
+     "bottom": -136
+    },
+    "aboveEndRow": false,
+    "belowEndRow": true
+   },
+   "at1500": {
+    "wet": {
+     "x": 156.5,
+     "y": -349,
+     "right": 306.5,
+     "bottom": -334
+    },
+    "ends": [
+     {
+      "t": "Outside",
+      "x": 146,
+      "y": -369,
+      "right": 190,
+      "bottom": -355
+     },
+     {
+      "t": "Room",
+      "x": 395,
+      "y": -369,
+      "right": 428,
+      "bottom": -355
+     }
+    ],
+    "overlap": [
+     0,
+     0
+    ],
+    "leaderOverlap": [
+     [
+      0,
+      0
+     ]
+    ],
+    "leader": [
+     {
+      "x": 200.5806427001953,
+      "y": -341,
+      "right": 200.5806427001953,
+      "bottom": -329
+     }
+    ],
+    "otherText": [],
+    "inside": true,
+    "svg": {
+     "x": 130,
+     "y": -372,
+     "right": 444,
+     "bottom": -136
+    },
+    "aboveEndRow": false,
+    "belowEndRow": true
+   },
+   "sameRelativeToSvg": true,
+   "flag": "Fail · 622.4 g/m²",
+   "subline": "Water trapped over the year: 622.4 g/m² (0.622 mm). How much it can dry out: 9859.4 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.92, coldest inside surface 18.7 °C).",
+   "verdict": "December to February: water forms between the cement-lime topcoat render and the internal wood-fibre board, and it dries out again within the year.",
+   "worst": "January: wet, +242.6 grams of water per square metre, worst month. Open the numbers for January."
+  },
+  "390x760": {
+   "at250": {
+    "wet": {
+     "x": 55.5,
+     "y": -1079.703125,
+     "right": 205.5,
+     "bottom": -1064.703125
+    },
+    "ends": [
+     {
+      "t": "Outside",
+      "x": 45,
+      "y": -1099.703125,
+      "right": 89,
+      "bottom": -1085.703125
+     },
+     {
+      "t": "Room",
+      "x": 312,
+      "y": -1099.703125,
+      "right": 345,
+      "bottom": -1085.703125
+     }
+    ],
+    "overlap": [
+     0,
+     0
+    ],
+    "leaderOverlap": [
+     [
+      0,
+      0
+     ]
+    ],
+    "leader": [
+     {
+      "x": 103.06451416015625,
+      "y": -1071.703125,
+      "right": 103.06451416015625,
+      "bottom": -1059.703125
+     }
+    ],
+    "otherText": [],
+    "inside": true,
+    "svg": {
+     "x": 29,
+     "y": -1102.703125,
+     "right": 361,
+     "bottom": -866.703125
+    },
+    "aboveEndRow": false,
+    "belowEndRow": true
+   },
+   "at1500": {
+    "wet": {
+     "x": 55.5,
+     "y": -1079.703125,
+     "right": 205.5,
+     "bottom": -1064.703125
+    },
+    "ends": [
+     {
+      "t": "Outside",
+      "x": 45,
+      "y": -1099.703125,
+      "right": 89,
+      "bottom": -1085.703125
+     },
+     {
+      "t": "Room",
+      "x": 312,
+      "y": -1099.703125,
+      "right": 345,
+      "bottom": -1085.703125
+     }
+    ],
+    "overlap": [
+     0,
+     0
+    ],
+    "leaderOverlap": [
+     [
+      0,
+      0
+     ]
+    ],
+    "leader": [
+     {
+      "x": 103.06451416015625,
+      "y": -1071.703125,
+      "right": 103.06451416015625,
+      "bottom": -1059.703125
+     }
+    ],
+    "otherText": [],
+    "inside": true,
+    "svg": {
+     "x": 29,
+     "y": -1102.703125,
+     "right": 361,
+     "bottom": -866.703125
+    },
+    "aboveEndRow": false,
+    "belowEndRow": true
+   },
+   "sameRelativeToSvg": true,
+   "flag": "Fail · 622.4 g/m²",
+   "subline": "Water trapped over the year: 622.4 g/m² (0.622 mm). How much it can dry out: 9859.4 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.92, coldest inside surface 18.7 °C).",
+   "verdict": "December to February: water forms between the cement-lime topcoat render and the internal wood-fibre board, and it dries out again within the year.",
+   "worst": "January: wet, +242.6 grams of water per square metre, worst month. Open the numbers for January."
+  }
+ },
+ "check11": {
+  "rows": 12,
+  "scrollWidth": 390,
+  "innerWidth": 390,
+  "editor": {
+   "x": 16,
+   "right": 374,
+   "w": 358
+  },
+  "rowBoxes": [
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ],
+   [
+    29,
+    361,
+    332,
+    135
+   ]
+  ],
+  "inputs": {
+   "count": 24,
+   "minHeight": 44,
+   "minFontSize": 16,
+   "types": [
+    "text"
+   ],
+   "inputModes": [
+    "decimal"
+   ]
+  },
+  "labels": {
+   "minFontSize": 12
+  },
+  "overflowing": []
+ }
+}

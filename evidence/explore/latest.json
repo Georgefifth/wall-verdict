@@ -1,8 +1,8 @@
 {
-  "url": "http://localhost:5173",
+  "url": "https://stem-for-tomorrow.vercel.app",
   "seed": 42,
   "steps_per_viewport": 20,
-  "checked_at": "2026-12-07T21:45:32.649Z",
+  "checked_at": "2026-12-07T22:06:54.145Z",
   "viewports": [
     {
       "viewport": "desktop",
@@ -275,5 +275,5 @@
   "status": "ok",
   "reproduced": null,
   "flaky_warning": false,
-  "replay_command": "node scripts/browser/explore.mjs \"http://localhost:5173\" --seed 42 --steps 20 --out \"/home/yap/Hack/stem-for-tomorrow/evidence/explore\""
+  "replay_command": "node scripts/browser/explore.mjs \"https://stem-for-tomorrow.vercel.app\" --seed 42 --steps 20 --out \"evidence/explore\""
 }

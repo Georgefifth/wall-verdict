@@ -1,0 +1,462 @@
+{
+  "controls": {
+    "1366x625": {
+      "afterCheck": {
+        "scrollY": 583,
+        "editWeather": {
+          "text": "Edit weather",
+          "top": 152,
+          "bottom": 196,
+          "w": 111,
+          "h": 44,
+          "inView": true,
+          "scrollY": 583
+        },
+        "workedToggle": {
+          "top": 427,
+          "bottom": 471,
+          "left": 117,
+          "right": 310,
+          "w": 193,
+          "h": 44,
+          "inView": true,
+          "scrollY": 583
+        },
+        "verdictSentence": {
+          "top": 16,
+          "bottom": 81,
+          "left": 117,
+          "right": 1137,
+          "w": 1020,
+          "h": 65,
+          "inView": true,
+          "scrollY": 583
+        },
+        "monthStrip": {
+          "top": 338,
+          "bottom": 411,
+          "left": 117,
+          "right": 1137,
+          "w": 1020,
+          "h": 73,
+          "inView": true,
+          "scrollY": 583
+        },
+        "workedToggleOffsetFromVerdictTop": 411,
+        "editWeatherOffsetFromVerdictTop": 136
+      },
+      "afterEditWeather": {
+        "scrollY": 313,
+        "expanded": "true",
+        "focus": "pill-quiet",
+        "janTemp": {
+          "top": 101,
+          "bottom": 145,
+          "left": 599,
+          "right": 703,
+          "w": 104,
+          "h": 44,
+          "inView": true,
+          "scrollY": 313
+        },
+        "janTempAny": {
+          "top": 101,
+          "bottom": 145,
+          "inView": true
+        },
+        "weatherField": {
+          "top": -74,
+          "bottom": -4,
+          "left": 758,
+          "right": 1249,
+          "w": 491,
+          "h": 70,
+          "inView": false,
+          "scrollY": 313
+        }
+      },
+      "worked": {
+        "labelBefore": "Show worked equations",
+        "expanded": "true",
+        "toggle": {
+          "top": 290,
+          "bottom": 334,
+          "left": 117,
+          "right": 304,
+          "w": 187,
+          "h": 44,
+          "inView": true,
+          "scrollY": 1376
+        },
+        "panelTop": {
+          "top": 342,
+          "bottom": 1134,
+          "left": 117,
+          "right": 1137,
+          "w": 1020,
+          "h": 792,
+          "inView": false,
+          "scrollY": 1376
+        },
+        "firstLine": "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+        "collapsedLabel": "Show worked equations",
+        "collapsedExpanded": "false"
+      }
+    },
+    "390x760": {
+      "afterCheck": {
+        "scrollY": 1510,
+        "editWeather": {
+          "text": "Edit weather",
+          "top": 350,
+          "bottom": 394,
+          "w": 111,
+          "h": 44,
+          "inView": true,
+          "scrollY": 1510
+        },
+        "workedToggle": {
+          "top": 861,
+          "bottom": 905,
+          "left": 16,
+          "right": 209,
+          "w": 193,
+          "h": 44,
+          "inView": false,
+          "scrollY": 1510
+        },
+        "verdictSentence": {
+          "top": 16,
+          "bottom": 126,
+          "left": 16,
+          "right": 374,
+          "w": 358,
+          "h": 110,
+          "inView": true,
+          "scrollY": 1510
+        },
+        "monthStrip": {
+          "top": 638,
+          "bottom": 845,
+          "left": 16,
+          "right": 374,
+          "w": 358,
+          "h": 207,
+          "inView": false,
+          "scrollY": 1510
+        },
+        "workedToggleOffsetFromVerdictTop": 845,
+        "editWeatherOffsetFromVerdictTop": 334
+      },
+      "afterEditWeather": {
+        "scrollY": 954,
+        "expanded": "true",
+        "focus": "pill-quiet",
+        "janTemp": {
+          "top": 164,
+          "bottom": 208,
+          "left": 248,
+          "right": 352,
+          "w": 104,
+          "h": 44,
+          "inView": true,
+          "scrollY": 954
+        },
+        "janTempAny": {
+          "top": 164,
+          "bottom": 208,
+          "inView": true
+        },
+        "weatherField": {
+          "top": -126,
+          "bottom": -4,
+          "left": 16,
+          "right": 374,
+          "w": 358,
+          "h": 122,
+          "inView": false,
+          "scrollY": 954
+        }
+      },
+      "worked": {
+        "labelBefore": "Show worked equations",
+        "expanded": "true",
+        "toggle": {
+          "top": 358,
+          "bottom": 402,
+          "left": 16,
+          "right": 203,
+          "w": 187,
+          "h": 44,
+          "inView": true,
+          "scrollY": 3876
+        },
+        "panelTop": {
+          "top": 410,
+          "bottom": 1874,
+          "left": 16,
+          "right": 374,
+          "w": 358,
+          "h": 1464,
+          "inView": false,
+          "scrollY": 3876
+        },
+        "firstLine": "Inside surface film (Rsi) = 0.13 m²K/W and outside surface film (Rse) = 0.04 m²K/W — the fixed resistance of the still air on each face of the wall.",
+        "collapsedLabel": "Show worked equations",
+        "collapsedExpanded": "false"
+      }
+    }
+  },
+  "tab": {
+    "afterClimateSelect": [
+      {
+        "cls": "climate-toggle",
+        "text": "Customise monthly weather",
+        "y": 265,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "layer-select",
+        "text": "Material for layer 1, outside to inside",
+        "y": 354,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "layer-thickness",
+        "text": "Thickness in millimetres for layer 1, Solid bric",
+        "y": 354,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "A",
+        "text": "Source for Solid brick — Wienerberger: Wienerber",
+        "y": 353,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "icon-button",
+        "text": "Move layer 1 towards the room",
+        "y": 354,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "icon-button",
+        "text": "Remove layer 1, Solid brick — Wienerberger Sando",
+        "y": 354,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "layer-select",
+        "text": "Material for layer 2, outside to inside",
+        "y": 408,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "layer-thickness",
+        "text": "Thickness in millimetres for layer 2, Wood-fibre",
+        "y": 408,
+        "outline": "solid 3px"
+      }
+    ],
+    "shiftTabBeforeClimateSelect": [
+      {
+        "cls": "INPUT",
+        "text": "INPUT",
+        "y": 261,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "INPUT",
+        "text": "INPUT",
+        "y": 261,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "wall-name",
+        "text": "INPUT",
+        "y": 185,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "BODY",
+        "text": "Wall Verdict Will your wall get wet inside? See ",
+        "y": 0,
+        "outline": "none 3px"
+      }
+    ],
+    "resultView": [
+      {
+        "cls": "pill-quiet",
+        "text": "Edit weather",
+        "y": 735,
+        "outline": "none 3px"
+      },
+      {
+        "cls": "month-cell",
+        "text": "January: wet, +377.6 grams of water per square m",
+        "y": 921,
+        "outline": "solid 3px"
+      },
+      {
+        "cls": "eq-toggle",
+        "text": "Show worked equations",
+        "y": 1010,
+        "outline": "solid 3px"
+      }
+    ]
+  },
+  "sd": {
+    "lines": [
+      "Moisture blocked by each layer (m of air), at the worst month (January): sd = μ × d, where μ is how much the material blocks moisture.",
+      "1. Solid brick — Wienerberger Sandown Class B — moisture blocked by this layer: sd = μ × d = 10 × 0.275 m = 2.750 m of air, so this layer resists vapour like 2.750 metres of still air.",
+      "2. Internal wood-fibre board — STEICOinternal — moisture blocked by this layer: sd = μ × d = 5 × 0.08 m = 0.400 m of air, so this layer resists vapour like 0.400 metres of still air.",
+      "3. Gypsum plasterboard — Rigips Die Leichte 25 — moisture blocked by this layer: sd = μ × d = 10 × 0.0125 m = 0.125 m of air, so this layer resists vapour like 0.125 metres of still air.",
+      "Total sd = 2.750 + 0.400 + 0.125 = 3.275 m of air — the whole wall resists vapour like 3.275 metres of still air."
+    ],
+    "perLayerValues": [
+      [
+        2.75
+      ],
+      [
+        0.4
+      ],
+      [
+        0.125
+      ]
+    ],
+    "printedParts": [
+      2.75,
+      0.4,
+      0.125
+    ],
+    "sumOfPrintedParts": 3.275,
+    "printedTotal": 3.275,
+    "unroundedSumOfLayerValues": 3.275
+  },
+  "report": {
+    "monthRows": 24,
+    "noneRows": [],
+    "dashRows": 0,
+    "sample": [
+      "January | 377.6 | 0 | 805.9 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board",
+      "February | 353.1 | 0 | 1159.1 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre boa",
+      "March | 188.8 | 0 | 1347.8 | Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board ",
+      "April | 0 | 7.7 | 1340.2 | —",
+      "May | 0 | 433.2 | 906.9 | —",
+      "June | 0 | 804.5 | 102.4 | —"
+    ],
+    "anyNone": false,
+    "anyNull": false
+  },
+  "targets": {
+    "1366x625": {
+      "iconButtons": 9,
+      "smallestIconW": 44,
+      "smallestIconH": 44,
+      "under44": [
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "Physibel, “Introduction to the Glaser me",
+          "w": 322,
+          "h": 16
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "R1_M10 Research Summary (gov.uk)",
+          "w": 230,
+          "h": 16
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "BRE IP 2/05",
+          "w": 77,
+          "h": 16
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "Wienerberger Sandown technical sheet, Oc",
+          "w": 349,
+          "h": 37
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "STEICOinternal, manufacturer technical s",
+          "w": 350,
+          "h": 16
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "Rigips Die Leichte 25 MR product sheet, ",
+          "w": 327,
+          "h": 37
+        }
+      ],
+      "under44Count": 6,
+      "total": 34
+    },
+    "390x760": {
+      "iconButtons": 9,
+      "smallestIconW": 44,
+      "smallestIconH": 44,
+      "under44": [
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "Source for Solid brick — Wienerberger: W",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "Source for Wood-fibre board — STEICOinte",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "Source for Gypsum plasterboard — Rigips:",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "Physibel, “Introduction to the Glaser me",
+          "w": 322,
+          "h": 16
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "R1_M10 Research Summary (gov.uk)",
+          "w": 341,
+          "h": 37
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "BRE IP 2/05",
+          "w": 77,
+          "h": 16
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "label": "STEICOinternal, manufacturer technical s",
+          "w": 194,
+          "h": 37
+        }
+      ],
+      "under44Count": 7,
+      "total": 34
+    }
+  }
+}
