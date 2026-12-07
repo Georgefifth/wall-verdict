@@ -1,0 +1,108 @@
+# Idea cross-check — STEM for Tomorrow 2026 (Stage 1, independent review)
+
+- evaluator_model: Qwen3.8-Max
+- reviewer role: independent evaluator, fresh session; did not generate any dossier evidence; ran own searches and re-fetched sources independently (WebSearch, WebFetch, curl, Stack Exchange API, GitHub API)
+- date: 2026-12-07; review session ~35 minutes wall clock
+- time budget assessed against: hard deadline 2026-12-18T23:59:00-08:00 (11 days from today), feature freeze 2026-12-15, video day 2026-12-16, human submits 2026-12-17. Per-idea build estimates in the dossier: A 3–4 days, B 4 days, C 3 days — all judged feasible against this budget *if* the verdict conditions below are met early.
+- inputs read: `project/ideas.md`, `project/rubric.md`, `STATE.md`, `docs/prompts-qoder/common-rules.md`, skill `idea-cross-check`. No builder reasoning or ranking was supplied (dossier is unranked); nothing outside `evaluation/` was edited.
+
+---
+
+## Idea A
+
+- Verdict: needs validation
+
+**What I independently verified (quotes are verbatim against source bytes):**
+
+- biology.SE 866 (2012-01-31, score 13, 22,607 views — exact match with dossier, via Stack Exchange API since the HTML pages return 403 to this host): "Forward Tm: 50.14 [5'-GCTCTACTTCCTGAAGACCT-3']", "Reverse Tm: 51.67", "Other sites gave slightly higher numbers (54-55) but they are still below the 57C that I used in my reaction. I do not have access to a gradient thermocycler otherwise I would have tried a range myself." The user and occasion match the dossier: someone deciding an annealing temperature from Tm numbers whose model is invisible, with no way to scan alternatives. https://biology.stackexchange.com/questions/866/does-an-annealing-temp-higher-than-primers-tm-contribute-to-primer-dimer
+- biology.SE 82562 (2019-04-06, score 2, 365 views): "Long story short, I attempted PCR a total of 17 times, and I have not found the correct length of sequence in electrophoresis... I have come to conclude that there is something wrong with my primers." Verbatim match. https://biology.stackexchange.com/questions/82562/gene-cluster-of-interest-not-being-amplified-in-pcr
+- Feasibility anchors alive today: SantaLucia 1998 open-access parameter paper https://pmc.ncbi.nlm.nih.gov/articles/PMC19045/ (HTTP 200) and the BSD-licensed reference implementation https://raw.githubusercontent.com/biopython/biopython/master/Bio/SeqUtils/MeltingTemp.py (HTTP 200).
+- primer3 friction issues exist, with two citation inaccuracies to fix: issue #12 "Batching multiple sequences in ntthal" (2018-07-29) is **closed with 3 comments**, not "unanswered-by-priority"; issue #94 (2026-03-14) is titled "**SunOS header workaround breaks compilation with gcc-15**", not "compilation error on Archlinux with gcc-15". The substance (source-build friction, unbatched ntthal) survives; the wording must be corrected before it appears in any public copy. https://github.com/primer3-org/primer3/issues/12, https://github.com/primer3-org/primer3/issues/94
+
+**Strongest counterevidence — the dossier missed the most mainstream incumbent, and its central differentiation claim is false as written:**
+
+- **Thermo Fisher Multiple Primer Analyzer** is a free, no-login, browser-based tool whose computation is entirely client-side JavaScript (I read the page source: the NN parameter tables and the dimer search run in the tab). It accepts a pasted multi-primer table (name + tab/space + sequence, or FASTA), computes per-primer Tm (modified nearest-neighbour, Breslauer et al. 1986), GC%, length, extinction coefficient, MW, and — in a nested pairwise loop over all N(N−1)/2 pairs plus self-dimers — reports "Self-Dimers" and "Cross Primer Dimers" with ASCII alignment diagrams, updating on keyup. https://www.thermofisher.com/us/en/home/brands/thermo-scientific/molecular-biology/molecular-biology-learning-center/molecular-biology-resource-library/thermo-scientific-web-tools/multiple-primer-analyzer.html
+- Therefore the dossier's claim "nothing in the free path tells them whether two primers *in the same tube* will anneal to each other" and "no free browser tool answers it in one go" is **contradicted**. Thermo's tool answers exactly that, at zero friction, and is a mainstream fixture of the field (used in the methods of a 232+-cited paper, below). Even the privacy differentiator ("the sequence never leaves the tab") is matched — Thermo's calculator is inline client-side JS.
+
+**Why this is `needs validation` and not `contradicted`** (per the skill's calibration): the pain is verified verbatim, and there is published, peer-reviewed evidence that the mainstream free tool does **not** solve the workflow equally well:
+
+- Meagher et al. 2018 (PMC5922443, "Impact of Primer Dimers and Self-Amplifying Hairpins...", 232+ citations): "Multiple primer dimer analysis was performed using the Multiple Prime[r] Analyzer tool available online from Thermo Fisher. **The multiple primer analyzer did not identify any problematic self-dimers involving the DENV1/3 BIP.**" The authors fell back to their own nearest-neighbour ΔG thermodynamic calculations (ΔGhyb over hairpins and dimers) to make the design decision the free tool could not. https://pmc.ncbi.nlm.nih.gov/articles/PMC5922443/
+- Thermo's own page concedes the heuristic nature: the dimer output is "a preliminary guide... not conclusive data", tuned by a 1–10 "sensivity [sic]" dial, on 1986-era modified Breslauer parameters; it reports alignment matches, not duplex free energy at the user's annealing temperature.
+- So a real, literature-backed gap remains: **quantitative SantaLucia-1998 NN duplex ΔG at the user's own annealing temperature, with the equation, salt term and parameter table printed next to every number, plus a Tm-spread/3′-weighted set verdict** — versus a heuristic flag with a sensitivity knob. That gap is narrower than the dossier claims, and the "reason to switch" must be rewritten around it (and around the documented false-negative), not around "no free tool does set-level cross-dimer".
+
+**Validation required before this becomes buildable (concrete, ~half a day):**
+
+1. Rewrite the positioning in `project/ideas.md` (by the builder, not here): name Thermo Multiple Primer Analyzer as the best free alternative; delete every "no free browser tool answers it" sentence; state the differentiator as quantitative ΔG-at-temperature with provenance vs heuristic alignment flagging, citing Meagher 2018's documented false negative.
+2. Construct at least one demonstrable case where Thermo MPA (or IDT OligoAnalyzer hetero-dimer) output and the NN ΔG verdict **disagree** — e.g. reproduce the Meagher DENV1/3 BIP self-dimer case as a built-in example. If no such case can be produced, the product's decision value over the incumbent is unproven and the idea should drop.
+3. Correct the two primer3 issue citations.
+4. Keep the dossier's existing kill criterion (±0.5 °C / ±0.3 kcal/mol parity with Biopython `Tm_NN` and the SantaLucia worked example; 10-second stranger test). Both anchors verified reachable today; 3–4 days remains credible inside the 11-day budget.
+
+**What to absorb from prior art:** Thermo MPA's paste-format tolerance (FASTA / tab / space, name+sequence) and instant on-keyup recompute — the dossier's proposed UX is the same and should match that frictionlessness; its ASCII alignment rendering of a flagged dimer (show the *why*, not just the score); Meagher et al.'s practice of anchoring verdicts in a stated ΔG quantity with the parameter set named. IDT OligoAnalyzer's per-property panel (Tm/GC/ΔH/ΔS/MW) remains worth absorbing as the dossier says.
+
+**What to beat:** every incumbent either (a) flags dimers heuristically with acknowledged false negatives (Thermo MPA), (b) handles one or two oligos per page load (IDT OligoAnalyzer, UNAFold), (c) needs Python/a source build (Biopython, primer3+ntthal, unbatched per issue #12), or (d) costs money and installs (SnapGene $149–$360/yr). The buildable win is: set-level quantitative ΔG at *your* annealing temperature, zero install, zero account, equations and parameter citations printed beside every number, deterministic fixtures.
+
+**What would change the verdict:** to `supported` — completing validation steps 1–3 above, especially one demonstrable disagreement case against Thermo MPA. To `contradicted` — if no disagreement case exists (ΔG verdict always agrees with the heuristic tool, making the upgrade presentation-only), or if Biopython/paper parity fails the stated tolerances in round 1.
+
+---
+
+## Idea B
+
+- Verdict: supported
+
+**What I independently verified:**
+
+- Green Building Advisor, "Mold inside cavity wall" (2024-09-02, user Caqui): "when I opened the wall from outside to run some conduits and to my surprise found mold on the plastic under the drywall" — verbatim match, real incident in a finished insulated assembly. https://www.greenbuildingadvisor.com/question/mold-inside-cavity-wall
+- Green Building Advisor, "condensation calculator by CI Construction Instruction" (2022-03-29, Armando Cobo): the free calculator's interior conditions are fixed at "30% and 70°F" with "didn't see a way to change", and the conclusion that one must instead follow code or run an independent ASHRAE/WUFI analysis — verified. https://www.greenbuildingadvisor.com/question/condensation-calculator-by-ci-construction-instruction
+- Mosart's free browser Glaser screen: verified live, free, no login, layered build-up editor; its own copy states "A steady-state Glaser screen, not a WUFI result" and "we run it in WUFI over a full year to see if it dries" — i.e. the incumbent free tool itself concedes it does not do the monthly/drying analysis. Single build-up only; no side-by-side comparison. https://mosartgroup.com/tools/condensation-dew-point
+- The authority source is genuine and re-usable: gov.uk R1_M10 "Research into resistance to moisture in buildings" (July 2019, © Crown copyright, **Open Government Licence** — re-use explicitly permitted, verified in the PDF itself). I downloaded the PDF (1.7 MB) and extracted the quoted text verbatim: "all surface temperatures (Tsi) should have a minimum temperature of 15°C and a minimum internal surface temperature factor (fRSi) value of 0.75 in order to minimize the risk of mould growth", and the fRsi definition "fRsi = (Tsi – Te) / (Ti – Te)". https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf
+
+**Independent counter-searches (my own queries, not the builder's):** the free browser condensation tools I could find are all **design-condition (single steady state) Glaser screens**, not monthly ISO 13788: Mosart (above); Borst Engineering & Construction "Building Assembly Moisture Analysis Calculator" (free, browser, no login, Glaser method, single indoor/outdoor design condition — verified by fetch); nanoHUB thermalcond (account-gated simulation hub); CCHRC building-science calculators (different scope, cold-climate US). The paid/login side is as the dossier describes (WUFI licences and registration, LBNL THERM Windows desktop, Better Building behind Login/Book a Demo). **I found no free, no-login browser tool doing the monthly ISO 13788 method (12 monthly solves, condensed quantity vs drying capacity) or multi-build-up side-by-side comparison.** The gap the dossier claims is real as far as independent search can see.
+- https://www.borstengineeringconstruction.com/Building_Assembly_Moisture_Analysis_Calculator.html
+- https://nanohub.org/tools/thermalcond
+- https://cchrc.org/bs-calculators/
+- https://wufi.de/en/products/ , https://windows.lbl.gov/software/therm , https://betterbuilding.io/hygrothermal-moisture-modelling-better-building
+
+**Strongest counterevidence / residual risks (accepted, not fatal):**
+
+1. The material property table (λ and μ per layer, every row citable and re-usable) is the real schedule risk, exactly as the dossier's kill criterion says. Note: my grep of the R1_M10 text found **no** vapour-resistance (μ) tables in that document — it supplies the thresholds, not the material data. μ/λ will have to come from OGL-licensed government publications, openly published manufacturer datasheets, or standards reproductions, row by row. The one-day kill-criterion check must happen **first**, before any UI.
+2. The honest 1-D verdict may read as a shrug ("screening only — Category 4 build-ups need specialist assessment" is literally the government framing). The dossier already makes this a kill criterion; it must produce a crisp pass/fail per month with the failing month named, or the product fails its own truthfulness bar.
+3. Prior art exists in adjacent forms (hobby Glaser repos, Octave/Jupyter implementations, the free design-condition screens above) — per calibration this does not defeat the idea; the monthly method + comparison + zero friction in a browser is the unclaimed combination, and the dossier already positions honestly ("explicitly *not* claimed as the first browser Glaser tool").
+4. Feasibility against 11 days: closed-form series conduction + vapour diffusion per month is genuinely ~4 days of work with fixtures; no API, no dataset dependency beyond the curated table. Credible.
+
+**What to absorb from prior art:** Mosart's layered build-up editor and its trust-building honesty (limitation footnote printed next to the result — copy this pattern exactly); Borst's zero-friction single-screen simplicity; Better Building's standards-compliance framing (name ISO 13788 / the checked clause beside each verdict); the paid consultant report structure the dossier cites (verdict → numbers → method → sources).
+
+**What to beat:** no licence fee, no name-and-email registration, no install, no single-design-condition-only answer — monthly condensed-quantity-vs-drying verdicts, fRsi/Tsi mould threshold with the OGL citation printed, and up to three build-ups side by side, which no free tool I found offers.
+
+**What would change the verdict:** to `needs validation`/cut — if within the first build day a citable λ+μ table cannot be assembled for a defensible core material set (~15–25 rows, each with a re-usable source), per the dossier's own kill criterion; or if a working prototype's output cannot reproduce a published worked Glaser example within tolerance; or if the rendered verdict tests as a shrug rather than a decision in the stranger test.
+
+---
+
+## Idea C
+
+- Verdict: contradicted
+
+**What I independently verified:**
+
+- The EEVblog 2016 anchor thread exists and the quotes are verbatim: "I fiddled with the wizard untill it gave me a 4th order Butterworth with 2 active stages... the graph gives me 80dB... Works pretty nicely too, except... It's not 80dB. It's 60dB. Digging a bit deeper: the first stage does a fine 40dB job, the second does only 20." The tool named in the thread is the **Analog Devices Filter Wizard**, described by its user as "absolutely great". https://www.eevblog.com/forum/projects/sallen-key-hp-filter-driving-me-nuts/
+- The 2026 EEVblog thread exists (HTTP 200) and its author's free Excel workbooks are real. https://www.eevblog.com/forum/projects/free-analog-filter-design-tool-spreadsheets-for-sallen-key-and-mfb-filters/
+
+**Strongest counterevidence — the proposed mechanism already exists in the tools the dossier's own evidence names:**
+
+1. **The anchor thread itself contradicts the claimed gap.** A reply in the same 2016 thread states: "Actually, **the wizard simulates the influence of component spread** and with 1% res and 5% caps it's not all that bad." So the free browser tool the user was already using on that exact occasion performs component-spread (tolerance) analysis — one of the two mechanisms Real Filter proposes as its differentiator (seeded tolerance band).
+2. **ADI's own documentation shows standard-value rounding with realised-response recomputation.** AN-649 "Using the Analog Devices Active Filter Design Tool" contains a documented "Component Values (Standard)" step (https://www.analog.com/en/resources/app-notes/an-649.html), and the ADI tool family user guide states the behaviour explicitly: "Component tolerance refers to whether standard value resistors and capacitors will be used (e.g. whether a 6.7 k resistor will be rounded to the closest 5% standard value of 6.8 k)" and that the resulting transfer function is "slightly different from the ideal transfer function if resistor and capacitor tolerances other than 0% are chosen" (https://jimsquire.com/teaching/ee230/materials/AFD%20User%20Guide.pdf; also https://www.analog.com/en/resources/design-notes/how-to-use-the-new-maxim-integrated-excel-addin-function-for-standard-component-values.html). TI's free FilterPro likewise "selects capacitors from standard E6... E12, E24 values" (https://www.ti.com/lit/an/sbfa001c/sbfa001c.pdf). The dossier's "Reason to switch — it answers the question the wizard skips" and "works backwards from the parts you have, which none of the above does in the browser" are therefore **not supported**; the builder flagged Filter Wizard as unverified (fetch timed out) and asserted the gap anyway. I also could not reach analog.com from this host (HTTP 000 in <0.1 s — network-level block, not evidence the tool is dead).
+3. **The community workaround already implements the exact core feature.** The 2026 thread's own feature list for the free unlocked spreadsheets includes: "**Final-check section: plug in rounded E96 resistors to see actual fc and Q**", "E12 capacitor ratio finder", "Color-coded sensitivity (green = excellent, yellow = acceptable, red = avoid)", "No macros, fully unlocked formulas". That is Real Filter's re-solve-from-rounded-parts mechanism, published free a year before this hackathon, differing only by running in Excel instead of a browser.
+4. **The causal story is unverified interpretation.** The 2016 thread never establishes that E-series rounding caused the missing 20 dB — plausible alternatives discussed in-thread include capacitor temperature coefficient/voltage coefficient, the tolerance band, and stage interaction; for a high-pass Sallen-Key cascade, op-amp GBW effects are also a candidate. The dossier's framing ("rounding silently changes each stage's cut-off and Q" as the explanation of this incident) is the builder's hypothesis presented beside an anecdote that does not diagnose itself. The skill requires the first-hand source to describe the same user *and occasion* — the occasion here is "wizard output didn't match the bench", not demonstrably "E-series rounding broke my filter".
+5. Per the skill's calibration: the Excel workbook alone (different ecosystem, download+Excel friction) would **not** justify `contradicted`. What does justify it is the combination of (1)–(3): a mainstream, free, browser-based tool the target user was *already using on that exact occasion* documents standard-value rounding, realised-transfer-function recomputation and component-spread simulation. The residual differentiators (browser convenience over Excel, ideal-vs-realised Bode overlay, per-stage attribution, printed equations) are presentation improvements on an existing workflow, not an unserved workflow — which is also why the dossier's own kill criterion ("reads as 'another Bode plot app'") is at real risk, and why Innovation (25%) would be hard to score honestly.
+
+**What to absorb / beat if anyone revisits the space:** absorb the Excel author's trust cues (fully unlocked, inspectable formulas; colour-coded sensitivity grading; the explicit "plug in your rounded values" final-check step) and Filter Wizard's stage-by-stage structure. The only beatable friction left is install/Excel-availability and equation transparency — too thin for a 25%-innovation rubric against the verified incumbents.
+
+**What would change the verdict:** to `needs validation` — (a) a human opens Filter Wizard in a real browser (this host is network-blocked from analog.com) and confirms it **cannot** snap to standard values / re-plot the realised response / simulate spread, or the tool is discontinued in 2026; **and** (b) a reproducible bench or simulation case is documented where E-series rounding (not GBW, not capacitor dielectric, not layout) is the demonstrated root cause of a missed response spec; **and** (c) the idea is repositioned around per-stage attribution + printed derivations as an explicit teaching/transparency product rather than "the question the wizard skips". Without all three, this should not consume any of the 11 days.
+
+---
+
+## Cross-cutting notes for the human's choice
+
+- Idea B is the only candidate whose differentiation survived independent adversarial search untouched: every quote verified verbatim, the authority source is OGL-licensed, and no free no-login monthly ISO 13788 browser tool was found by my own queries. Its single real risk (citable λ/μ table) is already the dossier's kill criterion and is testable in one day.
+- Idea A is salvageable and scientifically well-anchored, but its public copy must never again claim no free tool does set-level cross-dimer analysis — Thermo's does, client-side, at zero friction. The honest and still-compelling story is Meagher 2018: the heuristic free tool missed a dimer that mattered, and NN ΔG thermodynamics caught it. That rewrite plus one disagreement fixture is a ~half-day validation.
+- Idea C should not be built as framed. If the human wants the EE space, the repositioning conditions above must be met first.
+- Verdict summary: A `needs validation`, B `supported`, C `contradicted`. Per `scripts/gate.py` `evidence_first_ideas()`, only ideas carrying `- Verdict: supported` may remain in `project/ideas.md`; the human makes the final choice.

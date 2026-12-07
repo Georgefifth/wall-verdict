@@ -1,0 +1,34 @@
+/tmp/verify2.py:63: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  when = datetime.datetime.utcfromtimestamp(d["creation_date"]).strftime("%Y-%m-%d")
+OK BIO 82562 17 PCR attempts          200 | 2019-04-06 | score=2 answers=2 views=365 | needle=FOUND
+OK BIO 866 annealing vs Tm            200 | 2012-01-31 | score=13 answers=2 views=22607 | needle=FOUND
+OK BIO 114209 qPCR efficiency         200 | 2024-02-29 | score=0 answers=0 views=194 | needle=FOUND
+OK BIO 23818 multiplex guesswork      200 | 2014-11-07 | score=8 answers=1 views=464 | needle=FOUND
+!! BIO 24019 cmdline cloning tools    200 | 2014-11-14 | score=5 answers=3 views=480 | needle=MISS
+OK ACAD 126826 no admin rights        200 | 2019-03-21 | score=55 answers=13 views=14446 | needle=FOUND
+OK ENG 45508 HW 1002 m                200 | 2021-08-08 | score=0 answers=1 views=3069 | needle=FOUND
+OK ENG 44765 reservoir drawdown       200 | 2021-06-21 | score=2 answers=0 views=127 | needle=FOUND
+!! ENG 23953 colebrook unsteady       200 | 2018-09-27 | score=1 answers=0 views=452 | needle=MISS
+OK ENG 28139 NPSH infeasible          200 | 2019-04-28 | score=-1 answers=2 views=204 | needle=FOUND
+OK ENG 61908 continuous beam xl       200 | 2024-11-04 | score=0 answers=1 views=139 | needle=FOUND
+OK DIY 231378 leach field code        200 | 2021-08-04 | score=1 answers=0 views=121 | needle=FOUND
+OK PHY 457280 average first           200 | 2019-01-28 | score=15 answers=8 views=2857 | needle=FOUND
+OK ELE 681391 webench 257%            200 | 2023-09-14 | score=2 answers=1 views=549 | needle=FOUND
+OK ELE 744339 smith location          200 | 2025-04-20 | score=0 answers=1 views=138 | needle=FOUND
+OK primer3 #12 batch ntthal           200 | 2018-07-29 | state=closed comments=3 | needle=FOUND
+OK primer3 #18 windows build          200 | 2019-01-11 | state=closed comments=3 | needle=FOUND
+OK primer3 #94 gcc-15                 200 | 2026-03-14 | state=closed comments=1 | needle=FOUND
+OK OpenRocket #2892 GHV               200 | 2025-09-19 | state=open comments=7 | needle=FOUND
+OK OpenRocket #2489 weathercock       200 | 2024-05-31 | state=open comments=3 | needle=FOUND
+OK OpenRocket #3183 seed apogee       200 | 2026-07-16 | state=closed comments=2 | needle=FOUND
+OK RocketPy #1241 datum               200 | 2026-11-27 | state=open comments=0 | needle=FOUND
+OK UK gov IWI moisture summary        1.7MB | text=46450ch | needle=FOUND
+OK FEAServices condensation           6.1MB | text=77133ch | needle=FOUND
+OK Barrowman NARAM-8                  3.7MB | text=137603ch | needle=FOUND
+!! EPA OSDM 2002                      21.5MB | text=1109224ch | needle=MISS
+OK SantaLucia PMC19045                0.2MB | text=45406ch | needle=FOUND
+!! OpenRocket techdoc                 ERR HTTPError HTTP Error 403: Forbidden
+OK TI snoa224b                        0.5MB | text=78792ch | needle=FOUND
+OK OR official site (install path)    200 | 20kB | needle=FOUND
+OK RocketPy install reqs              200 | 36kB | needle=FOUND
+OK mosart fRsi note                   200 | 72kB | needle=FOUND

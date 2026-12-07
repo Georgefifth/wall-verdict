@@ -1,0 +1,58 @@
+!! Academia SE no admin rights              0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://academia.stackexchange.com/questions/126826
+!! Barrowman NARAM-8                      200  200 | NEEDLE-MISS  https://www.nakka-rocketry.net/articles/Barrowman.NARAM-8.pdf
+!! DIY SE 231378 leach field                0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://diy.stackexchange.com/questions/231378
+!! EEVblog Sallen-Key nuts                200  200 | NEEDLE-MISS  https://www.eevblog.com/forum/projects/sallen-key-hp-filter-driving-me-nuts/
+!! ElecSE 681391 buck ripple                0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://electronics.stackexchange.com/questions/681391
+!! EngSE 23953 colebrook                    0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://engineering.stackexchange.com/questions/23953
+!! EngSE 28139 NPSH                         0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://engineering.stackexchange.com/questions/28139
+!! EngSE 44765 reservoir                    0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://engineering.stackexchange.com/questions/44765
+!! EngSE 45508 Hazen-Williams               0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://engineering.stackexchange.com/questions/45508
+!! EngSE 61908 continuous beam              0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://engineering.stackexchange.com/questions/61908
+!! EPA OSDM                               200  200 | NEEDLE-MISS  https://www.epa.gov/sites/default/files/2015-06/documents/2004_07_07_septics_septic_2002_osdm_all.pdf
+!! FEAServices condensation report        200  200 | NEEDLE-MISS  https://www.feaservices.co.uk/app/download/27339754/Example+THERMAL+PERFORMANCE+CALCULATION+condensation.pdf
+!! IDT OligoAnalyzer                        0  ERROR HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would l  https://eu.idtdna.com/calc/analyzer
+OK Better Building hygrothermal           200  200 | NEEDLE-OK  https://betterbuilding.io/hygrothermal-moisture-modelling-better-building
+OK BuildHub psi values                    200  200 | NEEDLE-OK  https://forum.buildhub.org.uk/topic/39826-thermal-bridge-calculations/
+OK EEVblog filter spreadsheets            200  200 | NEEDLE-OK  https://www.eevblog.com/forum/projects/free-analog-filter-design-tool-spreadsheets-for-sallen-key-and-mfb-filters/
+OK Engineering Toolbox Colebrook          200  200 | NEEDLE-OK  https://www.engineeringtoolbox.com/colebrook-equation-d_1031.html
+OK FHWA HY-8                              200  200 | NEEDLE-OK  https://www.fhwa.dot.gov/engineering/hydraulics/software/hy8/
+OK GBA brick house insulation             200  200 | NEEDLE-OK  https://www.greenbuildingadvisor.com/question/brick-house-insulation
+OK GBA condensation calculator            200  200 | NEEDLE-OK  https://www.greenbuildingadvisor.com/question/condensation-calculator-by-ci-construction-instruction
+OK GBA Manual J comical                   200  200 | NEEDLE-OK  https://www.greenbuildingadvisor.com/question/help-me-bust-this-comical-manual-j-calculation
+OK GBA mold in cavity wall                200  200 | NEEDLE-OK  https://www.greenbuildingadvisor.com/question/mold-inside-cavity-wall
+OK GBF junctions interrogation            200  200 | NEEDLE-OK  https://www.greenbuildingforum.co.uk/newforum/comments.php?DiscussionID=15263
+OK HeatingHelp Manual J                   200  200 | NEEDLE-OK  https://forum.heatinghelp.com/discussion/202627/manual-j-heat-loss-calculation
+OK LBNL THERM                             200  200 | NEEDLE-OK  https://windows.lbl.gov/software/therm
+OK LTspice                                200  200 | NEEDLE-OK  https://ltspice.analog.com/
+OK Mosart condensation tool               200  200 | NEEDLE-OK  https://mosartgroup.com/tools/condensation-dew-point
+OK NAR safety code                        200  200 | NEEDLE-OK  https://www.nar.org/ModelRocketSafetyCode
+OK NEC conductor properties               200  200 | NEEDLE-OK  https://up.codes/s/conductor-properties
+OK NIST TN 1297                           200  200 | NEEDLE-OK  https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote1297.pdf
+OK NPSH PDF pdhonline                     200  200 | NEEDLE-OK  https://pdhonline.com/courses/m124/npsh.pdf
+OK Primer3 home                           200  200 | NEEDLE-OK  https://primer3.org/
+OK Promega Biomath                        200  200 | NEEDLE-OK  https://www.promega.com/resources/tools/biomath/
+OK Qucs                                   200  200 | NEEDLE-OK  https://qucs.github.io/
+OK SantaLucia 1998 PNAS                   200  200 | NEEDLE-OK  https://pmc.ncbi.nlm.nih.gov/articles/PMC19045/
+OK SINFONIA condensation tool             200  200 | NEEDLE-OK  http://www.sinfonia-smartcities.eu/en/knowledge-center/condensation-tool
+OK SkyCiv beam calc                       200  200 | NEEDLE-OK  https://skyciv.com/free-beam-calculator/
+OK SnapGene pricing                       200  200 | NEEDLE-OK  https://www.snapgene.com/pricing
+OK TI AN-1197                             200  200 | NEEDLE-OK  https://www.ti.com/lit/pdf/snva038
+OK TI AN-779 Sallen-Key                   200  200 | NEEDLE-OK  https://www.ti.com/lit/an/snoa224b/snoa224b.pdf
+OK TI buck app note                       200  200 | NEEDLE-OK  https://www.ti.com/lit/pdf/slva477
+OK UNAFold form                           200  200 | NEEDLE-OK  https://www.unafold.org/DNA_form.php
+OK Webench power designer                 200  200 | NEEDLE-OK  https://webench.ti.com/power-designer/
+OK WUFI products pricing                  200  200 | NEEDLE-OK  https://wufi.de/en/products/
+!! OpenRocket 2489 weathercock              0  ERROR AttributeError: 'NoneType' object has no attribute 'group'  https://github.com/openrocket/openrocket/issues/2489
+!! OpenRocket 2892 GHV                      0  ERROR AttributeError: 'NoneType' object has no attribute 'group'  https://github.com/openrocket/openrocket/issues/2892
+!! OpenRocket 3183 seed                     0  ERROR AttributeError: 'NoneType' object has no attribute 'group'  https://github.com/openrocket/openrocket/issues/3183
+!! OpenRocket techdoc                       0  ERROR HTTPError: HTTP Error 403: Forbidden  https://openrocket.sourceforge.net/techdoc.pdf
+!! PhysSE 457280 average first              0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://physics.stackexchange.com/questions/457280
+!! primer3 issue 12 batch ntthal            0  ERROR AttributeError: 'NoneType' object has no attribute 'group'  https://github.com/primer3-org/primer3/issues/12
+!! primer3 issue 18 windows build           0  ERROR AttributeError: 'NoneType' object has no attribute 'group'  https://github.com/primer3-org/primer3/issues/18
+!! RocketPy 1241 datum                      0  ERROR AttributeError: 'NoneType' object has no attribute 'group'  https://github.com/RocketPy-Team/RocketPy/issues/1241
+!! SE 114209 qPCR efficiency                0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://biology.stackexchange.com/questions/114209
+!! SE 23818 multiplex                       0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://biology.stackexchange.com/questions/23818
+!! SE 24019 cmdline cloning                 0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://biology.stackexchange.com/questions/24019
+!! SE 82562 17 PCR attempts                 0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://biology.stackexchange.com/questions/82562
+!! SE 866 annealing temp                    0  ERROR URLError: <urlopen error [Errno -2] Name or service not known>  https://biology.stackexchange.com/questions/866
+!! UK gov moisture summary                200  200 | NEEDLE-MISS  https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf
