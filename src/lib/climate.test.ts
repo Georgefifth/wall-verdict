@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { climates } from '../data/climates';
-import { applyClimateDraft, CUSTOM_CLIMATE_NAME, draftIsEdited, initClimateDraft } from './climate';
+import { applyClimateDraft, commitClimateDraft, CUSTOM_CLIMATE_NAME, draftIsEdited, initClimateDraft, type ClimateDraft } from './climate';
 import { solveYear } from './glaser';
+import { buildReport } from './report';
 import { toLayers } from './input';
 import { baselineWall, exampleWall, layer, newKey } from './presets';
 import type { DraftWall } from './input';
@@ -91,5 +92,63 @@ describe('comparison columns against a custom climate', () => {
     const figures = columns.map(w => solveYear(toLayers(w.layers), room, custom).condensed);
     expect(new Set(figures.map(f => f.toFixed(1))).size).toBeGreaterThan(1);
     expect(figures[2]).not.toBe(figures[0]);
+  });
+});
+
+// Sprint-01 round 2 P1: while any month value is invalid, every later commit —
+// including blurring a *valid* month or clicking "Copy the report" — must keep
+// the last valid custom solve. The screen, the comparison columns and the
+// report all read the one committed snapshot, never a silent preset fallback.
+describe('invalid drafts keep the last valid solve', () => {
+  const wall = exampleWall();
+  const layers = toLayers(wall.layers);
+  const setMonth = (draft: ClimateDraft, i: number, patch: Partial<{ temperature: string; rh: string }>): ClimateDraft => ({
+    ...draft,
+    months: draft.months.map((m, j) => (j === i ? { ...m, ...patch } : m)),
+  });
+
+  it('one valid edit, one invalid edit and blurring a valid month keep the custom solve and report', () => {
+    // January −5 °C, blur: a valid custom solve is committed
+    let r = commitClimateDraft(london, setMonth(initClimateDraft(london), 0, { temperature: '-5' }), null);
+    expect(r.custom).not.toBeNull();
+    expect(solveYear(layers, room, r.custom!.climate).condensed.toFixed(1)).toBe('2011.1');
+    // January RH "abc", blur: invalid — snapshot must survive untouched
+    r = commitClimateDraft(london, setMonth(r.draft, 0, { rh: 'abc' }), r.custom);
+    const kept = r.custom;
+    expect(kept).not.toBeNull();
+    expect(kept!.climate.name).toBe(CUSTOM_CLIMATE_NAME);
+    // Blurring a valid month (February) while January is still invalid
+    r = commitClimateDraft(london, r.draft, kept);
+    expect(r.custom).toBe(kept);
+    expect(solveYear(layers, room, r.custom!.climate).condensed.toFixed(1)).toBe('2011.1');
+    // The copied report is built from the same snapshot
+    const report = buildReport(
+      [{ name: wall.name, layers, result: solveYear(layers, room, r.custom!.climate) }],
+      room,
+      r.custom!.climate,
+      { baseName: london.name, edited: r.custom!.edited },
+    );
+    expect(report).toContain('Custom monthly climate');
+    expect(report).toContain('January | -5 | 84 | edited');
+    expect(report).toContain('2011.1');
+    expect(report).not.toContain('1347.8');
+  });
+
+  it('two invalid entries in a row keep the snapshot until corrected or reset', () => {
+    let r = commitClimateDraft(london, setMonth(initClimateDraft(london), 0, { temperature: '-5' }), null);
+    const kept = r.custom;
+    expect(kept).not.toBeNull();
+    r = commitClimateDraft(london, setMonth(r.draft, 0, { rh: '100.5' }), r.custom);
+    expect(r.custom).toBe(kept);
+    r = commitClimateDraft(london, setMonth(r.draft, 0, { rh: '100000' }), r.custom);
+    expect(r.custom).toBe(kept);
+    expect(solveYear(layers, room, r.custom!.climate).condensed.toFixed(1)).toBe('2011.1');
+    // Correcting the value re-solves from the full draft
+    r = commitClimateDraft(london, setMonth(r.draft, 0, { rh: '90' }), r.custom);
+    expect(r.custom).not.toBe(kept);
+    expect(r.custom!.climate.months[0]).toMatchObject({ temperature: -5, rh: 90 });
+    // Returning every month to the preset values clears the custom state
+    r = commitClimateDraft(london, initClimateDraft(london), r.custom);
+    expect(r.custom).toBeNull();
   });
 });

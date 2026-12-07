@@ -19,12 +19,14 @@ interface Props {
   compareLabel: string;
   room: Conditions;
   climate: Climate;
+  climateIsCustom: boolean;
+  onEditWeather: () => void;
   onCompare: () => void;
   onSelectMonth: (monthIndex: number) => void;
   onLoadExample: () => void;
 }
 
-export function VerdictPanel({ layers, year, errors, showErrors, mobile, chartMonth, compareLabel, room, climate, onCompare, onSelectMonth, onLoadExample }: Props) {
+export function VerdictPanel({ layers, year, errors, showErrors, mobile, chartMonth, compareLabel, room, climate, climateIsCustom, onEditWeather, onCompare, onSelectMonth, onLoadExample }: Props) {
   const [chartRef, chartWidth] = useElementWidth<HTMLDivElement>();
   const blocking = showErrors && errors.length > 0;
 
@@ -49,15 +51,22 @@ export function VerdictPanel({ layers, year, errors, showErrors, mobile, chartMo
         <>
           <p className="verdict-sentence">{verdictSentence(layers, year)}</p>
           <p className="verdict-subline">{verdictSubline(year)}</p>
+          <p className="verdict-weather">
+            <span className="verdict-weather-text">
+              Outside weather used: <strong>{climateIsCustom ? 'your custom monthly values' : climate.name}</strong>
+              <span className="example-tag">{climateIsCustom ? 'custom climate' : 'example data'}</span>
+            </span>
+            <button type="button" className="pill-quiet" onClick={onEditWeather}>Edit weather</button>
+          </p>
           <p className="limitation"><strong>What this check can and cannot tell you:</strong> {LIMITATION}</p>
           <p className="verdict-action">{actionLine(layers, year)}</p>
           <MonthStrip year={year} mobileOrder={mobile} onSelect={onSelectMonth} />
+          <WorkedEquations layers={layers} year={year} room={room} climate={climate} />
           <p className="chart-caption">Showing {year.months[chartMonth].name}{chartMonth === year.worstMonth && condensationProblem(year) ? ' (the worst month)' : ''}: temperature and vapour pressure through the wall, against what the air could hold. The hatched zone is where water forms.</p>
           <div ref={chartRef} className="chart-holder">
             {chartWidth > 0 && <ProfileChart layers={layers} month={year.months[chartMonth]} width={chartWidth} />}
           </div>
           <ChecksList layers={layers} year={year} />
-          <WorkedEquations layers={layers} year={year} room={room} climate={climate} />
           <div className="verdict-actions">
             <button type="button" className="pill-outline" onClick={onCompare}>{compareLabel}</button>
             <a className="text-button" href="#sources">Where these numbers come from</a>

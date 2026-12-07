@@ -144,8 +144,11 @@ a:hover { color: var(--accent-hover); }
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex: none;
   width: var(--tap-min);
   height: var(--tap-min);
+  min-width: var(--tap-min);
+  min-height: var(--tap-min);
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   background: transparent;
@@ -243,7 +246,7 @@ a:hover { color: var(--accent-hover); }
 
 /* ---------- Layer table ---------- */
 .layer-table { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: var(--space-3); }
-.layer-head, .layer-row { display: grid; grid-template-columns: minmax(230px, 2.4fr) 96px 58px 42px minmax(0, 0.85fr) 108px; gap: var(--space-2); align-items: center; }
+.layer-head, .layer-row { display: grid; grid-template-columns: minmax(230px, 2.4fr) 96px 58px 42px minmax(0, 0.85fr) 132px; gap: var(--space-2); align-items: center; }
 .layer-head { padding: 0 var(--space-1) var(--space-1); border-bottom: 1px solid var(--border-subtle); align-items: end; }
 .layer-head span { font-size: var(--text-label); font-weight: 600; color: var(--text-muted); letter-spacing: var(--tracking-label); }
 .layer-rows { list-style: none; margin: 0; padding: 0; }
@@ -281,7 +284,7 @@ a:hover { color: var(--accent-hover); }
 .layer-controls { display: flex; justify-content: flex-end; }
 .data-value { font-size: var(--text-small); }
 .source-cell { overflow: hidden; }
-.source-cell a { font-size: var(--text-small); display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.source-cell a { font-size: var(--text-small); display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 12px 0; min-height: var(--tap-min); }
 .source-url { display: block; font-family: var(--font-data); font-size: var(--text-label); color: var(--text-muted); overflow-wrap: anywhere; }
 .licence-note, .material-note { display: block; font-size: var(--text-label); color: var(--text-muted); margin-top: 2px; }
 .numbers-disclosure { display: none; margin-top: var(--space-3); }
@@ -307,6 +310,9 @@ a:hover { color: var(--accent-hover); }
 }
 .limitation strong { color: var(--text-primary); }
 .verdict-action { font-size: var(--text-body); font-weight: 600; margin: 0 0 var(--space-4); }
+.verdict-weather { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-3); font-size: var(--text-small); color: var(--text-muted); margin: 0 0 var(--space-3); }
+.verdict-weather-text { display: inline-flex; align-items: center; flex-wrap: wrap; gap: var(--space-1); }
+.verdict-weather strong { color: var(--text-primary); font-weight: 600; }
 
 .refusal { background: var(--state-watch-soft); border: 1px solid var(--state-watch); border-radius: var(--radius-md); padding: var(--space-4); }
 .refusal-head { display: flex; align-items: center; gap: var(--space-2); font-weight: 700; font-size: var(--text-body-lg); margin: 0 0 var(--space-2); color: var(--text-primary); }
@@ -486,15 +492,21 @@ a:hover { color: var(--accent-hover); }
 .gauge-ends .data-value { font-size: var(--text-label); color: var(--text-muted); }
 
 /* ---------- Custom monthly weather ---------- */
-.climate-field-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-1) var(--space-2); flex-wrap: wrap; }
-.climate-field-head .field-label { margin-bottom: 0; }
+/* DOM order = visual order: label, then select, then the disclosure toggle.
+   The select keeps a basis of 0 with a min-width that fits the longest preset
+   name, so the pair shares one line whenever the column is wide enough and the
+   toggle simply stacks below it (still after it visually) when it is not. */
+.climate-field-row { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
+.conditions-row .field .climate-field-row select { flex: 1 1 0; width: auto; min-width: 226px; }
 .climate-toggle {
+  flex: 0 0 auto;
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   gap: var(--space-1);
   min-height: var(--tap-min);
   margin: 0;
-  padding: var(--space-1) var(--space-2);
+  padding: var(--space-1) 0;
   background: none;
   border: none;
   color: var(--accent-primary);
@@ -560,7 +572,7 @@ a:hover { color: var(--accent-hover); }
 
 /* ---------- Narrow screens ---------- */
 @media (min-width: 901px) {
-  .conditions-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); flex-wrap: nowrap; }
+  .conditions-row { display: grid; grid-template-columns: minmax(0, 0.55fr) minmax(0, 0.55fr) minmax(0, 1.9fr); flex-wrap: nowrap; }
   .conditions-row .field input, .conditions-row .field select { width: 100%; min-width: 0; }
 }
 

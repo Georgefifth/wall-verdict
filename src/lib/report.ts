@@ -60,7 +60,7 @@ export function buildReport(walls: ReportWall[], room: Conditions, climate: Clim
       `Retained at cycle end: ${mass(y.retained)} g/m², limit 0 g/m², ${y.retained < 0.05 ? 'PASS' : 'FAIL'}. Peak stored: ${mass(y.peak)} g/m². Cycle begins ${climate.months[y.startMonth].name}.`,
       `Surface: fRsi ${y.frsi.toFixed(3)} against ≥ 0.75; coldest Tsi ${y.minTsi.toFixed(1)} °C against ≥ 15 °C; ${y.mouldPass ? 'PASS' : 'FAIL'}.`,
       'Month | formed g/m² | evaporated g/m² | retained g/m² | condensing boundary');
-    y.months.forEach(m => lines.push(`${m.name} | ${mass(m.condensed)} | ${mass(m.evaporated)} | ${mass(m.retained)} | ${m.condensing.map(i => boundaryName(wall.layers, i)).join('; ') || 'None'}`));
+    y.months.forEach(m => lines.push(`${m.name} | ${mass(m.condensed)} | ${mass(m.evaporated)} | ${mass(m.retained)} | ${m.condensing.map(i => boundaryName(wall.layers, i)).join('; ') || '—'}`));
   }
   return lines.join('\n');
 }

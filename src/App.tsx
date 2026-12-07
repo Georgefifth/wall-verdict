@@ -5,7 +5,7 @@ import { toLayers, toRoom, validateClimateValue, validateInput } from './lib/inp
 import { solveYear } from './lib/glaser';
 import { climates } from './data/climates';
 import { baselineWall, cloneWall, exampleWall, layer as makeLayer, outsideInsulatedWall, shortName } from './lib/presets';
-import { applyClimateDraft, initClimateDraft, type ClimateDraft } from './lib/climate';
+import { commitClimateDraft, initClimateDraft, type ClimateDraft, type CustomClimateState } from './lib/climate';
 import { useMediaQuery } from './lib/useMediaQuery';
 import { lower } from './lib/uiVerdict';
 import { useElementWidth } from './lib/useElementWidth';
@@ -24,7 +24,10 @@ export default function App() {
   const [climateId, setClimateId] = useState(climates[0].id);
   const [climateOpen, setClimateOpen] = useState(false);
   const [climateDraft, setClimateDraft] = useState<ClimateDraft | null>(null);
-  const [customClimate, setCustomClimate] = useState<ReturnType<typeof applyClimateDraft> | null>(null);
+  // One atomic snapshot: the screen, the comparison columns and the copied
+  // report all read this exact state, so an invalid month can never swap the
+  // custom solve back to the preset behind the visitor's back.
+  const [customState, setCustomState] = useState<CustomClimateState | null>(null);
   const [climateErrors, setClimateErrors] = useState<Record<string, string>>({});
   const [checked, setChecked] = useState(false);
   const [showErrors, setShowErrors] = useState(false);
@@ -40,8 +43,8 @@ export default function App() {
   const [drawingRef, drawingWidth] = useElementWidth<HTMLDivElement>();
 
   const baseClimate = climates.find(c => c.id === climateId) ?? climates[0];
-  const climate = customClimate ?? baseClimate;
-  const climateIsCustom = customClimate !== null;
+  const climate = customState?.climate ?? baseClimate;
+  const climateIsCustom = customState !== null;
   const wall = walls[Math.min(editIndex, walls.length - 1)];
 
   const errors = useMemo<(InputError & { wall: number })[]>(() => {
@@ -75,25 +78,14 @@ export default function App() {
     }, 0);
   }
 
-  // A month counts as edited while either of its values differs from the preset.
-  function monthEdited(draft: ClimateDraft, index: number): boolean {
-    const m = draft.months[index];
-    return Number(m.temperature) !== baseClimate.months[index].temperature
-      || Number(m.rh) !== baseClimate.months[index].rh;
-  }
-
-  function draftValid(draft: ClimateDraft): boolean {
-    return draft.months.every(m =>
-      validateClimateValue('temperature', m.temperature) === null
-      && validateClimateValue('rh', m.rh) === null);
-  }
-
+  // Every commit (blur, Enter, Check) runs the same pure transition: the draft
+  // always keeps its edited flags, but the committed snapshot only changes when
+  // the whole draft is valid — an invalid month anywhere leaves the last valid
+  // solve on screen untouched.
   function applyDraftState(next: ClimateDraft): void {
-    const edited = next.months.map((_, i) => monthEdited(next, i));
-    const withFlags: ClimateDraft = { ...next, edited };
-    setClimateDraft(withFlags);
-    if (edited.some(Boolean) && draftValid(withFlags)) setCustomClimate(applyClimateDraft(baseClimate, withFlags));
-    else setCustomClimate(null);
+    const { draft, custom } = commitClimateDraft(baseClimate, next, customState);
+    setClimateDraft(draft);
+    setCustomState(custom);
   }
 
   function toggleClimateOpen(): void {
@@ -101,11 +93,21 @@ export default function App() {
     setClimateOpen(o => !o);
   }
 
+  // "Edit weather" from the result view: open the monthly editor and bring it
+  // to the visitor instead of making them hunt for it above the fold.
+  function openClimateEditor(): void {
+    if (!climateDraft) setClimateDraft(initClimateDraft(baseClimate));
+    setClimateOpen(true);
+    window.setTimeout(() => {
+      document.getElementById('climate-editor')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 0);
+  }
+
   function onPresetChange(id: string): void {
     const next = climates.find(c => c.id === id) ?? climates[0];
     setClimateId(id);
     setClimateErrors({});
-    setCustomClimate(null);
+    setCustomState(null);
     setClimateDraft(initClimateDraft(next));
   }
 
@@ -143,13 +145,13 @@ export default function App() {
 
   function resetClimate(): void {
     setClimateDraft(initClimateDraft(baseClimate));
-    setCustomClimate(null);
+    setCustomState(null);
     setClimateErrors({});
   }
 
   // Full-draft validation for the Check button: every field must be valid, or the
   // first offending one is marked and focused and the last valid solve stays on screen.
-  function commitClimateDraft(): boolean {
+  function validateClimateDraftForCheck(): boolean {
     if (!climateDraft) return true;
     const nextErrors: Record<string, string> = {};
     climateDraft.months.forEach((m, i) => {
@@ -170,7 +172,7 @@ export default function App() {
 
   function runCheck(scrollTo: 'verdict' | 'comparison' | null = 'verdict'): void {
     setShowErrors(true);
-    if (!commitClimateDraft()) return;
+    if (!validateClimateDraftForCheck()) return;
     if (errors.length) {
       setChecked(false);
       const first = errors[0];
@@ -328,10 +330,13 @@ export default function App() {
                 {rhError && <span className="field-error" id="err-humidity" role="alert">{rhError.message}</span>}
               </label>
               <div className="field climate-field">
-                <div className="climate-field-head">
-                  <label className="field-label" htmlFor="climate-select">
-                    Outside weather <span className="example-tag">{climateIsCustom ? 'custom climate' : 'example data'}</span>
-                  </label>
+                <label className="field-label" htmlFor="climate-select">
+                  Outside weather <span className="example-tag">{climateIsCustom ? 'custom climate' : 'example data'}</span>
+                </label>
+                <div className="climate-field-row">
+                  <select id="climate-select" value={climateId} onChange={e => onPresetChange(e.target.value)}>
+                    {climates.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
+                  </select>
                   <button
                     type="button"
                     className="climate-toggle"
@@ -343,9 +348,6 @@ export default function App() {
                     Customise monthly weather
                   </button>
                 </div>
-                <select id="climate-select" value={climateId} onChange={e => onPresetChange(e.target.value)}>
-                  {climates.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
-                </select>
               </div>
             </div>
 
@@ -355,7 +357,7 @@ export default function App() {
                 monthNames={baseClimate.months.map(m => m.name)}
                 baseName={baseClimate.name}
                 errors={climateErrors}
-                showReset={climateDraft.edited.some(Boolean)}
+                showReset={climateDraft.edited.some(Boolean) || Object.keys(climateErrors).length > 0 || customState !== null}
                 registerField={(key, el) => { if (el) fieldRefs.current.set(key, el); else fieldRefs.current.delete(key); }}
                 onChange={onClimateDraftChange}
                 onCommit={onClimateDraftCommit}
@@ -418,6 +420,8 @@ export default function App() {
           compareLabel={compareLabel}
           room={roomConditions}
           climate={climate}
+          climateIsCustom={climateIsCustom}
+          onEditWeather={openClimateEditor}
           onCompare={onCompareSecond}
           onSelectMonth={i => { setChartMonth(i); setDetail({ wall: editIndex, month: i }); }}
           onLoadExample={() => updateWall(editIndex, { layers: exampleWall().layers })}
@@ -455,7 +459,7 @@ export default function App() {
           room={roomConditions}
           climate={climate}
           baseClimate={baseClimate}
-          customEdited={climateIsCustom && climateDraft ? climateDraft.edited : null}
+          customEdited={customState?.edited ?? null}
         />
       </section>
 
