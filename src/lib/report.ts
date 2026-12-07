@@ -18,11 +18,24 @@ export function verdict(layers: Layer[], year: YearResult): string {
 }
 
 export interface ReportWall { name: string; layers: Layer[]; result: YearResult }
-export function buildReport(walls: ReportWall[], room: Conditions, climate: Climate): string {
+export interface CustomClimateInfo { baseName: string; edited: boolean[] }
+
+export function buildReport(walls: ReportWall[], room: Conditions, climate: Climate, custom: CustomClimateInfo | null = null): string {
   const lines = [
     'Wall Verdict — monthly wall screening report',
-    `Room: ${room.temperature} °C, ${room.rh} % RH. Outside: ${climate.name}.`,
-    climate.note, `Climate source: ${climate.source}`,
+    `Room: ${room.temperature} °C, ${room.rh} % RH. Outside: ${custom ? 'Custom monthly climate (user-entered values).' : `${climate.name}.`}`,
+  ];
+  if (custom) {
+    lines.push(
+      'The outdoor monthly figures below are user-entered, not published means.',
+      `Starting point: ${custom.baseName} — published long-term monthly means (climate source: ${climate.source})`,
+      'Custom monthly climate — month | outdoor °C | % RH:',
+      ...climate.months.map((m, i) => `${m.name} | ${m.temperature} | ${m.rh}${custom.edited[i] ? ' | edited' : ''}`),
+    );
+  } else {
+    lines.push(climate.note, `Climate source: ${climate.source}`);
+  }
+  lines.push(
     'Method: monthly Glaser diffusion calculation (BS EN ISO 13788, section 6 method); not certified conformity or building-control approval.',
     `Public worked-method reference: ${METHOD_SOURCE}`,
     'Heat flow: ISO 6946 series calculation, U = 1 / (0.13 + Σ(d/λ) + 0.04); d in metres.',
@@ -32,7 +45,7 @@ export function buildReport(walls: ReportWall[], room: Conditions, climate: Clim
     'Annual cycle starts at the first condensing month following a dry month, from dry interfaces. Potential drying assumes wet condensation planes; actual evaporation is limited by stored condensate.',
     LIMITATION,
     'Also excludes air leakage, capillary transport, junctions, built-in moisture and changing material properties. Product facings/membranes are not implicit. Confirm the actual assembly with a qualified professional.',
-  ];
+  );
   for (const wall of walls) {
     const y = wall.result;
     lines.push('', wall.name, verdict(wall.layers, y), 'Layers, outside → room:');

@@ -1,8 +1,8 @@
 {
-  "url": "https://stem-for-tomorrow.vercel.app",
+  "url": "http://localhost:5173",
   "seed": 42,
   "steps_per_viewport": 20,
-  "checked_at": "2026-12-07T18:40:09.170Z",
+  "checked_at": "2026-12-07T19:44:49.000Z",
   "viewports": [
     {
       "viewport": "desktop",
@@ -11,61 +11,61 @@
       "trace": [
         {
           "step": 1,
-          "action": "select",
+          "action": "click",
           "targetIdx": 13,
-          "optionIdx": 4,
-          "label": "select:Material for layer 3, outside to inside"
+          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
         },
         {
           "step": 2,
           "action": "click",
-          "targetIdx": 18,
-          "label": "button:Same wall, insulation outside"
+          "targetIdx": 15,
+          "label": "button:Change these layers"
         },
         {
           "step": 3,
-          "action": "fill",
-          "targetIdx": 11,
-          "value": "Test <>&\"' 日本語 🚀",
-          "label": "input:Thickness in millimetres for layer 2, Solid brick — Wienerbe"
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 5,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
         },
         {
           "step": 4,
-          "action": "select",
-          "targetIdx": 6,
-          "optionIdx": 6,
-          "label": "select:Material for layer 1, outside to inside"
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Customise monthly weather"
         },
         {
           "step": 5,
           "action": "click",
-          "targetIdx": 20,
-          "label": "button:Add the un-insulated baseline"
+          "targetIdx": 37,
+          "label": "button:Remove layer 2, Gypsum plasterboard — Rigips Die Leichte 25"
         },
         {
           "step": 6,
           "action": "fill",
-          "targetIdx": 3,
+          "targetIdx": 9,
           "value": "-999999",
-          "label": "input:input"
+          "label": "input:March outdoor temperature in degrees Celsius"
         },
         {
           "step": 7,
           "action": "click",
-          "targetIdx": 11,
-          "label": "button:Change these layers"
+          "targetIdx": 29,
+          "label": "button:Back to UK · Edinburgh (Turnhouse)"
         },
         {
           "step": 8,
-          "action": "click",
-          "targetIdx": 2,
-          "label": "button:Build-up 3"
+          "action": "fill",
+          "targetIdx": 7,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:February outdoor temperature in degrees Celsius"
         },
         {
           "step": 9,
-          "action": "click",
-          "targetIdx": 10,
-          "label": "button:Check this wall, month by month"
+          "action": "fill",
+          "targetIdx": 26,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:November outdoor relative humidity in percent"
         },
         {
           "step": 10,
@@ -82,49 +82,50 @@
         {
           "step": 12,
           "action": "dblclick",
-          "targetIdx": 18,
+          "targetIdx": 19,
           "label": "button:Same wall, insulation outside"
         },
         {
           "step": 13,
           "action": "dblclick",
-          "targetIdx": 45,
-          "label": "button:Edit this build-up"
+          "targetIdx": 46,
+          "label": "button:December: wet, +295.5 grams of water per square metre. Open "
         },
         {
           "step": 14,
           "action": "dblclick",
           "targetIdx": 21,
-          "label": "button:Change these layers"
+          "label": "button:February: dry, 0 grams of water per square metre. Open the n"
         },
         {
           "step": 15,
           "action": "click",
-          "targetIdx": 15,
-          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
+          "targetIdx": 14,
+          "label": "button:Move layer 2 towards the outside"
         },
         {
           "step": 16,
           "action": "dblclick",
-          "targetIdx": 40,
+          "targetIdx": 42,
           "label": "button:August: dry, 0 grams of water per square metre. Open the num"
         },
         {
           "step": 17,
-          "action": "click",
+          "action": "fill",
           "targetIdx": 13,
-          "label": "button:Move layer 2 towards the outside"
+          "value": "-999999",
+          "label": "input:Thickness in millimetres for layer 2, Gypsum plasterboard — "
         },
         {
           "step": 18,
           "action": "click",
-          "targetIdx": 38,
-          "label": "button:June: dry, 0 grams of water per square metre. Open the numbe"
+          "targetIdx": 39,
+          "label": "button:May: drying, −433.2 grams of water per square metre. Open th"
         },
         {
           "step": 19,
           "action": "click",
-          "targetIdx": 24,
+          "targetIdx": 25,
           "label": "button:June: dry, 0 grams of water per square metre. Open the numbe"
         },
         {
@@ -144,58 +145,60 @@
           "step": 1,
           "action": "click",
           "targetIdx": 12,
-          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
+          "label": "button:Move layer 2 towards the room"
         },
         {
           "step": 2,
           "action": "select",
-          "targetIdx": 4,
+          "targetIdx": 5,
           "optionIdx": 6,
           "label": "select:Material for layer 1, outside to inside"
         },
         {
           "step": 3,
-          "action": "select",
-          "targetIdx": 3,
-          "optionIdx": 3,
-          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Customise monthly weather"
         },
         {
           "step": 4,
-          "action": "click",
-          "targetIdx": 12,
-          "label": "button:Same wall, insulation outside"
+          "action": "fill",
+          "targetIdx": 35,
+          "value": "-999999",
+          "label": "input:Thickness in millimetres for layer 2, Gypsum plasterboard — "
         },
         {
           "step": 5,
-          "action": "dblclick",
-          "targetIdx": 25,
-          "label": "button:August: dry, 0 grams of water per square metre. Open the num"
+          "action": "fill",
+          "targetIdx": 24,
+          "value": "",
+          "label": "input:October outdoor relative humidity in percent"
         },
         {
           "step": 6,
-          "action": "dblclick",
-          "targetIdx": 14,
-          "label": "button:Add the un-insulated baseline"
+          "action": "fill",
+          "targetIdx": 13,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:May outdoor temperature in degrees Celsius"
         },
         {
           "step": 7,
-          "action": "fill",
+          "action": "select",
           "targetIdx": 3,
-          "value": "Test <>&\"' 日本語 🚀",
-          "label": "input:input"
+          "optionIdx": 6,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
         },
         {
           "step": 8,
           "action": "click",
-          "targetIdx": 35,
-          "label": "button:February: dry, 0 grams of water per square metre. Open the n"
+          "targetIdx": 32,
+          "label": "button:Move layer 1 towards the room"
         },
         {
           "step": 9,
           "action": "dblclick",
-          "targetIdx": 48,
-          "label": "button:Copy the report"
+          "targetIdx": 44,
+          "label": "button:Change these layers"
         },
         {
           "step": 10,
@@ -205,13 +208,13 @@
         {
           "step": 11,
           "action": "click",
-          "targetIdx": 20,
+          "targetIdx": 21,
           "label": "button:Load the example wall"
         },
         {
           "step": 12,
           "action": "dblclick",
-          "targetIdx": 20,
+          "targetIdx": 21,
           "label": "button:Load the example wall"
         },
         {
@@ -224,13 +227,13 @@
         {
           "step": 14,
           "action": "click",
-          "targetIdx": 7,
+          "targetIdx": 8,
           "label": "button:Remove layer 1, Solid brick — Wienerberger Sandown Class B"
         },
         {
           "step": 15,
           "action": "click",
-          "targetIdx": 10,
+          "targetIdx": 11,
           "label": "button:Move layer 2 towards the outside"
         },
         {
@@ -243,20 +246,20 @@
         {
           "step": 17,
           "action": "dblclick",
-          "targetIdx": 15,
+          "targetIdx": 16,
           "label": "button:Load the example wall"
         },
         {
           "step": 18,
           "action": "dblclick",
-          "targetIdx": 15,
+          "targetIdx": 16,
           "label": "button:Move layer 3 towards the outside"
         },
         {
           "step": 19,
           "action": "click",
           "targetIdx": 11,
-          "label": "button:Move layer 2 towards the room"
+          "label": "button:Move layer 2 towards the outside"
         },
         {
           "step": 20,
@@ -271,5 +274,5 @@
   "status": "ok",
   "reproduced": null,
   "flaky_warning": false,
-  "replay_command": "node scripts/browser/explore.mjs \"https://stem-for-tomorrow.vercel.app\" --seed 42 --steps 20 --out \"evidence/explore\""
+  "replay_command": "node scripts/browser/explore.mjs \"http://localhost:5173\" --seed 42 --steps 20 --out \"/home/yap/Hack/stem-for-tomorrow/evidence/explore\""
 }

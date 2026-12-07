@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { toLayers, toRoom, validateInput, type DraftLayer } from './input';
+import { toLayers, toRoom, validateClimateValue, validateInput, type DraftLayer } from './input';
 import type { Material } from './types';
 
 const material: Material = { id: 'fixture', name: 'Analytic fixture', lambda: 1, mu: 20, source: 'https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf', sourceLabel: 'Physibel B19 brickwork fixture', licenceNote: 'Cited numeric facts.', group: 'brick' };
@@ -35,5 +35,24 @@ describe('user input boundary', () => {
   });
   it.each(['', '-20', '36', 'abc', 'Infinity'])('rejects invalid room temperature %s', t => {
     expect(validateInput(stack(), t, '55')[0].field).toBe('temperature');
+  });
+});
+
+describe('custom monthly weather boundaries', () => {
+  it.each(['-30', '-5', '0', '4.7', '45'])('accepts outdoor temperature %s', value => {
+    expect(validateClimateValue('temperature', value)).toBeNull();
+  });
+  it.each(['-31', '46', '100', '', 'abc', 'Infinity'])('rejects outdoor temperature %s with the permitted range', value => {
+    const message = validateClimateValue('temperature', value);
+    expect(message).not.toBeNull();
+    if (value !== '' && value !== 'abc' && value !== 'Infinity') expect(message).toBe('Enter an outdoor temperature between -30 °C and 45 °C.');
+  });
+  it.each(['10', '55', '87.5', '100'])('accepts relative humidity %s', value => {
+    expect(validateClimateValue('rh', value)).toBeNull();
+  });
+  it.each(['9', '101', '', 'abc', 'Infinity'])('rejects relative humidity %s with the permitted range', value => {
+    const message = validateClimateValue('rh', value);
+    expect(message).not.toBeNull();
+    if (value !== '' && value !== 'abc' && value !== 'Infinity') expect(message).toBe('Enter a relative humidity between 10 % and 100 %.');
   });
 });

@@ -27,3 +27,28 @@ export function toLayers(layers: DraftLayer[]): Layer[] {
 export function toRoom(temperature: string, humidity: string): Conditions {
   return { temperature: Number(temperature), rh: Number(humidity) };
 }
+
+// Custom monthly climate editor: allowed ranges for the outdoor fields.
+export const CLIMATE_TEMP_MIN = -30;
+export const CLIMATE_TEMP_MAX = 45;
+export const CLIMATE_RH_MIN = 10;
+export const CLIMATE_RH_MAX = 100;
+
+export type ClimateFieldKind = 'temperature' | 'rh';
+
+// Returns null when the text is a valid value, otherwise the message naming the allowed range.
+export function validateClimateValue(kind: ClimateFieldKind, text: string): string | null {
+  const value = Number(text);
+  if (!text.trim() || !Number.isFinite(value)) {
+    return kind === 'temperature'
+      ? 'Outdoor temperature is in degrees Celsius, for example 4.9.'
+      : 'Relative humidity is a percentage, for example 84.';
+  }
+  if (kind === 'temperature' && (value < CLIMATE_TEMP_MIN || value > CLIMATE_TEMP_MAX)) {
+    return `Enter an outdoor temperature between ${CLIMATE_TEMP_MIN} °C and ${CLIMATE_TEMP_MAX} °C.`;
+  }
+  if (kind === 'rh' && (value < CLIMATE_RH_MIN || value > CLIMATE_RH_MAX)) {
+    return `Enter a relative humidity between ${CLIMATE_RH_MIN} % and ${CLIMATE_RH_MAX} %.`;
+  }
+  return null;
+}

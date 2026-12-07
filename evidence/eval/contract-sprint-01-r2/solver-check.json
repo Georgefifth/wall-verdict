@@ -1,0 +1,1993 @@
+{
+  "anchors": {
+    "bundled example (275 brick, 50 wood-fibre, 12.5 plasterboard), 20 C / 60 % RH, London": {
+      "condensed": 1347.8,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 18.96,
+      "u": 0.521,
+      "frsi": 0.932,
+      "perMonthCondensed": [
+        377.6,
+        353.1,
+        188.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        132.8,
+        295.5
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    "contract anchor 763.2: 215 brick, 60 wood-fibre, 12.5 lime plaster, 20 C / 55 % RH": {
+      "condensed": 763.2,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 19.03,
+      "u": 0.485,
+      "frsi": 0.937,
+      "perMonthCondensed": [
+        249.7,
+        235.3,
+        72.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        29.3,
+        176.3
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    "contract anchor 3334.7: bundled example with row 2 changed to lime plaster, 70 % RH": {
+      "condensed": 3334.7,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 18.94,
+      "u": 0.532,
+      "frsi": 0.931,
+      "perMonthCondensed": [
+        703.7,
+        647.6,
+        515.2,
+        308.7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        88.8,
+        448.8,
+        621.8
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    "control: bundled example unchanged, 70 % RH": {
+      "condensed": 3384.2,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 18.96,
+      "u": 0.521,
+      "frsi": 0.932,
+      "perMonthCondensed": [
+        711.5,
+        654.7,
+        522.6,
+        315.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        94.9,
+        455.8,
+        629.4
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    "control: bundled example with lime plaster, 60 % RH": {
+      "condensed": 1311,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 18.94,
+      "u": 0.532,
+      "frsi": 0.931,
+      "perMonthCondensed": [
+        369.9,
+        346.1,
+        181.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        125.8,
+        287.9
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    "contract anchor 5901.6: bundled example, 80 % RH": {
+      "condensed": 5901.6,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 18.96,
+      "u": 0.521,
+      "frsi": 0.932,
+      "perMonthCondensed": [
+        1045.3,
+        956.2,
+        856.4,
+        638.5,
+        234.4,
+        0,
+        0,
+        0,
+        0,
+        428.7,
+        778.9,
+        963.2
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    }
+  },
+  "twoLayerWallsLondon": [
+    {
+      "stack": "275 brick + 12.5 plasterboard, 20 C / 60 % RH",
+      "condensed": 0,
+      "worstMonth": "August",
+      "coldestMonth": "February",
+      "minTsi": 16.7,
+      "u": 1.661,
+      "frsi": 0.784,
+      "perMonthCondensed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    {
+      "stack": "275 brick + 12.5 lime-plaster, 20 C / 60 % RH",
+      "condensed": 0,
+      "worstMonth": "August",
+      "coldestMonth": "February",
+      "minTsi": 16.48,
+      "u": 1.769,
+      "frsi": 0.77,
+      "perMonthCondensed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    {
+      "stack": "275 brick + 12.5 osb, 20 C / 60 % RH",
+      "condensed": 0,
+      "worstMonth": "October",
+      "coldestMonth": "February",
+      "minTsi": 16.93,
+      "u": 1.543,
+      "frsi": 0.799,
+      "perMonthCondensed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    {
+      "stack": "275 brick + 12.5 cement-lime-render, 20 C / 60 % RH",
+      "condensed": 0,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 16.49,
+      "u": 1.767,
+      "frsi": 0.77,
+      "perMonthCondensed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    }
+  ],
+  "nearOutsideTwoLayer": [
+    {
+      "stack": "12.5 lime-plaster + 50 wood-fibre",
+      "climate": "London",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 92.5,
+      "year": 140.5
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 wood-fibre",
+      "climate": "London",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 48,
+      "year": 140.5
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 wood-fibre",
+      "climate": "Edinburgh",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 287.5,
+      "year": 649.4
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 wood-fibre",
+      "climate": "Edinburgh",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 169.1,
+      "year": 649.4
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 wood-fibre",
+      "climate": "Edinburgh",
+      "month": "December",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 192.7,
+      "year": 649.4
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 wood-fibre",
+      "climate": "Edinburgh",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 72.5,
+      "condensedThisMonth": 151.2,
+      "year": 273.3
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 wood-fibre",
+      "climate": "Edinburgh",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 72.5,
+      "condensedThisMonth": 49.6,
+      "year": 273.3
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 wood-fibre",
+      "climate": "Edinburgh",
+      "month": "December",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 72.5,
+      "condensedThisMonth": 72.5,
+      "year": 273.3
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "London",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 3451.7,
+      "year": 12543.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "London",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 3174.9,
+      "year": 12543.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "London",
+      "month": "March",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1696.3,
+      "year": 12543.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "London",
+      "month": "November",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1396.9,
+      "year": 12543.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "London",
+      "month": "December",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 2823.9,
+      "year": 12543.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "Edinburgh",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 4341.1,
+      "year": 19056
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "Edinburgh",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 3744,
+      "year": 19056
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "Edinburgh",
+      "month": "March",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 2944.8,
+      "year": 19056
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "Edinburgh",
+      "month": "April",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1481.6,
+      "year": 19056
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "Edinburgh",
+      "month": "November",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 2687.8,
+      "year": 19056
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool",
+      "climate": "Edinburgh",
+      "month": "December",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 3856.6,
+      "year": 19056
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "London",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1334.5,
+      "year": 4108.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "London",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1204.6,
+      "year": 4108.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "London",
+      "month": "March",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 265.7,
+      "year": 4108.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "London",
+      "month": "November",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 264.1,
+      "year": 4108.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "London",
+      "month": "December",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1039.8,
+      "year": 4108.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "Edinburgh",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1789.8,
+      "year": 6851.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "Edinburgh",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1493.7,
+      "year": 6851.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "Edinburgh",
+      "month": "March",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 958.5,
+      "year": 6851.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "Edinburgh",
+      "month": "April",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 132.5,
+      "year": 6851.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "Edinburgh",
+      "month": "November",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 928.2,
+      "year": 6851.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose",
+      "climate": "Edinburgh",
+      "month": "December",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 62.5,
+      "condensedThisMonth": 1548.9,
+      "year": 6851.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 calcium-silicate",
+      "climate": "London",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 662.3,
+      "year": 1676.1
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 calcium-silicate",
+      "climate": "London",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 587.2,
+      "year": 1676.1
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 calcium-silicate",
+      "climate": "London",
+      "month": "December",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 426.6,
+      "year": 1676.1
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 calcium-silicate",
+      "climate": "Edinburgh",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 1042.9,
+      "year": 3352.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 calcium-silicate",
+      "climate": "Edinburgh",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 828.2,
+      "year": 3352.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 calcium-silicate",
+      "climate": "Edinburgh",
+      "month": "March",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 309.2,
+      "year": 3352.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 calcium-silicate",
+      "climate": "Edinburgh",
+      "month": "November",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 328.8,
+      "year": 3352.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 calcium-silicate",
+      "climate": "Edinburgh",
+      "month": "December",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 843.6,
+      "year": 3352.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 hemp-jute",
+      "climate": "London",
+      "month": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 1773.1,
+      "year": 5781.9
+    },
+    {
+      "stack": "12.5 lime-plaster + 40 hemp-jute",
+      "climate": "London",
+      "month": "February",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 52.5,
+      "condensedThisMonth": 1615.1,
+      "year": 5781.9
+    }
+  ],
+  "nearOutsideTwoLayerCount": 412,
+  "twoLayerCondensingLondon": [
+    {
+      "stack": "275 brick + 50 pir, 20 C / 60 % RH",
+      "condensed": 0,
+      "worstMonth": "August",
+      "coldestMonth": "February",
+      "minTsi": 19.3,
+      "u": 0.354,
+      "frsi": 0.954,
+      "perMonthCondensed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    {
+      "stack": "275 brick + 50 xps, 20 C / 60 % RH",
+      "condensed": 0,
+      "worstMonth": "May",
+      "coldestMonth": "February",
+      "minTsi": 19,
+      "u": 0.505,
+      "frsi": 0.934,
+      "perMonthCondensed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    {
+      "stack": "275 brick + 50 eps70, 20 C / 60 % RH",
+      "condensed": 20.1,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 18.94,
+      "u": 0.535,
+      "frsi": 0.93,
+      "perMonthCondensed": [
+        10.6,
+        9.6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    {
+      "stack": "275 brick + 50 wood-fibre, 20 C / 60 % RH",
+      "condensed": 2155.3,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 18.94,
+      "u": 0.535,
+      "frsi": 0.93,
+      "perMonthCondensed": [
+        586.2,
+        548.9,
+        311.7,
+        25.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        220.9,
+        462.3
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    {
+      "stack": "275 brick + 50 mineral-wool, 20 C / 60 % RH",
+      "condensed": 13832.7,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 19.02,
+      "u": 0.494,
+      "frsi": 0.936,
+      "perMonthCondensed": [
+        3427.9,
+        3205,
+        2109.2,
+        712.7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1583.6,
+        2794.2
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    {
+      "stack": "275 brick + 50 cellulose, 20 C / 60 % RH",
+      "condensed": 6093,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "minTsi": 18.94,
+      "u": 0.535,
+      "frsi": 0.93,
+      "perMonthCondensed": [
+        1573,
+        1473.5,
+        910.7,
+        215.4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        660.9,
+        1259.6
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    }
+  ],
+  "worstMonthEdits": {
+    "bundled example, November outdoor temperature set to -5 C": {
+      "condensed": 2222.4,
+      "worstMonth": "November",
+      "coldestMonth": "November",
+      "minTsi": 18.31,
+      "u": 0.521,
+      "frsi": 0.932,
+      "perMonthCondensed": [
+        377.6,
+        353.1,
+        188.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1007.3,
+        295.5
+      ],
+      "outdoorTemperature": [
+        4.9,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        -5,
+        5.9
+      ]
+    },
+    "bundled example, January outdoor temperature set to 10 C": {
+      "condensed": 970.2,
+      "worstMonth": "February",
+      "coldestMonth": "February",
+      "minTsi": 18.96,
+      "u": 0.521,
+      "frsi": 0.932,
+      "perMonthCondensed": [
+        0,
+        353.1,
+        188.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        132.8,
+        295.5
+      ],
+      "outdoorTemperature": [
+        10,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    },
+    "bundled example, January outdoor temperature set to -5 C (contract check 5)": {
+      "condensed": 2011.1,
+      "worstMonth": "January",
+      "coldestMonth": "January",
+      "minTsi": 18.31,
+      "u": 0.521,
+      "frsi": 0.932,
+      "perMonthCondensed": [
+        1040.9,
+        353.1,
+        188.8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        132.8,
+        295.5
+      ],
+      "outdoorTemperature": [
+        -5,
+        4.7,
+        6.9,
+        8.8,
+        12.6,
+        15.7,
+        17.9,
+        17.6,
+        14.9,
+        11.2,
+        7.6,
+        5.9
+      ]
+    }
+  },
+  "nearOutsideThreeLayer": [
+    {
+      "stack": "15 cement-lime-render + 50 wood-fibre + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 622.4
+    },
+    {
+      "stack": "15 cement-lime-render + 50 wood-fibre + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 614.6
+    },
+    {
+      "stack": "15 cement-lime-render + 60 wood-fibre + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 487
+    },
+    {
+      "stack": "15 cement-lime-render + 60 wood-fibre + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 481.7
+    },
+    {
+      "stack": "15 cement-lime-render + 50 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 3033.8
+    },
+    {
+      "stack": "15 cement-lime-render + 50 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 3017.9
+    },
+    {
+      "stack": "15 cement-lime-render + 60 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 2881.9
+    },
+    {
+      "stack": "15 cement-lime-render + 60 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 2870.8
+    },
+    {
+      "stack": "15 cement-lime-render + 50 cellulose + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1921.6
+    },
+    {
+      "stack": "15 cement-lime-render + 50 cellulose + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1904.9
+    },
+    {
+      "stack": "15 cement-lime-render + 60 cellulose + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1720.1
+    },
+    {
+      "stack": "15 cement-lime-render + 60 cellulose + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1708.5
+    },
+    {
+      "stack": "15 cement-lime-render + 50 calcium-silicate + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 905.3
+    },
+    {
+      "stack": "15 cement-lime-render + 50 calcium-silicate + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 877.5
+    },
+    {
+      "stack": "15 cement-lime-render + 60 calcium-silicate + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 794.6
+    },
+    {
+      "stack": "15 cement-lime-render + 60 calcium-silicate + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 774.9
+    },
+    {
+      "stack": "15 cement-lime-render + 50 hemp-jute + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1921.6
+    },
+    {
+      "stack": "15 cement-lime-render + 50 hemp-jute + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1904.9
+    },
+    {
+      "stack": "15 cement-lime-render + 60 hemp-jute + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1720.1
+    },
+    {
+      "stack": "15 cement-lime-render + 60 hemp-jute + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1708.5
+    },
+    {
+      "stack": "15 cement-lime-render + 50 wood-fibre-rigid + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1274.1
+    },
+    {
+      "stack": "15 cement-lime-render + 50 wood-fibre-rigid + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 77.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1259.8
+    },
+    {
+      "stack": "15 cement-lime-render + 60 wood-fibre-rigid + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1064
+    },
+    {
+      "stack": "15 cement-lime-render + 60 wood-fibre-rigid + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 15,
+      "totalMm": 87.5,
+      "wetNodesInWorstMonth": [
+        15
+      ],
+      "year": 1054.2
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 1206.9
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 1193.1
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 1117.8
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 1108.1
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 413.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 cellulose + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 398.5
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 cellulose + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 293.3
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 cellulose + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 282.6
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 hemp-jute + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 413.7
+    },
+    {
+      "stack": "12.5 lime-plaster + 50 hemp-jute + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 398.5
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 hemp-jute + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 293.3
+    },
+    {
+      "stack": "12.5 lime-plaster + 60 hemp-jute + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 282.6
+    },
+    {
+      "stack": "12 osb + 50 wood-fibre + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 1653.7
+    },
+    {
+      "stack": "12 osb + 50 wood-fibre + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 1636.5
+    },
+    {
+      "stack": "12 osb + 60 wood-fibre + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 1511.6
+    },
+    {
+      "stack": "12 osb + 60 wood-fibre + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 1500.3
+    },
+    {
+      "stack": "12 osb + 50 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 4069.3
+    },
+    {
+      "stack": "12 osb + 50 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 4040.9
+    },
+    {
+      "stack": "12 osb + 60 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 4012.3
+    },
+    {
+      "stack": "12 osb + 60 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 3992.7
+    },
+    {
+      "stack": "12 osb + 50 cellulose + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2987.5
+    },
+    {
+      "stack": "12 osb + 50 cellulose + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2960.3
+    },
+    {
+      "stack": "12 osb + 60 cellulose + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2866.8
+    },
+    {
+      "stack": "12 osb + 60 cellulose + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2848.4
+    },
+    {
+      "stack": "12 osb + 50 calcium-silicate + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 1749.8
+    },
+    {
+      "stack": "12 osb + 50 calcium-silicate + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 1693.6
+    },
+    {
+      "stack": "12 osb + 60 calcium-silicate + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 1703.4
+    },
+    {
+      "stack": "12 osb + 60 calcium-silicate + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 1664.4
+    },
+    {
+      "stack": "12 osb + 50 hemp-jute + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2987.5
+    },
+    {
+      "stack": "12 osb + 50 hemp-jute + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2960.3
+    },
+    {
+      "stack": "12 osb + 60 hemp-jute + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2866.8
+    },
+    {
+      "stack": "12 osb + 60 hemp-jute + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2848.4
+    },
+    {
+      "stack": "12 osb + 50 cork + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 357.4
+    },
+    {
+      "stack": "12 osb + 50 cork + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 350.7
+    },
+    {
+      "stack": "12 osb + 60 cork + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 298
+    },
+    {
+      "stack": "12 osb + 60 cork + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 293.6
+    },
+    {
+      "stack": "12 osb + 50 wood-fibre-rigid + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2402.3
+    },
+    {
+      "stack": "12 osb + 50 wood-fibre-rigid + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 74.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2380.6
+    },
+    {
+      "stack": "12 osb + 60 wood-fibre-rigid + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2254.3
+    },
+    {
+      "stack": "12 osb + 60 wood-fibre-rigid + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12,
+      "totalMm": 84.5,
+      "wetNodesInWorstMonth": [
+        12
+      ],
+      "year": 2239.8
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 50 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 1442.9
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 50 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 1425.6
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 60 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 1383.5
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 60 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 1371.3
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 50 cellulose + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 663
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 50 cellulose + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 644.2
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 60 cellulose + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 571.5
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 60 cellulose + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 558.3
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 50 hemp-jute + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 663
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 50 hemp-jute + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 644.2
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 60 hemp-jute + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 571.5
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 60 hemp-jute + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 558.3
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 50 wood-fibre-rigid + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 233
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 50 wood-fibre-rigid + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 216.4
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 60 wood-fibre-rigid + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 133.2
+    },
+    {
+      "stack": "12.5 gypsum-fibre + 60 wood-fibre-rigid + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 122.8
+    },
+    {
+      "stack": "12.5 plasterboard + 50 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 796.2
+    },
+    {
+      "stack": "12.5 plasterboard + 50 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 75,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 773.6
+    },
+    {
+      "stack": "12.5 plasterboard + 60 mineral-wool + 12.5 plasterboard",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 774.7
+    },
+    {
+      "stack": "12.5 plasterboard + 60 mineral-wool + 12.5 lime-plaster",
+      "climate": "London, 20 C / 55 % RH",
+      "worstMonth": "January",
+      "interfaceDepthMm": 12.5,
+      "totalMm": 85,
+      "wetNodesInWorstMonth": [
+        12.5
+      ],
+      "year": 758.7
+    }
+  ]
+}

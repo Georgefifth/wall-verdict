@@ -12,13 +12,15 @@ interface Props {
   editIndex: number;
   compareIndex: number;
   mobile: boolean;
+  climateName: string;
+  climateTag: string;
   onEdit: (index: number) => void;
   onRemove: (index: number) => void;
   onSelectMonth: (wallIndex: number, monthIndex: number) => void;
   onSelectCompare: (index: number) => void;
 }
 
-export function ComparisonBand({ walls, layersList, years, editIndex, compareIndex, mobile, onEdit, onRemove, onSelectMonth, onSelectCompare }: Props) {
+export function ComparisonBand({ walls, layersList, years, editIndex, compareIndex, mobile, climateName, climateTag, onEdit, onRemove, onSelectMonth, onSelectCompare }: Props) {
   return (
     <div className="comparison">
       <div className="segmented" role="group" aria-label="Choose which build-up to show">
@@ -34,6 +36,9 @@ export function ComparisonBand({ walls, layersList, years, editIndex, compareInd
           </button>
         ))}
       </div>
+      <p className="comparison-weather">
+        Outside weather for every column: {climateName} <span className="example-tag">{climateTag}</span>
+      </p>
       <div className="comparison-columns">
         {walls.map((w, i) => (
           <div

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dryingScale, frsiScale, gaugePositions, tsiScale, zeroLimitScale } from './gauge';
+import { condensationScale, dryingScale, frsiScale, gaugePositions, tsiScale } from './gauge';
 
 const pct = (frac: number): number => +(frac * 100).toFixed(1);
 
@@ -30,20 +30,55 @@ describe('gauge positioning math (round-1 P1: value must sit truthfully against 
     expect(failing.valueFrac).toBeLessThan(failing.tickFrac);
   });
 
-  it('never puts a passing 0 g/m² condensation value on the fail side of the limit tick', () => {
-    const passing = gaugePositions(zeroLimitScale(0));
-    expect(pct(passing.tickFrac)).toBe(20); // pass zone occupies the left 20 %
-    expect(pct(passing.valueFrac)).toBe(20); // 0 g/m² sits at-or-left of the tick
+  it('keeps the round-1 condensation invariants: 0 g/m² passes on the pass side, 7.6 g/m² fails', () => {
+    const passing = gaugePositions(condensationScale(0));
+    expect(pct(passing.tickFrac)).toBe(0);
+    expect(pct(passing.valueFrac)).toBe(0);
     expect(passing.pass).toBe(true);
     expect(passing.valueOnPassSide).toBe(true);
-    // Failing totals extend to the right of the tick, proportional to distance.
-    const failing = gaugePositions(zeroLimitScale(763.2));
+    const failing = gaugePositions(condensationScale(7.6));
     expect(failing.pass).toBe(false);
+    expect(failing.valueOnPassSide).toBe(false);
     expect(failing.valueFrac).toBeGreaterThan(failing.tickFrac);
-    expect(pct(failing.valueFrac)).toBe(100);
-    const smallFail = gaugePositions(zeroLimitScale(50));
-    expect(smallFail.valueFrac).toBeLessThan(failing.valueFrac);
-    expect(smallFail.valueFrac).toBeGreaterThan(smallFail.tickFrac);
+  });
+
+  it('puts the three anchor totals at least 10 percentage points apart on one printed linear scale', () => {
+    // Anchors from contracts/sprint-01.md check 3, each solved with the shipped solver.
+    const anchors = [763.2, 3334.7, 5901.6];
+    const positions = anchors.map(v => pct(gaugePositions(condensationScale(v)).valueFrac));
+    expect(positions).toEqual([12.7, 55.6, 98.4]);
+    expect(positions[1] - positions[0]).toBeGreaterThanOrEqual(10);
+    expect(positions[2] - positions[1]).toBeGreaterThanOrEqual(10);
+    for (const v of anchors) {
+      const scale = condensationScale(v);
+      expect(scale.min).toBe(0);
+      expect(scale.max).toBe(6000); // the printed endpoints are identical for all three
+      const p = gaugePositions(scale);
+      expect(p.pass).toBe(false);
+      // The pill centre sits within 1 percentage point of (total − lower) / (upper − lower).
+      expect(Math.abs(p.valueFrac - (v - scale.min) / (scale.max - scale.min))).toBeLessThan(0.01);
+    }
+  });
+
+  it('steps the printed range up above the maximum and never clamps values below it', () => {
+    const over = condensationScale(6500);
+    expect(over.max).toBe(8000);
+    expect(pct(gaugePositions(over).valueFrac)).toBe(81.3);
+    const huge = condensationScale(150000);
+    expect(huge.max).toBe(200000);
+    expect(gaugePositions(huge).valueFrac).toBeLessThan(1);
+    // Small failing totals keep distinct, proportional positions instead of pinning to the end.
+    const small = gaugePositions(condensationScale(50));
+    expect(small.valueFrac).toBeGreaterThan(0);
+    expect(+small.valueFrac.toFixed(5)).toBe(0.00833);
+    const tinyFail = gaugePositions(condensationScale(0.05));
+    expect(tinyFail.pass).toBe(false);
+    expect(tinyFail.valueFrac).toBeGreaterThan(0);
+    expect(Math.abs(small.valueFrac - tinyFail.valueFrac) * 100).toBeGreaterThan(0.8);
+    // A trace under the 0.05 g/m² display threshold prints as "0" and passes.
+    const trace = gaugePositions(condensationScale(0.04));
+    expect(trace.pass).toBe(true);
+    expect(trace.valueFrac).toBe(0);
   });
 
   it('puts drying capacity on the pass side exactly when it covers everything that formed', () => {
@@ -59,7 +94,9 @@ describe('gauge positioning math (round-1 P1: value must sit truthfully against 
     const scales = [
       frsiScale(0.5), frsiScale(0.749), frsiScale(0.75), frsiScale(0.96), frsiScale(1.2),
       tsiScale(8), tsiScale(14.9), tsiScale(15), tsiScale(19.4), tsiScale(30),
-      zeroLimitScale(0), zeroLimitScale(0.04), zeroLimitScale(1347.8),
+      condensationScale(0), condensationScale(0.04), condensationScale(0.05),
+      condensationScale(50), condensationScale(763.2), condensationScale(1347.8),
+      condensationScale(5901.6), condensationScale(6500), condensationScale(150000),
       dryingScale(0, 0), dryingScale(763.2, 4414.7), dryingScale(2000, 910.2),
     ];
     for (const scale of scales) {

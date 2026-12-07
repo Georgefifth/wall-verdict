@@ -26,11 +26,20 @@ export function gaugePositions(s: GaugeScale): GaugePositions {
   return { tickFrac, valueFrac, pass, valueOnPassSide };
 }
 
-// Scale for a "must not exceed 0" check: the 0 limit sits at 20 % of the rule
-// with the pass zone to its left, and the scale reaches the observed total.
-export function zeroLimitScale(value: number): GaugeScale {
-  const top = Math.max(value, 100);
-  return { min: -top / 4, max: top, limit: 0, value, passIsAbove: false };
+// Condensation: one fixed linear scale [0, 6000] g/m² with printed endpoints, so
+// different failing totals land at visibly different positions (no autofit). A
+// total above the printed maximum steps the range up to the next printed value.
+// Totals under 0.05 g/m² print as "0" (see mass()) and count as passing.
+const CONDENSATION_RANGES = [6000, 8000, 10000, 20000, 50000, 100000];
+
+export function condensationRange(value: number): number {
+  for (const range of CONDENSATION_RANGES) if (value <= range) return range;
+  return Math.ceil(value / 100000) * 100000;
+}
+
+export function condensationScale(value: number): GaugeScale {
+  const shown = value < 0.05 ? 0 : value;
+  return { min: 0, max: condensationRange(shown), limit: 0, value: shown, passIsAbove: false };
 }
 
 // fRsi is mapped linearly across [0.50, 1.00]; the 0.75 limit lands at 50 %.

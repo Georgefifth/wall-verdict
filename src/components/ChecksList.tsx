@@ -1,7 +1,7 @@
 import { CheckCircle2, XCircle } from 'lucide-react';
 import type { Layer, YearResult } from '../lib/types';
 import { mass, millimetres, THRESHOLD_SOURCE } from '../lib/report';
-import { dryingScale, frsiScale, gaugePositions, tsiScale, zeroLimitScale, type GaugeScale } from '../lib/gauge';
+import { condensationScale, dryingScale, frsiScale, gaugePositions, tsiScale, type GaugeScale } from '../lib/gauge';
 
 interface GaugeProps extends GaugeScale {
   caption: string;
@@ -25,6 +25,32 @@ function Gauge({ caption, limitLabel, valueLabel, ...scale }: GaugeProps) {
         {scale.passIsAbove ? passEnd : failEnd}
       </div>
       <p className="gauge-caption"><span className="gauge-limit">Limit: {limitLabel}</span> · {caption}</p>
+    </div>
+  );
+}
+
+// Condensation gauge: one linear scale with its two endpoints printed on screen.
+// The pill centre sits exactly at (total − lower) / (upper − lower) of the rule —
+// no clamping, no anchor shifting, no autofit — and every value carries its word.
+function CondensationGauge({ scale, caption }: { scale: GaugeScale; caption: string }) {
+  const { tickFrac, valueFrac, pass } = gaugePositions(scale);
+  return (
+    <div className="gauge gauge-linear">
+      <div className="gauge-rule" aria-hidden="true">
+        <span className="gauge-end pass-end"><CheckCircle2 size={16} strokeWidth={1.75} /></span>
+        <span className="gauge-tick" style={{ left: `${tickFrac * 100}%` }} />
+        <span className="gauge-flag" style={{ left: `${valueFrac * 100}%` }}>
+          {pass ? 'Pass' : 'Fail'} · {mass(scale.value)} g/m²
+        </span>
+        <span className="gauge-end fail-end"><XCircle size={16} strokeWidth={1.75} /></span>
+      </div>
+      <div className="gauge-ends" aria-hidden="true">
+        <span className="data-value">{mass(scale.min)} g/m²</span>
+        <span className="data-value">{scale.max} g/m²</span>
+      </div>
+      <p className="gauge-caption">
+        <span className="gauge-limit">Limit: 0 g/m² formed (the tick at the left end)</span> · one linear scale from {mass(scale.min)} to {scale.max} g/m² · {caption}
+      </p>
     </div>
   );
 }
@@ -56,13 +82,11 @@ export function ChecksList({ layers, year }: Props) {
         {!condensationPass && dryingPass && (
           <p className="check-subtitle">Condenses in winter; check drying capacity below — a wall that dries out again within the year clears the annual screen.</p>
         )}
-        <Gauge
+        <CondensationGauge
+          scale={condensationScale(year.condensed)}
           caption={condensationPass
             ? 'no month forms water at any layer boundary'
-            : `water forms in ${wet.map(m => m.name).join(', ')}`}
-          limitLabel="0 g/m² formed"
-          valueLabel={`${mass(year.condensed)} g/m² formed (${millimetres(year.condensed)} mm)`}
-          {...zeroLimitScale(year.condensed)}
+            : `water forms in ${wet.map(m => m.name).join(', ')} — total ${mass(year.condensed)} g/m² formed (${millimetres(year.condensed)} mm)`}
         />
         <p className="check-clause">Checked with the monthly Glaser method of BS EN ISO 13788: water forms wherever the vapour pressure in the wall passes the saturation pressure at a layer boundary. Total sd of this wall: {totalSd.toFixed(2)} m of air.</p>
       </div>

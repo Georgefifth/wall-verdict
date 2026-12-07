@@ -1,15 +1,17 @@
 import { useMemo, useRef, useState } from 'react';
-import { Layers, PenLine, Plus, RotateCcw, ThermometerSun } from 'lucide-react';
-import type { DraftLayer, DraftWall, InputError } from './lib/input';
-import { toLayers, toRoom, validateInput } from './lib/input';
+import { ChevronDown, Layers, PenLine, Plus, RotateCcw, ThermometerSun } from 'lucide-react';
+import type { ClimateFieldKind, DraftLayer, DraftWall, InputError } from './lib/input';
+import { toLayers, toRoom, validateClimateValue, validateInput } from './lib/input';
 import { solveYear } from './lib/glaser';
 import { climates } from './data/climates';
 import { baselineWall, cloneWall, exampleWall, layer as makeLayer, outsideInsulatedWall, shortName } from './lib/presets';
+import { applyClimateDraft, initClimateDraft, type ClimateDraft } from './lib/climate';
 import { useMediaQuery } from './lib/useMediaQuery';
 import { lower } from './lib/uiVerdict';
 import { useElementWidth } from './lib/useElementWidth';
 import { SectionDrawing } from './components/SectionDrawing';
 import { LayerTable } from './components/LayerTable';
+import { ClimateEditor, climateFieldKey } from './components/ClimateEditor';
 import { VerdictPanel } from './components/VerdictPanel';
 import { ComparisonBand } from './components/ComparisonBand';
 import { MonthDetail } from './components/MonthDetail';
@@ -20,6 +22,10 @@ export default function App() {
   const [editIndex, setEditIndex] = useState(0);
   const [room, setRoom] = useState({ temperature: '20', rh: '60' });
   const [climateId, setClimateId] = useState(climates[0].id);
+  const [climateOpen, setClimateOpen] = useState(false);
+  const [climateDraft, setClimateDraft] = useState<ClimateDraft | null>(null);
+  const [customClimate, setCustomClimate] = useState<ReturnType<typeof applyClimateDraft> | null>(null);
+  const [climateErrors, setClimateErrors] = useState<Record<string, string>>({});
   const [checked, setChecked] = useState(false);
   const [showErrors, setShowErrors] = useState(false);
   const [chartMonth, setChartMonth] = useState(0);
@@ -33,7 +39,9 @@ export default function App() {
   const fieldRefs = useRef(new Map<string, HTMLElement>());
   const [drawingRef, drawingWidth] = useElementWidth<HTMLDivElement>();
 
-  const climate = climates.find(c => c.id === climateId) ?? climates[0];
+  const baseClimate = climates.find(c => c.id === climateId) ?? climates[0];
+  const climate = customClimate ?? baseClimate;
+  const climateIsCustom = customClimate !== null;
   const wall = walls[Math.min(editIndex, walls.length - 1)];
 
   const errors = useMemo<(InputError & { wall: number })[]>(() => {
@@ -59,8 +67,110 @@ export default function App() {
     [walls],
   );
 
+  function focusField(key: string): void {
+    window.setTimeout(() => {
+      const el = fieldRefs.current.get(key);
+      el?.scrollIntoView({ block: 'center' });
+      el?.focus();
+    }, 0);
+  }
+
+  // A month counts as edited while either of its values differs from the preset.
+  function monthEdited(draft: ClimateDraft, index: number): boolean {
+    const m = draft.months[index];
+    return Number(m.temperature) !== baseClimate.months[index].temperature
+      || Number(m.rh) !== baseClimate.months[index].rh;
+  }
+
+  function draftValid(draft: ClimateDraft): boolean {
+    return draft.months.every(m =>
+      validateClimateValue('temperature', m.temperature) === null
+      && validateClimateValue('rh', m.rh) === null);
+  }
+
+  function applyDraftState(next: ClimateDraft): void {
+    const edited = next.months.map((_, i) => monthEdited(next, i));
+    const withFlags: ClimateDraft = { ...next, edited };
+    setClimateDraft(withFlags);
+    if (edited.some(Boolean) && draftValid(withFlags)) setCustomClimate(applyClimateDraft(baseClimate, withFlags));
+    else setCustomClimate(null);
+  }
+
+  function toggleClimateOpen(): void {
+    if (!climateOpen && !climateDraft) setClimateDraft(initClimateDraft(baseClimate));
+    setClimateOpen(o => !o);
+  }
+
+  function onPresetChange(id: string): void {
+    const next = climates.find(c => c.id === id) ?? climates[0];
+    setClimateId(id);
+    setClimateErrors({});
+    setCustomClimate(null);
+    setClimateDraft(initClimateDraft(next));
+  }
+
+  function onClimateDraftChange(index: number, kind: ClimateFieldKind, value: string): void {
+    setClimateDraft(d => (d ? { ...d, months: d.months.map((m, i) => (i === index ? { ...m, [kind]: value } : m)) } : d));
+    const key = climateFieldKey(index, kind);
+    setClimateErrors(e => {
+      if (!e[key]) return e;
+      const next = { ...e };
+      delete next[key];
+      return next;
+    });
+  }
+
+  // Validation fires when the visitor leaves the field (blur or Enter) or presses Check.
+  // The typed text stays, the field is marked and focused, and the last valid solve stays.
+  function onClimateDraftCommit(index: number, kind: ClimateFieldKind): void {
+    if (!climateDraft) return;
+    const key = climateFieldKey(index, kind);
+    const message = validateClimateValue(kind, climateDraft.months[index][kind]);
+    if (message) {
+      setClimateErrors(e => ({ ...e, [key]: message }));
+      const el = fieldRefs.current.get(key);
+      if (el) el.focus();
+      return;
+    }
+    setClimateErrors(e => {
+      if (!e[key]) return e;
+      const next = { ...e };
+      delete next[key];
+      return next;
+    });
+    applyDraftState(climateDraft);
+  }
+
+  function resetClimate(): void {
+    setClimateDraft(initClimateDraft(baseClimate));
+    setCustomClimate(null);
+    setClimateErrors({});
+  }
+
+  // Full-draft validation for the Check button: every field must be valid, or the
+  // first offending one is marked and focused and the last valid solve stays on screen.
+  function commitClimateDraft(): boolean {
+    if (!climateDraft) return true;
+    const nextErrors: Record<string, string> = {};
+    climateDraft.months.forEach((m, i) => {
+      const tErr = validateClimateValue('temperature', m.temperature);
+      if (tErr) nextErrors[climateFieldKey(i, 'temperature')] = tErr;
+      const rErr = validateClimateValue('rh', m.rh);
+      if (rErr) nextErrors[climateFieldKey(i, 'rh')] = rErr;
+    });
+    setClimateErrors(nextErrors);
+    const firstKey = Object.keys(nextErrors)[0];
+    if (firstKey) {
+      focusField(firstKey);
+      return false;
+    }
+    applyDraftState(climateDraft);
+    return true;
+  }
+
   function runCheck(scrollTo: 'verdict' | 'comparison' | null = 'verdict'): void {
     setShowErrors(true);
+    if (!commitClimateDraft()) return;
     if (errors.length) {
       setChecked(false);
       const first = errors[0];
@@ -103,6 +213,7 @@ export default function App() {
   }
 
   const activeResult = results?.[Math.min(editIndex, walls.length - 1)] ?? null;
+  const roomConditions = toRoom(room.temperature, room.rh);
   const compareLabel = walls.length === 1 ? 'Compare a second build-up' : walls.length === 2 ? 'Add the un-insulated baseline' : 'Compare a second build-up';
 
   function onOutsideOrBaseline(): void {
@@ -216,13 +327,38 @@ export default function App() {
                 />
                 {rhError && <span className="field-error" id="err-humidity" role="alert">{rhError.message}</span>}
               </label>
-              <label className="field climate-field">
-                <span className="field-label">Outside weather <span className="example-tag">example data</span></span>
-                <select value={climateId} onChange={e => setClimateId(e.target.value)}>
+              <div className="field climate-field">
+                <label className="field-label" htmlFor="climate-select">
+                  Outside weather <span className="example-tag">{climateIsCustom ? 'custom climate' : 'example data'}</span>
+                </label>
+                <select id="climate-select" value={climateId} onChange={e => onPresetChange(e.target.value)}>
                   {climates.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
                 </select>
-              </label>
+                <button
+                  type="button"
+                  className="climate-toggle"
+                  aria-expanded={climateOpen}
+                  aria-controls="climate-editor"
+                  onClick={toggleClimateOpen}
+                >
+                  <ChevronDown size={16} strokeWidth={1.75} aria-hidden="true" className={climateOpen ? 'chevron-open' : undefined} />
+                  Customise monthly weather
+                </button>
+              </div>
             </div>
+
+            {climateOpen && climateDraft && (
+              <ClimateEditor
+                draft={climateDraft}
+                monthNames={baseClimate.months.map(m => m.name)}
+                baseName={baseClimate.name}
+                errors={climateErrors}
+                registerField={(key, el) => { if (el) fieldRefs.current.set(key, el); else fieldRefs.current.delete(key); }}
+                onChange={onClimateDraftChange}
+                onCommit={onClimateDraftCommit}
+                onReset={resetClimate}
+              />
+            )}
 
             <LayerTable
               wall={wall}
@@ -277,6 +413,8 @@ export default function App() {
           mobile={mobile}
           chartMonth={chartMonth}
           compareLabel={compareLabel}
+          room={roomConditions}
+          climate={climate}
           onCompare={onCompareSecond}
           onSelectMonth={i => { setChartMonth(i); setDetail({ wall: editIndex, month: i }); }}
           onLoadExample={() => updateWall(editIndex, { layers: exampleWall().layers })}
@@ -293,6 +431,8 @@ export default function App() {
             editIndex={editIndex}
             compareIndex={compareIndex}
             mobile={mobile}
+            climateName={climateIsCustom ? 'Custom monthly climate' : climate.name}
+            climateTag={climateIsCustom ? 'custom climate' : 'example data'}
             onEdit={i => { setEditIndex(i); setCompareIndex(i); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
             onRemove={i => {
               setWalls(ws => ws.filter((_, j) => j !== i));
@@ -306,7 +446,14 @@ export default function App() {
       )}
 
       <section className="band sources-band" id="sources" aria-labelledby="sources-heading">
-        <SourcesPanel walls={walls} years={results} room={toRoom(room.temperature, room.rh)} climate={climate} />
+        <SourcesPanel
+          walls={walls}
+          years={results}
+          room={roomConditions}
+          climate={climate}
+          baseClimate={baseClimate}
+          customEdited={climateIsCustom && climateDraft ? climateDraft.edited : null}
+        />
       </section>
 
       <footer className="page-footer">
@@ -325,7 +472,7 @@ export default function App() {
         layers={detail ? layersList[Math.min(detail.wall, walls.length - 1)] : []}
         month={detailMonth}
         outside={detail ? climate.months[detail.month] : null}
-        room={toRoom(room.temperature, room.rh)}
+        room={roomConditions}
         onClose={() => setDetail(null)}
       />
     </div>

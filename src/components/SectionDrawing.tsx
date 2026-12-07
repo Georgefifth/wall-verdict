@@ -17,6 +17,25 @@ const groupFill: Record<Material['group'], string> = {
   render: 'var(--layer-render)',
 };
 
+// The wet label lives on its own row between the end labels (y ≤ 17) and the
+// wall (y ≥ 50), on an opaque plate, so it can never overlap "Outside"/"Room"
+// or leave the drawing, wherever the wet interface falls.
+const WET_FONT = '700 13px "Public Sans", "Helvetica Neue", Arial, sans-serif';
+const END_LABEL_Y = 14;
+const PLATE_Y = 21;
+const PLATE_H = 20;
+const PLATE_TEXT_Y = 35;
+const CONNECTOR_Y = 31;
+const LEADER_BOTTOM = 43;
+
+let measureCtx: CanvasRenderingContext2D | null | undefined;
+function measureTextWidth(text: string, font: string): number {
+  if (measureCtx === undefined) measureCtx = document.createElement('canvas').getContext('2d');
+  if (!measureCtx) return text.length * 7.5;
+  measureCtx.font = font;
+  return measureCtx.measureText(text).width;
+}
+
 export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
   const height = 236;
   const wallTop = 50;
@@ -49,12 +68,13 @@ export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
   const wetX = wetInterface !== null && wetInterface > 0 && wetInterface < rows.length
     ? x(rows.slice(0, wetInterface).reduce((s, r) => s + r.mm, 0))
     : null;
-  const wetLeft = wetX !== null && wetX > padL + plotW / 2;
   const wetLabel = wetText ? wetText.split(',')[0] : '';
-  const wetW = wetLabel.length * 6.6;
-  const wetLabelX = wetX !== null
-    ? (wetLeft ? Math.max(wetX - 66, padL + wetW) : Math.min(wetX + 66, width - padR - wetW))
+  const plateW = wetLabel ? measureTextWidth(wetLabel, WET_FONT) + 16 : 0;
+  const plateHalf = plateW / 2;
+  const plateCenter = wetX !== null
+    ? Math.min(Math.max(wetX, padL + plateHalf), Math.max(padL + plateHalf, width - padR - plateHalf))
     : 0;
+  const plateX = plateCenter - plateHalf;
 
   return (
     <svg width={width || '100%'} height={height} viewBox={`0 0 ${Math.max(width, 10)} ${height}`} role="img" aria-label={`Section drawing of the wall, outside face on the left, room on the right. Layers outside to inside: ${rows.map(r => `${r.label} millimetres of ${r.material.name}`).join(', ')}.${wetText ? ` ${wetText}` : ''}`}>
@@ -74,8 +94,8 @@ export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
         </pattern>
       </defs>
 
-      <text x={padL} y={wallTop - 30} className="sec-end-label">Outside</text>
-      <text x={width - padR} y={wallTop - 30} textAnchor="end" className="sec-end-label">Room</text>
+      <text x={padL} y={END_LABEL_Y} className="sec-end-label">Outside</text>
+      <text x={width - padR} y={END_LABEL_Y} textAnchor="end" className="sec-end-label">Room</text>
 
       {bands.map((band, i) => {
         const fill = band.row.material.group === 'brick' ? 'url(#sec-brick)'
@@ -126,10 +146,12 @@ export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
       {wetX !== null && (
         <g>
           <rect x={wetX - 5} y={wallTop} width="10" height={wallH} fill="url(#sec-wet)" stroke="var(--state-fail)" strokeWidth="1" />
-          <path d={`M ${wetX} ${wallTop - 4} l -6 -12 h 12 z`} fill="var(--state-fail)" />
-          <line x1={wetX} y1={wallTop - 16} x2={wetX} y2={wallTop - 26} stroke="var(--state-fail)" strokeWidth="1.5" />
-          <line x1={wetX} y1={wallTop - 26} x2={wetLeft ? wetX - 60 : wetX + 60} y2={wallTop - 26} stroke="var(--state-fail)" strokeWidth="1.5" />
-          <text x={wetLabelX} y={wallTop - 30} textAnchor={wetLeft ? 'end' : 'start'} className="sec-wet-label">
+          {wetX < plateX && <line x1={wetX} y1={CONNECTOR_Y} x2={plateX} y2={CONNECTOR_Y} stroke="var(--state-fail)" strokeWidth="1.5" />}
+          {wetX > plateX + plateW && <line x1={plateX + plateW} y1={CONNECTOR_Y} x2={wetX} y2={CONNECTOR_Y} stroke="var(--state-fail)" strokeWidth="1.5" />}
+          <line x1={wetX} y1={CONNECTOR_Y} x2={wetX} y2={LEADER_BOTTOM} stroke="var(--state-fail)" strokeWidth="1.5" />
+          <path d={`M ${wetX} ${wallTop} l -5.5 -7 h 11 z`} fill="var(--state-fail)" />
+          <rect x={plateX} y={PLATE_Y} width={plateW} height={PLATE_H} rx="6" fill="var(--state-fail-soft)" stroke="var(--state-fail)" strokeWidth="1" />
+          <text x={plateCenter} y={PLATE_TEXT_Y} textAnchor="middle" className="sec-wet-label">
             {wetLabel}
           </text>
         </g>

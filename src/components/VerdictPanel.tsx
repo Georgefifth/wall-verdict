@@ -1,11 +1,12 @@
 import type { InputError } from '../lib/input';
-import type { Layer, YearResult } from '../lib/types';
+import type { Climate, Conditions, Layer, YearResult } from '../lib/types';
 import { LIMITATION } from '../lib/report';
 import { actionLine, verdictSentence, verdictSubline } from '../lib/uiVerdict';
 import { useElementWidth } from '../lib/useElementWidth';
 import { MonthStrip } from './MonthStrip';
 import { ProfileChart } from './ProfileChart';
 import { ChecksList } from './ChecksList';
+import { WorkedEquations } from './WorkedEquations';
 import { AlertTriangle } from 'lucide-react';
 
 interface Props {
@@ -16,12 +17,14 @@ interface Props {
   mobile: boolean;
   chartMonth: number;
   compareLabel: string;
+  room: Conditions;
+  climate: Climate;
   onCompare: () => void;
   onSelectMonth: (monthIndex: number) => void;
   onLoadExample: () => void;
 }
 
-export function VerdictPanel({ layers, year, errors, showErrors, mobile, chartMonth, compareLabel, onCompare, onSelectMonth, onLoadExample }: Props) {
+export function VerdictPanel({ layers, year, errors, showErrors, mobile, chartMonth, compareLabel, room, climate, onCompare, onSelectMonth, onLoadExample }: Props) {
   const [chartRef, chartWidth] = useElementWidth<HTMLDivElement>();
   const blocking = showErrors && errors.length > 0;
 
@@ -54,6 +57,7 @@ export function VerdictPanel({ layers, year, errors, showErrors, mobile, chartMo
             {chartWidth > 0 && <ProfileChart layers={layers} month={year.months[chartMonth]} width={chartWidth} />}
           </div>
           <ChecksList layers={layers} year={year} />
+          <WorkedEquations layers={layers} year={year} room={room} climate={climate} />
           <div className="verdict-actions">
             <button type="button" className="pill-outline" onClick={onCompare}>{compareLabel}</button>
             <a className="text-button" href="#sources">Where these numbers come from</a>

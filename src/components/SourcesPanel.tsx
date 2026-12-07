@@ -10,6 +10,8 @@ interface Props {
   years: YearResult[] | null;
   room: Conditions;
   climate: Climate;
+  baseClimate: Climate;
+  customEdited: boolean[] | null;
 }
 
 function legacyCopy(text: string): boolean {
@@ -29,7 +31,7 @@ function legacyCopy(text: string): boolean {
   }
 }
 
-export function SourcesPanel({ walls, years, room, climate }: Props) {
+export function SourcesPanel({ walls, years, room, climate, baseClimate, customEdited }: Props) {
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'selected' | 'failed'>('idle');
 
   const used = walls.flatMap(w => w.layers.map(l => l.material));
@@ -39,6 +41,7 @@ export function SourcesPanel({ walls, years, room, climate }: Props) {
         walls.map((w, i) => ({ name: w.name, layers: toLayers(w.layers) as Layer[], result: years[i] })),
         room,
         climate,
+        customEdited ? { baseName: baseClimate.name, edited: customEdited } : null,
       )
     : null;
 
@@ -71,7 +74,11 @@ export function SourcesPanel({ walls, years, room, climate }: Props) {
           <h3 id="method-h">The method</h3>
           <p>Wall Verdict screens your build-up with the monthly Glaser method of BS EN ISO 13788: heat conduction and vapour diffusion through the layers, solved once per month against a published climate of monthly means. It is a screening flag, not a WUFI result and not a building-control approval. Public worked-method reference: <a href={METHOD_SOURCE} target="_blank" rel="noreferrer">Physibel, “Introduction to the Glaser method” (B19)</a> — {METHOD_SOURCE}</p>
           <p>Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quoted from the UK government research summary R1_M10 under the Open Government Licence: <a href={THRESHOLD_SOURCE} target="_blank" rel="noreferrer">R1_M10 Research Summary (gov.uk)</a> — {THRESHOLD_SOURCE}</p>
-          <p>Outside weather: {climate.name} — <span className="example-tag">example data</span> {climate.note} Source: <a href={climate.source} target="_blank" rel="noreferrer">BRE IP 2/05</a> — {climate.source}</p>
+          {customEdited ? (
+            <p>Outside weather: Custom monthly climate — <span className="example-tag">custom climate</span> User-entered monthly values, not published means. Starting point: {baseClimate.name}, published long-term monthly means — Source: <a href={baseClimate.source} target="_blank" rel="noreferrer">BRE IP 2/05</a> — {baseClimate.source}</p>
+          ) : (
+            <p>Outside weather: {climate.name} — <span className="example-tag">example data</span> {climate.note} Source: <a href={climate.source} target="_blank" rel="noreferrer">BRE IP 2/05</a> — {climate.source}</p>
+          )}
         </section>
         <section aria-labelledby="materials-h">
           <h3 id="materials-h">Every material number used on this page</h3>

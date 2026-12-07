@@ -46,4 +46,18 @@ describe('auditable plain-text output', () => {
     expect(result.condensed).toBeCloseTo(0, 6);
     expect(verdict(thin, result)).toContain('cold inside surface still fails');
   });
+  it('labels a custom climate as user-entered and marks exactly the edited months', () => {
+    const custom = { ...climates[0], name: 'Custom monthly climate', note: 'User-entered monthly outdoor values; not published means.', months: climates[0].months.map((m, i) => (i === 0 ? { ...m, temperature: -5, rh: 90 } : m)) };
+    const edited = climates[0].months.map((_, i) => i === 0);
+    const result = solveYear(layers, room, custom);
+    const text = buildReport([{ name: 'Wall 1', layers, result }], room, custom, { baseName: climates[0].name, edited });
+    expect(text).toContain('Custom monthly climate');
+    expect(text).toContain('user-entered, not published means');
+    expect(text).toContain(`Starting point: ${climates[0].name}`);
+    custom.months.forEach((m, i) => {
+      const line = `${m.name} | ${m.temperature} | ${m.rh}`;
+      expect(text).toContain(edited[i] ? `${line} | edited` : line);
+      if (edited[i]) expect(text.split('| edited').length - 1).toBe(1);
+    });
+  });
 });

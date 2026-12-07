@@ -1,0 +1,83 @@
+{
+  "readingAsWritten": "275 brick, 50 wood-fibre, 12.5 lime plaster, 20 C / 70 % RH; London",
+  "anchors": {
+    "A: 215 brick, 60 wood-fibre, 12.5 lime plaster, 55 % RH (contract expects 763.2)": {
+      "condensed": 763.2,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "wetInterfaceDepthsInWorstMonth": [
+        215
+      ],
+      "perMonthCondensed": [
+        249.7,
+        235.3,
+        72.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        29.3,
+        176.3
+      ]
+    },
+    "B: bundled example with its plasterboard row changed to lime plaster, 70 % RH (contract expects 3334.7)": {
+      "condensed": 3334.7,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "wetInterfaceDepthsInWorstMonth": [
+        275
+      ],
+      "perMonthCondensed": [
+        703.7,
+        647.6,
+        515.2,
+        308.7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        88.8,
+        448.8,
+        621.8
+      ]
+    },
+    "C: bundled example, 80 % RH (contract expects 5901.6)": {
+      "condensed": 5901.6,
+      "worstMonth": "January",
+      "coldestMonth": "February",
+      "wetInterfaceDepthsInWorstMonth": [
+        275
+      ],
+      "perMonthCondensed": [
+        1045.3,
+        956.2,
+        856.4,
+        638.5,
+        234.4,
+        0,
+        0,
+        0,
+        0,
+        428.7,
+        778.9,
+        963.2
+      ]
+    }
+  },
+  "anchorPositionsOnLinearScale": {
+    "scale": "0 to 6000 g/m2, chosen for this check only",
+    "lower": 0,
+    "upper": 6000,
+    "A": 12.7,
+    "B": 55.6,
+    "C": 98.4,
+    "gaps": {
+      "A_B": 42.9,
+      "B_C": 42.8
+    }
+  }
+}
