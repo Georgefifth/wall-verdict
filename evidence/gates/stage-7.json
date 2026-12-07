@@ -1,0 +1,11 @@
+{
+  "stage": 7,
+  "title": "Submission package",
+  "exit": 10,
+  "at": "2026-12-07T23:49:59+00:00",
+  "failed": [],
+  "human": [
+    "1 TODO(human) item(s) left in fields.md: ['TODO(human): Upload submission/assets/demo.mp4 (146.3s) to YouTube (unlisted or public) and paste the watch URL here.']",
+    "A human submits on Devpost, then sets `human_submitted: yes` in STATE.md."
+  ]
+}

@@ -2,7 +2,15 @@
 
 Durable facts a fresh session needs. Read at session start. Keep it short and current.
 
-## Current handoff (2026-12-08 Stage 3, Round-1 defects fixed)
+## Current handoff (2026-12-08 Stage 7 — submission package ready, awaiting human submit)
+
+- Stage 7 complete: submission/fields.md (183-char pitch, tracks, Acknowledgments, TODO(human) YouTube, 6 captions <=140 chars) + submission/checklist.md (deadline 2026-12-18 23:59 PST, submit by 12-17) + submission/assets thumbnail.png (3:2) and gallery-01..05 captured live from the Vercel URL; audit_claims/code_lint/ui_lint exit 0; gate.py 7 exit 10 waiting ONLY on the human YouTube upload + Devpost submit (human_submitted: no). Full detail in STATE.md Handoff.
+
+## Prior handoff (2026-12-08 Stage 6)
+
+- Stage 6 demo video built + L1 verified: `submission/assets/demo.mp4` 146.3s 1920x1080 H.264+AAC 25.9 MB; live captures of the Vercel URL + CC BY-SA photo hook; alibaba TTS after Vultr 401 breaker; `gate.py 6` exit 10 waiting ONLY on `human_approved_demo` (builder must not set it). Gotchas: `record-demo.js` needs `--out=DIR`; `--on-exhausted pause` exits 42 (use `fallback`); Remotion needs `demo/remotion/package.json` for public/ resolution; `demo/remotion/node_modules` is a symlink — never npm install there.
+
+## Prior handoff (2026-12-08 Stage 3, Round-1 defects fixed)
 
 - Slice Round-1 (evaluation/slice-round-1.md + evaluation/bugs.md) all fixed and redeployed to https://stem-for-tomorrow.vercel.app; ready for independent Round 2 (`/hack-review slice`). bugs.md checkboxes deliberately UNticked. 102/102 vitest; tsc clean; precheck OK; probe OK (7 WARN, 0 FAIL, zero unlabeled links).
 - Contract edge case 7 done: evaluation/fixtures.md frozen first (6 cases / 4 published sources, adaptations labelled), deterministic + live runs in evidence/slice/fixture-runs.json + fixture-live.json, honest table in evaluation/fixture-results.md. Two honest deviations recorded there: Case 2 live U 0.498 ≠ deterministic 0.5597 (picker cannot enter published λ 0.04; catalogue wool is λ 0.034) and Case 4 original criterion NOT met (disclosed dated correction in fixtures.md; corrected near-saturation criterion met: Feb 36 Pa, Jan 44 Pa, Dec 90.5 Pa).
