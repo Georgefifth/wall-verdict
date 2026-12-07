@@ -1,0 +1,8 @@
+{
+  "stage": "benchmark_ux review baseline",
+  "timestamp": "2026-12-08T00:00:00Z",
+  "command": "python3 scripts/benchmark_ux.py review evidence/ux-benchmark/baseline-manifest.json --out evidence/ux-benchmark/baseline.json",
+  "error": "OpenCode returned an error event.",
+  "related": "evidence/visual-refine/provider-errors.json (smoke test: vultr/qwen3.8-flash-next and vultr/mimo-v2.6-pro both error)",
+  "action": "circuit breaker: no retry loop. Manifest, ours-trace.md, ours-first.png, ours-outcome.png and competitor captures are on disk; re-run the review once the Vultr vision provider is healthy, then polish -> retest.json -> remember."
+}

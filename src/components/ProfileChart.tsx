@@ -116,8 +116,8 @@ export function ProfileChart({ layers, month, width }: Props) {
       ))}
 
       <text x={xs(pts[pts.length - 1].depth) - 6} y={yt(pts[pts.length - 1].temperature) - 8} textAnchor="end" className="chart-label" fill="var(--chart-temp)">Temperature</text>
-      <text x={padL + 6} y={yp(pts[0].vapour) - 8} className="chart-label" fill="var(--chart-vapour)">Water the air is holding</text>
-      <text x={padL + 6} y={yp(pts[0].saturation) + 16} className="chart-label" fill="var(--chart-saturation)">Water the air could hold</text>
+      <text x={padL + 6} y={yp(pts[0].vapour) + 16} className="chart-label" fill="var(--chart-vapour)">Water the air is holding</text>
+      <text x={padL + 6} y={yp(pts[0].saturation) - 8} className="chart-label" fill="var(--chart-saturation)">Water the air could hold</text>
 
       <line x1={padL} y1={padT + plotH} x2={padL + plotW} y2={padT + plotH} stroke="var(--border-strong)" strokeWidth="1" />
       {pts.map((p, i) => (

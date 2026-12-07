@@ -31,3 +31,5 @@ demo/remotion/node_modules
 
 # Local-only copies of vendor/certificate PDFs fetched for provenance checks (scans, no text layer); URLs and byte sizes are recorded in evidence/research/material-properties.md
 evidence/research/datasheets/
+.vercel
+.vercel/

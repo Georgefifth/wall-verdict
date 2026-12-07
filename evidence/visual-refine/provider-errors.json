@@ -1,0 +1,11 @@
+{
+  "stage": "visual_refine round-01",
+  "timestamp": "2026-12-08T00:00:00Z",
+  "command": "python3 scripts/smoke_review_models.py vultr/qwen3.8-flash-next vultr/mimo-v2.6-pro",
+  "results": {
+    "vultr/qwen3.8-flash-next": "OpenCode returned an error event.",
+    "vultr/mimo-v2.6-pro": "OpenCode returned an error event."
+  },
+  "vision_models_available": [],
+  "action": "circuit breaker: stopped retrying provider; visual critique performed by builder from screenshots against design/direction.md and taste/mine/mine.md instead of VLM rounds"
+}

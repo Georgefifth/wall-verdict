@@ -24,6 +24,6 @@
   "test": "npx vitest run",
   "start": "npm run dev",
   "local_url": "http://localhost:5173",
-  "live_url": "",
+  "live_url": "https://stem-for-tomorrow.vercel.app",
   "repo_url": ""
 }

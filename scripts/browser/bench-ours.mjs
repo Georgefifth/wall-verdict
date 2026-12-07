@@ -1,0 +1,17 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: 1366, height: 625 } });
+const t0 = Date.now();
+await page.goto('http://localhost:5173', { waitUntil: 'networkidle' });
+await page.screenshot({ path: 'evidence/ux-benchmark/ours-first.png' });
+await page.locator('.layer-rows .layer-row').nth(0).locator('.layer-thickness').fill('215');
+await page.locator('.layer-rows .layer-row').nth(1).locator('.layer-select').selectOption('pir');
+await page.locator('.layer-rows .layer-row').nth(1).locator('.layer-thickness').fill('60');
+await page.locator('.layer-rows .layer-row').nth(2).locator('.layer-thickness').fill('12.5');
+await page.locator('#wall-form button[type="submit"]').click();
+await page.waitForSelector('.verdict-sentence');
+await page.locator('.verdict-band').scrollIntoViewIfNeeded();
+await page.waitForTimeout(300);
+await page.screenshot({ path: 'evidence/ux-benchmark/ours-outcome.png' });
+console.log('actions 6, elapsed ms', Date.now() - t0);
+await browser.close();

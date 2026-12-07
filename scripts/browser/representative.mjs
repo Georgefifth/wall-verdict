@@ -15,7 +15,9 @@ async function setRow(i, id, mm) {
   await rows.nth(i).locator('.layer-thickness').fill(mm);
 }
 async function check() {
-  await page.locator('#wall-form button[type="submit"]').click();
+  const submit = page.locator('#wall-form button[type="submit"]');
+  if (await submit.isVisible()) await submit.click();
+  else await page.locator('.sticky-bar button').click();
   await page.waitForSelector('.verdict-sentence', { timeout: 5000 });
   await page.waitForTimeout(150);
 }
@@ -47,6 +49,7 @@ await page.screenshot({ path: 'evidence/slice/shots/desktop-03-verdict-fibre.png
 await page.screenshot({ path: 'evidence/visual-refine/desktop.png', fullPage: true });
 
 // Case C: add un-insulated baseline -> comparison band
+await page.locator('.verdict-actions .pill-outline').scrollIntoViewIfNeeded();
 await page.locator('.verdict-actions .pill-outline').click();
 await page.waitForSelector('.comparison-band', { timeout: 5000 });
 await page.waitForTimeout(300);
@@ -56,6 +59,7 @@ await page.locator('.comparison-band').scrollIntoViewIfNeeded();
 await page.screenshot({ path: 'evidence/slice/shots/desktop-04-comparison.png', fullPage: true });
 
 // Month detail dialog on the wettest month
+await page.locator('.month-strip button').first().scrollIntoViewIfNeeded();
 await page.locator('.month-strip button').first().click();
 await page.waitForSelector('dialog[open]', { timeout: 3000 });
 await page.waitForTimeout(200);
@@ -74,10 +78,12 @@ await setRow(1, 'wood-fibre', '50');
 await check();
 await page.screenshot({ path: 'evidence/visual-refine/mobile.png', fullPage: true });
 await page.screenshot({ path: 'evidence/slice/shots/mobile-02-verdict.png', fullPage: true });
+await page.locator('.verdict-actions .pill-outline').scrollIntoViewIfNeeded();
 await page.locator('.verdict-actions .pill-outline').click();
 await page.waitForSelector('.comparison-band', { timeout: 5000 });
 await page.locator('.comparison-band').scrollIntoViewIfNeeded();
 await page.screenshot({ path: 'evidence/slice/shots/mobile-03-comparison.png', fullPage: true });
+await page.locator('.month-strip button').first().scrollIntoViewIfNeeded();
 await page.locator('.month-strip button').first().click();
 await page.waitForSelector('dialog[open]', { timeout: 3000 });
 await page.screenshot({ path: 'evidence/slice/shots/mobile-04-month-dialog.png' });
