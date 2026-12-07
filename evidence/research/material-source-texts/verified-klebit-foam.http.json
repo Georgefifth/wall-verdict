@@ -1,0 +1,12 @@
+{
+  "id": "verified-klebit-foam",
+  "url": "https://www.klebit.ch/pdf/Datenblatt_Isolationsplatten.pdf",
+  "finalUrl": "https://www.klebit.ch/pdf/Datenblatt_Isolationsplatten.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:42:39.811342+00:00",
+  "bytes": 98749,
+  "contentType": "application/pdf",
+  "sha256": "f7c9b6f755c16254b1bf969e4322d73d990f839619d17be02d3fcd406b37cb74",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-klebit-foam.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-klebit-foam.txt"
+}

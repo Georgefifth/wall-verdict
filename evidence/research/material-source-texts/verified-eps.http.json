@@ -1,0 +1,12 @@
+{
+  "id": "verified-eps",
+  "url": "https://www.insulationshop.co/image/catalog/pdf/Jablite/Jablite-EPS.pdf",
+  "finalUrl": "https://www.insulationshop.co/image/catalog/pdf/Jablite/Jablite-EPS.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:46:36.177010+00:00",
+  "bytes": 401294,
+  "contentType": "application/pdf",
+  "sha256": "2862b24a61019392c28f43562002fc4fa7fe0a24ad4eace3d5a02ae105778f09",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-eps.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-eps.txt"
+}

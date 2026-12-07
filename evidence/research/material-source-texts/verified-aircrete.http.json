@@ -1,0 +1,12 @@
+{
+  "id": "verified-aircrete",
+  "url": "https://www.hplush.com/fileadmin/UK/CPR/Archive/DoP_Archive/DoP-HHUK-High-Strength-Grade-003.pdf",
+  "finalUrl": "https://www.hplush.com/fileadmin/UK/CPR/Archive/DoP_Archive/DoP-HHUK-High-Strength-Grade-003.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:53:07.820385+00:00",
+  "bytes": 2234841,
+  "contentType": "application/pdf",
+  "sha256": "2aa235ae27e2c14d9b9d8772d93e1eee4b0375c71dcbf079503f599d09201d5b",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-aircrete.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-aircrete.txt"
+}

@@ -41,10 +41,12 @@ export function profile(layers: Layer[], room: Conditions, outside: Conditions, 
     nodes.push({ depth, sd, temperature: outside.temperature + (room.temperature - outside.temperature) * r * u });
   }
   const totalSd = sd + films.inside;
-  const coords = films.outside || films.inside ? [0, ...nodes.map(n => n.sd), totalSd] : nodes.map(n => n.sd);
-  const offset = films.outside || films.inside ? 1 : 0;
+  const coords = nodes.map(n => n.sd);
+  const offset = films.outside ? 1 : 0;
   const caps = nodes.map(n => saturation(n.temperature));
-  if (offset) { caps.unshift(pe); caps.push(pi); } else { caps[0] = pe; caps[caps.length - 1] = pi; }
+  // Zero films prescribe face pressure; adding an air node would duplicate the diffusion coordinate.
+  if (films.outside) { coords.unshift(0); caps.unshift(pe); } else { caps[0] = pe; }
+  if (films.inside) { coords.push(totalSd); caps.push(pi); } else { caps[caps.length - 1] = pi; }
   const pressure = pressureEnvelope(coords, caps, wet.map(i => i + offset));
   const rates = nodes.map((_, i) => {
     const j = i + offset;

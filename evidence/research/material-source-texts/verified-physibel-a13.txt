@@ -1,0 +1,99 @@
+                      MATERIAL PROPERTIES: STANDARDISED VALUES
+                        FOR WATER VAPOUR RESISTANCE FACTOR
+
+Introduction
+
+This documents lists standardised water vapour transport properties from EN 12524:
+    - Table 1: General building materials
+    - Table 2: Thermal insulation materials and masonry materials
+    - Table 3: Foils
+
+This material database is accessible in TRISCO via Colour → Load Material… → EN 12524.
+
+Table 1 - General in building applications
+
+
+
+
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+
+
+
+
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+                                                           Ꝏ               Ꝏ
+
+
+
+
+PHYSIBEL SOFTWARE KNOWLEDGE BASE - 2023                                                  1/5
+      Ꝏ            Ꝏ
+
+
+
+
+2/5   PHYSIBEL SOFTWARE KNOWLEDGE BASE- 2023
+                                          Ꝏ   Ꝏ
+
+
+
+
+                                                  ^6
+
+
+
+
+PHYSIBEL SOFTWARE KNOWLEDGE BASE - 2023            3/5
+Table 2 - Thermal insulation materials and masonry materials
+
+
+
+
+                                                                             Ꝏ              Ꝏ
+
+
+
+
+1)   The values given are generally not exceeded.
+
+
+
+
+4/5                                                            PHYSIBEL SOFTWARE KNOWLEDGE BASE- 2023
+Table 3 - Water vapour diffusion-equivalent air layer thickness (Water vapour resistance) for foils
+
+
+
+
+                                                                                        50
+                                                                                       100
+                                                                                        50
+                                                                                        30
+                                                                                      1 500
+                                                                                        8
+                                                                                        2
+                                                                                        10
+                                                                                       0,2
+                                                                                       0,1
+                                                                                        3
+                                                                                        2
+
+NOTE The water vapour diffusion - equivalent air layer thickness of a product is expressed as the thickness of a motionless air layer
+with the same water vapour resistance as the product. The thickness of the products in Table 3 is not normally measured and they can
+be regarded as infinitely thin products with a water vapour resistance. The table quotes nominal thickness values as an aid to the
+identification of the product.
+
+
+
+
+PHYSIBEL SOFTWARE KNOWLEDGE BASE - 2023                                                                                         5/5
+

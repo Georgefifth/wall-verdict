@@ -1,0 +1,385 @@
+                                                                                                          AUSTRALIAN
+                                                                                                          MO D E R N
+                                                                                                          BUILDING
+                                                                                                          AL LI A NCE
+                                                                                   Safe and sustainable construction with polymers
+Information Sheet 8:
+
+Condensation control in energy
+efficient Australian residential
+buildings
+
+
+ This information sheet examines the permeance control
+ strategy and alternative temperature control strategy
+ for Australian residential buildings, and their impacts
+ on energy efficiency, durability and occupant health.
+
+
+
+
+ Introduction                                              This information sheet references residential timber
+                                                           frame wall construction in Australia to explore
+ Buildings must be designed and constructed to             both the permeance control strategy (breathable
+ manage condensation risk.                                 walls) and alternative temperature control strategy
+                                                           (impermeable walls).
+ They need to avoid getting damp, and if they do
+ accumulate condensation, they need to be able             While it provides a basic summary of the
+ to dry to the exterior or interior to avoid prolonged     condensation control methodologies used in light-
+ periods of dampness.                                      frame wall assemblies, a more definitive review
+                                                           can be found in the Assessment of Water Vapour
+ A 2016 report by the Australian Building Codes
+                                                           Control Methods for Modern Insulated Light-Frame
+ Board (ABCB) estimated that 40 per cent of new
+                                                           Wall Assemblies developed by the Applied Building
+ and existing residential buildings using fiberglass
+                                                           Technology Group.3
+ (FG) batt cavity insulation – or no insulation at all –
+ across all climate zones were affected by interstitial
+ condensation of water vapour.1
+ This can adversely impact both the energy
+ efficiency and durability of the building, as well as
+ the health of its occupants.2
+ There is a common misconception that building
+ elements need to breathe to allow airborne
+ moisture to pass through building elements such as
+ walls to control condensation.
+ However, this permeance control strategy for walls
+ with air and moisture permeable insulation, such
+ as FG batt cavity insulation, is just one approach
+ to managing condensation – not necessarily the
+ optimal approach.
+
+
+
+
+ 1
+Permeance control strategy for                            Limitations of a permeance control
+fiberglass (FG) batt cavity insulation                    strategy
+
+The National Construction Code (NCC) advocates            There are, however, possible problems with the
+a permeance control strategy for condensation in          implementation of a permeance control strategy
+residential buildings using FG batt cavity insulation.    that can cause unexpected consequences.3
+The condensation deemed-to-satisfy (DTS)
+                                                          First, brick veneer can act as a reservoir of moisture
+provisions in the NCC 2019 Volume 2 require a
+                                                          which, when heated by the sun in a cold climate,
+vapour permeable pliable building membrane to be
+                                                          can cause a reversal of the normal vapour drive
+installed in climate zones 6 to 8 or a vapour barrier
+                                                          through the vapour permeable wall wrap into the
+pliable building membrane in climate zones 1 to
+                                                          wall cavity and the FG batt insulation.1,3,7,8
+5, because FG insulation batts are both air and
+moisture vapour permeable.                                Second, in a climate which has both heating and
+                                                          cooling months (mixed climate) like Brisbane
+So, in principle, a brick veneer house in Melbourne
+                                                          (climate zone 2), reversal of the vapour drive in the
+(climate zone 6) during the heating months will
+                                                          heating months can lead to condensation in the
+have warm moist internal air pass through the
+                                                          wall cavity and FG batts and on the vapour barrier
+FG batts and vapour permeable pliable building
+                                                          wall wrap.
+membrane (vapour permeable wall wrap) into the
+drainage cavity.                                          Third, the permeance control strategy does not
+                                                          address the issue of thermal bridging due to the
+If a vapour barrier wall wrap was installed instead
+                                                          timber frame.
+of the water permeable wall wrap, the relative
+humidity (RH) within the fibrous insulation               Finally, there is a significant knowledge gap in
+could exceed 80 per cent, with potential for              the design and construction industry regarding
+condensation, mould growth and timber decay.4             permeance control strategies.1 This may result
+                                                          in poor and incorrect installation that can cause
+To assist drying to the exterior, the NCC 2019 DTS
+                                                          convective looping in the stud space or cold
+provisions also include an airtight drywall solution to
+                                                          spots that could increase the risk of moisture
+prevent uncontrolled air leakage of warm moist air
+                                                          condensation.
+from the interior into the wall cavity. This is because
+the volume of convective moisture caused by air           While the permeance control strategy works by
+leakage can be over 100 times larger than water           controlling the movement of water vapour, there
+vapour diffusion (breathability) through a wall.2         is another approach to controlling condensation
+                                                          which uses polymer-based insulation and the
+However it has been found in practice that up to
+                                                          continuous insulation concept.3,9
+30 per cent of convective moisture passing
+through FG batt insulation5 will condense within
+the insulation or on timber studs if it involves a
+tortuous path through the insulation,6 which could
+overwhelm the drying potential of the permeance
+control strategy.
+Finally, during the cooling months in Melbourne,
+warm moist exterior air can pass through the
+vapour permeable wall wrap into the building wall
+cavity. If the wall cavity – including the FG batts
+– does become damp due to incidental water
+intrusion, it can, in principle, dry to the interior.
+
+
+
+
+2
+Temperature control strategy for polyisocyanurate
+                                                                                              Continuous insulation
+(PIR) insulated sheathing                                                                     (insulating sheathing)
+                                                                                     Wood framing
+Continuous insulation is defined       of the sheathing. This is why a           Cavity
+by the American Society of             semi-impermeable interior finish12      insulation
+Heating, Refrigerating and             such as gypsum board coated             (optional)
+Air Conditioning Engineers             with water-based paint is always
+(ASHRAE) as “insulation that is        used with impermeable foil faced
+continuous across all structural       PIR board to allow drying of the
+members without thermal                wall to the interior.9
+bridges other than fasteners and
+                                       Finally, the external foil facing
+service openings.”10
+                                       on the insulating sheathing also
+For example, polymer-based             prevents the brick veneer acting
+materials such as foil faced PIR       as a reservoir of moisture7 and
+insulation board can be installed      during the cooling months in
+to the exterior of a timber frame      Melbourne blocks any warm                            Exterior cladding
+                                                                               a
+(see Figure 1) as insulating           moist exterior air entering the wall
+sheathing. This insulating             cavity. For these reasons, this        b
+sheathing negates the need for a       temperature control strategy is
+separate thermal break to reduce       considered by many researchers
+thermal bridging and replaces the      to be the best choice for
+need for a separate air or water-      controlling exfiltration of warm
+resistive barrier.                     moist air in cold climates.7,13
+As a result, there are less            The following steady state
+materials on site, less waste,         interstitial condensation risk
+faster installation and fewer          analysis for a low occupancy
+installation issues to meet            brick veneer residential building
+airtightness and thermal bridging      in a cold or temperate climate         Figure 1: a) Schematic illustration of
+standards.                             zone compares a construction           the continuous insulation concept
+                                       with 90mm timber studs and             for a timber frame wall, b) PIR board
+Adopting continuous insulation                                                insulation with foil facers (photo
+                                       R-2.5HD FG batts between
+using external foil faced PIR                                                 courtesy of Pirmax Pty Ltd).
+                                       the studs (Table 1) with a
+board meets the description of
+                                       construction using 70mm timber
+the perfect wall by the Building                                              bridges provide a cold surface
+                                       studs and R-0.95 (20mm)
+Science Corporation in that it                                                for potential condensation,
+                                       continuous foil faced PIR board
+“has the rainwater control layer,                                             using insulating sheathing
+                                       insulation external to the frame
+the air control layer, the vapour                                             rather than a combination of
+                                       (Table 2).
+control layer and the thermal                                                 wall wrap and cavity insulation
+control layer on the exterior of the   Using insulated sheathing              (Table 2) also provides greater
+building structure.”11                 provides a total effective wall        confidence controlling interstitial
+                                       R-value 30 per cent higher than        condensation.
+In the case of a brick veneer
+                                       that achieved using FG batt
+house in Melbourne during the                                                 Although this methodology only
+                                       cavity insulation at an equivalent
+heating months, the insulating                                                accounts for vapour diffusion
+                                       wall thickness (see Table 1 in
+sheathing raises the cavity                                                   and does not incorporate the
+                                       AMBA Information Sheet 7).
+temperature above the dew point                                               effect of thermal bridging or
+of the warm moist air leaking          Given that condensation caused         air leakage it is “suitable for
+past the drywall, which inhibits       by air leakage is 100 times            comparing different constructions
+condensation forming in the wall       greater than that caused by            and assessing the effects of
+cavity or on the internal foil face    vapour diffusion, and that thermal     modification.”14
+
+3
+Building Element             Vapour                Temperature (°C)          Vapour Pressure (kPa)       Condensation
+                           Resistance           Interface   Dewpoint        Calculated   Saturated
+                            (MNs/g)
+Outdoor air                   0.00                 6.0              5.3         0.89          0.94            No
+Brickwork (110mm)             5.50                 6.2              9.9         1.22          0.95            Yes
+Cavity (50mm)                 0.00                 7.5              9.9         1.22          1.03            Yes
+Vapour Permeable Membrane*    0.13                 8.5             10.0         1.23          1.11            Yes
+FG batts (R-2.5 HD) (90mm)    0.45                 8.5             10.4         1.26          1.11            Yes
+Plasterboard (10mm)           0.45                18.9             10.7         1.29          2.18            No
+Indoor air                    0.00                19.3             10.7         1.29          2.23            No
+                                                  20.0             10.7         1.29          2.34            No
+Total                              6.53
+*as mandated in the NCC 2019 for climate zone 6 (e.g. Melbourne)
+
+Table 1: Steady state interstitial condensation risk analysis according to ISO 13788:2012. Calculations by Anderson
+Energy Efficiency15 for a traditional brick veneer with 90mm timber studs and R-2.5HD FG batts between the studs.
+
+
+Building Element                 Vapour            Temperature (°C)           Vapour Pressure (kPa)      Condensation
+                               Resistance       Interface   Dewpoint         Calculated   Saturated
+                                (MNs/g)
+ Outdoor air                      0.00              6.0             5.2         0.89           0.94            No
+ Brickwork (2.75kg)               5.50              6.2             5.6         0.91           0.95            No
+ Cavity (50mm)                    0.00              7.2             5.6         0.91           1.02            No
+ Foil Faced PIR Board (20mm)     100.00            11.0            10.7         1.28           1.31            No
+ Cavity (70mm)                    0.00             15.8            10.7         1.28           1.79            No
+ Plasterboard (10mm)              0.45             19.4            10.7         1.29           2.25            No
+ Indoor air                       0.00             19.4            10.7         1.29           2.25            No
+                                                   20.0            10.7         1.29           2.34            No
+ Total                            105.95
+
+Table 2: Steady State Interstitial Condensation Risk Analysis ISO 13788:2012. Calculations by Anderson Energy
+Efficiency15 for a brick veneer with 70mm timber studs and R-0.95 (20mm) continuous foil faced PIR board insulation
+external to the frame.
+
+Similarly, in hot humid climates           Given that outward leakage             In mixed climates like Brisbane,
+the external foil face of the              of warm humid air in a cold            the use of insulating sheathing
+insulating sheathing – which is            climate is more critical than          (temperature control strategy)
+air and vapour impermeable –               inward leakage of warm humid           is superior to the permeance
+limits water vapour (convective            air in a warm humid climate,16         control strategy because
+moisture and water vapour                                                         during the heating months the
+                                           insulating sheathing alone can
+diffusion) entering from the                                                      temperature of the inner surface
+                                           be very effective at eliminating
+exterior, which reduces the risk                                                  of the insulating sheathing is
+                                           potential condensation in a warm
+of interstitial condensation on the                                               above the dew point of the warm
+cool interior side of a wall during        humid climate, while in very cold      moist internal air, and during the
+summer when air conditioners               climates it can be augmented           cooling season the insulating
+are being operated.                        with cavity insulation such as         sheathing acts as a vapour
+                                           FG batts or polyurethane spray         barrier to prevent penetration of
+                                           foam (SPF).                            warm-moist external air.
+
+4
+Continuous insulation in Europe                       Conclusion
+and North America
+                                                      Both breathable and impermeable walls
+The availability of polymer-based insulation          can control condensation, but they work
+materials such as PIR insulation board and closed     differently. Breathable walls are designed
+cell polyurethane spray foam (ccSPF) was and          to allow water vapour to escape through
+remains critical to the wide adoption of continuous   the wall, while impermeable walls prevent
+insulation across Europe and North America –          condensation by keeping the wall cavity
+providing further evidence of the efficacy of this    interior warm.17
+concept to control condensation.                      No matter which condensation control
+These materials are durable, resistant to moisture    strategy is chosen, both are predicated
+ingress, have a low thermal conductivity, are         on effective control of air leakage by an
+unaffected by air infiltration and are not easily     air-barrier,18 and rainwater penetration by
+compressed (see AMBA Information Sheet 6 for          a water-resistive barrier.
+a more detailed comparison of polymer-based           Air transported moisture (convective
+insulation with other insulants).                     moisture) is a far greater contributor
+The continuous wall insulation concept has been       to condensation than vapour diffusion
+used in the USA since the 1970s and “provides         (breathability). This is why controlling air
+a superior means of addressing thermal bridging       leakage through the building envelope
+and moisture control concerns in comparison to        is critical to control moisture vapour
+vapour permeable cavity insulation approaches that    movement, condensation and mould.
+attempt to meet high R-value criteria.”7              Continuous insulation is robust, applicable
+Although ccSPF is not examined at length in this      to any climate and readily installed. It
+document, it is commonly used in North America        simplifies the task of making the building
+as continuous insulation on the mass wall systems     envelope airtight, negates thermal bridging
+of commercial buildings, while open cell spray foam   due to wall framing and controls interstitial
+(ocSPF) is commonly used between the studs of         condensation due to water vapour diffusion
+framed residential buildings.                         using the temperature control strategy.
+PIR insulation board has also been used as            It also improves the thermal performance
+continuous insulation in low slope roofs in the USA   of the building and will close the gap
+since the 1940s7 and has a 70 per cent market         between the ‘as designed’ and ‘as built’
+share of the non-residential roof market.             energy efficiency performance of homes
+                                                      under the NatHERS rating system.
+                                                      When applied to a wall exterior as
+                                                      insulating sheathing, it increases the
+                                                      efficacy of FG batt insulation in the stud
+                                                      cavities and removes the need for separate
+                                                      thermal breaks, air-barriers and water-
+                                                      resistive barrier.19
+                                                      While this document examines continuous
+                                                      insulation for a timber framed wall cladding
+                                                      system, it is equally applicable to metal
+                                                      frames, brick veneer or mass wall systems,
+                                                      roofs and foundations.
+More information:
+www.australianmodernbuildingalliance.org.au
+
+
+
+
+References
+1
+    	Dewsbury, M. et al. (2016). Scoping study of Condensation in                11
+                                                                                    	Lstiburek, J.W. (2010). BSI-001: The Perfect Wall. Building
+      Residential Buildings – Final Report. Retrieved 7 October 2020                  Science Corporation for Building America – US Department
+      from https://www.abcb.gov.au/sites/default/files/resources/2020/                of Energy. Retrieved 26 March 2021 from https://www.
+      Scoping_Study_of_Condensation_in_Residential_Buildings.pdf                      buildingscience.com/documents/insights/bsi-001-the-perfect-
+                                                                                      wall
+2
+    	Australian Building Codes Board. (2019). Condensation in
+      Buildings – National Construction Code Handbook, Version                    12
+                                                                                    	Lstiburek, J.W. (2011). BSD-106: Understanding Vapor Barriers.
+      3.1. Retrieved 26 March 2021 from https://www.abcb.gov.au/                      Building Science Corporation for Building America – US
+      Resources/Publications/Education-Training/Condensation-in-                      Department of Energy. Retrieved 26 March 2021 from https://
+      Buildings                                                                       www.buildingscience.com/documents/digests/bsd-106-
+                                                                                      understanding-vapor-barriers
+3
+    	Applied Technology Group. (2020). Assessment of Water
+      Vapour Control Methods for Modern Insulated Light-frame                     13
+                                                                                    	Saber, H.H. (2014). Properties and Position of Materials in the
+      Wall Assemblies. Retrieved 26 March 2021 from https://www.                      Building Envelope for Housing and Small Buildings. National
+      appliedbuildingtech.com/rr/1410-03                                              Research Council, Canada. Retrieved 26 March 2021 from
+                                                                                      https://www.bchousing.org/research-centre/library/building-
+4
+    	Leardini, P. M. and Can Raamsdonk, T. (2010). Design for
+                                                                                      science-reports/building-envelope-for-housing
+      airtightness and moisture control in New Zealand housing. New
+      Zealand Sustainable Building Conference, Wellington, New                    14
+                                                                                    	Australian Building Codes Board and the Australian Institute
+      Zealand, 26-28 May 2010.                                                        of Architects. (2011). Condensation in Buildings – Handbook.
+                                                                                      Canberra, ACT.
+5
+    	Kölsch, P., et al. (2016). Airflow through Lightweight Wall
+      Assemblies — Influence of Size and Location of Leakages.                    15
+                                                                                    	Private communication by Anderson Energy Efficiency – https://
+      Conference: Thermal Performance of the Exterior Envelopes of                    andersonenergy.com.au/
+      Whole Buildings XIII International Conference, Clearwater Beach,            16
+                                                                                    	Grin, A. and Lstiburek, J.W. (2012). Moisture and Structural
+      Florida, USA, 4-8 December 2016.
+                                                                                      Analysis for High Performance Hybrid Wall Assemblies.
+6
+    	Ojanen T., and Kumaran K. Effect of Exfiltration on the                         Building Science Corporation for Building America – US
+      Hygrothermal Behaviour of a Residential Wall Assembly, Journal                  Department of Energy. Retrieved 26 March 2021 from https://
+      of Thermal Insulation and Building Envelopes, 19(3), 215-227.                   www.buildingscience.com/documents/bareports/ba-1210-
+                                                                                      moisture-and-structural-analysis-high-performance-hybrid-wall-
+7
+    	Straube, J. (2011). The Influence of Low-Permeance Vapour
+                                                                                      assemblies/view
+      Barriers on Roof and Wall Performance. Retrieved 26 March
+      2021 from https://www.buildingscience.com/documents/                        17
+                                                                                    	Parsons, G. in Marro, M. (2016). Analyzing Hygrothermal
+      confpapers/cp-1101-influence-low-permeance-vapor-barriers-                      Analysis. Modern Trade Communications Inc. Retrieved 26 March
+      roof-wall-performance/view                                                      2021 from https://www.metalarchitecture.com/articles/analyzing-
+                                                                                      hygrothermal-analysis
+8
+    	
+     Building Science Corporation for Building America – US
+     Department of Energy. (2014). Info-305: Reservoir Claddings.                 18
+                                                                                    	Lstiburek, J.W. (2006). BSD-104: Understanding Air Barriers.
+     Retrieved 26 March 2021 from https://www.buildingscience.com/                    Building Science Corporation for Building America – US
+     documents/information-sheets/reservoir-claddings                                 Department of Energy. Retrieved 26 March 2021 from https://
+                                                                                      www.buildingscience.com/documents/digests/bsd-104-
+9
+    	Building Science Corporation for Building America – US
+                                                                                      understanding-air-barriers
+      Department of Energy. (2009). Info-311: Vapor Open Assemblies.
+      Retrieved 26 March 2021 from https://www.buildingscience.com/               19
+                                                                                    	Smegal, J. and Straube, J. (2014). , BA-0903: RR-0903 Building
+      documents/information-sheets/vapor-open-assemblies                              America Special Research Project – High-R Walls Case Study
+                                                                                      Analysis. Building Science Corporation for Building America – US
+10
+    	American Society of Heating, Refrigerating and Air Conditioning
+                                                                                      Department of Energy. Retrieved 26 March 2021 from https://
+      Engineers, Inc. (2019). Standard 90.1, Energy Standard for
+                                                                                      www.buildingscience.com/documents/bareports/ba-0903-
+      Buildings Except Low-Rise Residential Buildings. Atlanta, GA.
+                                                                                      building-america-special-research-project-high-r-walls/view
+
+
+
+
+Disclaimer: This publication contains information of a general nature only, is provided as an information service, and is to the best of our knowledge,
+true and accurate. It is not intended to be relied upon as, or a substitute for specific professional advice having regard to your specific circumstances.
+Any recommendation or suggestions which may be made are without warranty or guarantee, since the conditions of use and the composition of source
+materials are beyond our control. It should not be construed as a recommendation to use any product in conflict with existing patents covering any material
+or its use. No responsibility can be accepted by Chemistry Australia Ltd, AMBA (Australian Modern Building Alliance) or the authors for loss occasioned
+to any person doing anything or not doing anything as a result of any material in this publication.
+
+
+6                                                                                                                    Information Sheet 8 (Issue 1, August 2021)
+

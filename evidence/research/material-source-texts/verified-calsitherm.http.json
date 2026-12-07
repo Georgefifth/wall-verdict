@@ -1,0 +1,12 @@
+{
+  "id": "verified-calsitherm",
+  "url": "https://www.calsitherm.de/fileadmin/Downloads/Innendaemmung/redstone/EN/TM_Clima_Redboard_basic_EN.pdf",
+  "finalUrl": "https://www.calsitherm.de/fileadmin/Downloads/Innendaemmung/redstone/EN/TM_Clima_Redboard_basic_EN.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:48:24.933301+00:00",
+  "bytes": 180040,
+  "contentType": "application/pdf",
+  "sha256": "9315f7d5392f4386ef59c5f9aaae75e9c3a38cb35c5c973f1585b6fbe5666ab3",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-calsitherm.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-calsitherm.txt"
+}

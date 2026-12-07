@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "researched_on": "2026-12-07",
+  "scope": "Published wall build-up provenance only; no solver execution, material catalogue audit, evaluation or grading.",
+  "summary": {
+    "published_case_records": 5,
+    "independent_publications": 4,
+    "complete_exact_single_condition_glaser_reference_records": 1,
+    "negative_published_case_ids": ["amba-brick-veneer-fibreglass"],
+    "status": "partial: five published build-ups located, not five independently published, fully executable monthly Glaser fixtures",
+    "limitation": "Two cases share one practitioner planning report. AMBA lacks some dimensional/material inputs. SRE and SPAB use transient WUFI climates, not the app's fixed indoor RH plus monthly means. No missing input has been silently filled and no WUFI outcome is asserted as a Glaser expectation. The additional 95% indoor-RH boundary below is a contract-derived adaptation, not a sixth independently published case."
+  },
+  "conventions": {
+    "layer_order": "outside_to_inside",
+    "thickness_unit": "mm",
+    "relative_humidity_unit": "percent",
+    "null": "not established from the cited source; do not substitute an arbitrary value",
+    "http_verification": "Normal public HTTP GET using curl -L, checked in this research session. Cached PDF page references were inspected with Read.",
+    "material_properties": "Only values already printed beside a worked example are transcribed. Separate material-provenance work must establish picker mappings; a generic name match is not evidence of identical properties.",
+    "monthly_adaptations": "Replacing a published weather file or indoor humidity model with BRE monthly means and constant indoor RH changes the experiment. Label any such future run source-inspired, not a reproduction. No such substitution is made here.",
+    "copyright": "Local PDFs are research copies, not a redistribution licence. Especially SRE: all rights reserved. Cite pages and factual dimensions; do not publish the cached report as an app asset."
+  },
+  "sources": {
+    "physibel": {
+      "title": "Introduction to the Glaser method, Physibel Knowledge Base, 2022",
+      "url": "https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf",
+      "http_status": 200,
+      "local_pdf": "/home/yap/Hack/stem-for-tomorrow/evidence/research/datasheets/stage3-physibel-glaser.pdf",
+      "pages_inspected": [1, 2]
+    },
+    "amba": {
+      "title": "Condensation control in energy efficient Australian residential buildings, AMBA Information Sheet 8",
+      "url": "https://australianmodernbuildingalliance.org.au/images/amba/resources/Condensation_control_in_energy_efficient_Australian_residential_buildings_Info-8.pdf",
+      "http_status": 200,
+      "local_pdf": "/home/yap/Hack/stem-for-tomorrow/evidence/slice/amba-condensation.pdf",
+      "local_text": "/home/yap/Hack/stem-for-tomorrow/evidence/slice/amba-condensation.txt",
+      "pages_inspected": [3, 4],
+      "attribution": "Table 1 calculations attributed to Anderson Energy Efficiency; citation 15 describes private communication. The table itself is publicly published."
+    },
+    "sre": {
+      "title": "SRE Condensation Risk Analysis: Golding Homes, 63-79 London Road, Maidstone; version 2 revision A, 29 August 2025",
+      "url": "https://docs.planning.org.uk/20251107/28/T45WB7TYGB700/035nnrrw3jzn3l94.pdf",
+      "http_status": 200,
+      "local_pdf": "/home/yap/Hack/stem-for-tomorrow/evidence/slice/planning-condensation.pdf",
+      "local_text": "/home/yap/Hack/stem-for-tomorrow/evidence/slice/planning-condensation.txt",
+      "pages_inspected": [1, 2, 15, 16, 17, 26, 36, 46],
+      "independence_warning": "Wall Types 1 and 4 below are genuinely different published designs, but from the same commission and publication. Do not count them as independent source documents."
+    },
+    "spab": {
+      "title": "SPAB Hygrothermal Modelling: Interim Report, D. Browne, October 2012",
+      "url": "https://www.spab.org.uk/sites/default/files/documents/MainSociety/Advice/SPAB%20Hygrothermal%20Modelling%20Report%2031.pdf",
+      "http_status": 200,
+      "local_pdf": "/home/yap/Hack/stem-for-tomorrow/evidence/slice/spab-hygrothermal.pdf",
+      "local_text": "/home/yap/Hack/stem-for-tomorrow/evidence/slice/spab-hygrothermal.txt",
+      "page_numbering": "PDF page = printed page + 5 for cited body pages; Figure 7 is PDF page 41 / printed page 36."
+    }
+  },
+  "fixtures": [
+    {
+      "id": "physibel-b19-interior-insulation",
+      "source_id": "physibel",
+      "classification": "exact_published_single_condition_worked_example",
+      "negative": false,
+      "negative_note": "This is an accuracy reference that does predict condensation, not an invalid-input fixture.",
+      "support": [
+        {
+          "pdf_page": 1,
+          "quote": "Assume a brick wall with interior insulation (Figure 1) with an outdoors environment with temperature 0°C and relative humidity 90 % and an indoors environment with temperature 20°C and relative humidity 60 %."
+        },
+        {
+          "pdf_page": 2,
+          "figure": 2,
+          "description": "Spreadsheet image: d [m] 0.30, 0.10, 0.01; lambda 1.000, 0.033, 0.500; mu 20, 1, 10 for brickwork, mineral wool, gypsum respectively."
+        }
+      ],
+      "layers": [
+        {"material": "brickwork", "thickness_mm": 300, "lambda_W_mK": 1, "mu": 20},
+        {"material": "mineral wool", "thickness_mm": 100, "lambda_W_mK": 0.033, "mu": 1},
+        {"material": "gypsum", "thickness_mm": 10, "lambda_W_mK": 0.5, "mu": 10}
+      ],
+      "conditions": {
+        "indoor_temperature_C": 20,
+        "indoor_RH_percent": 60,
+        "outdoor_temperature_C": 0,
+        "outdoor_RH_percent": 90,
+        "Rse_m2K_W": 0.04,
+        "Rsi_m2K_W": 0.13,
+        "sd_exterior_film_m": 0.0014,
+        "sd_interior_film_m": 0.0084,
+        "monthly_climate": null,
+        "assumptions": []
+      },
+      "published_reference_only": {
+        "location_order": ["outdoor air", "outer brick face", "brick/mineral wool", "mineral wool/gypsum", "inner gypsum face", "indoor air"],
+        "temperature_C": [0, 0.2, 1.9, 19.1, 19.3, 20],
+        "uncorrected_vapour_pressure_Pa": [550, 550, 1373, 1387, 1400, 1402],
+        "saturation_pressure_Pa": [611, 620, 701, 2209, 2237, 2336],
+        "corrected_vapour_pressure_Pa": [550, 550, 701, 1038, 1374, 1402],
+        "condensing_interface": "brickwork/mineral wool",
+        "U_W_m2K": 0.284,
+        "annual_condensation_or_drying": null
+      },
+      "readiness": "Complete source for a single-condition solver reproduction including vapour films; not a published annual benchmark or an exact catalogue-picker run."
+    },
+    {
+      "id": "amba-brick-veneer-fibreglass",
+      "source_id": "amba",
+      "classification": "exact_published_condensation_screen_with_incomplete_app_inputs",
+      "negative": true,
+      "negative_kind": "published condensation-positive wall, not invalid indoor RH",
+      "support": [
+        {
+          "pdf_page": 4,
+          "table": 1,
+          "quote": "Table 1: Steady state interstitial condensation risk analysis according to ISO 13788:2012. Calculations by Anderson Energy Efficiency"
+        },
+        {
+          "pdf_page": 4,
+          "table": 1,
+          "description": "Rows explicitly label Brickwork (110mm), Cavity (50mm), Vapour Permeable Membrane, FG batts (R-2.5 HD) (90mm), Plasterboard (10mm). Condensation column says Yes for brickwork, cavity, membrane and batts, No for plasterboard."
+        }
+      ],
+      "layers": [
+        {"material": "brickwork", "thickness_mm": 110, "vapour_resistance_MNs_g": 5.5},
+        {"material": "cavity", "thickness_mm": 50, "vapour_resistance_MNs_g": 0},
+        {"material": "vapour permeable membrane", "thickness_mm": null, "vapour_resistance_MNs_g": 0.13},
+        {"material": "high-density fibreglass batts between 90 mm timber studs", "thickness_mm": 90, "thermal_R_m2K_W": 2.5, "vapour_resistance_MNs_g": 0.45},
+        {"material": "plasterboard", "thickness_mm": 10, "vapour_resistance_MNs_g": 0.45}
+      ],
+      "conditions": {
+        "indoor_temperature_C": 20,
+        "indoor_vapour_pressure_kPa": 1.29,
+        "indoor_saturation_pressure_kPa": 2.34,
+        "indoor_RH_percent": null,
+        "outdoor_temperature_C": 6,
+        "outdoor_vapour_pressure_kPa": 0.89,
+        "outdoor_saturation_pressure_kPa": 0.94,
+        "outdoor_RH_percent": null,
+        "source_context": "Low-occupancy brick-veneer residential building, cold or temperate climate; footnote identifies NCC 2019 climate zone 6, e.g. Melbourne.",
+        "monthly_climate": null,
+        "assumptions": [],
+        "conversion_note": "RH could be derived from the published rounded pressures, but is not explicitly reported; no rounded quotient is presented here as an exact source input."
+      },
+      "published_reference_only": {
+        "brickwork_row": {"interface_temperature_C": 6.2, "calculated_vapour_pressure_kPa": 1.22, "saturated_vapour_pressure_kPa": 0.95, "condensation": "Yes"},
+        "plasterboard_row": {"interface_temperature_C": 18.9, "calculated_vapour_pressure_kPa": 1.29, "saturated_vapour_pressure_kPa": 2.18, "condensation": "No"},
+        "annual_condensation_or_drying": null,
+        "warning": "The table's calculated pressures exceed saturation; do not compare them to a condensation-corrected pressure hull as though they were the same output."
+      },
+      "readiness": "Not directly runnable faithfully in a material/thickness-only editor: membrane thickness, cavity thermal treatment and complete lambda/mu mappings are unresolved. Do not delete the membrane, replace air with a solid, or treat the framed wall as a whole-wall 1-D result."
+    },
+    {
+      "id": "sre-maidstone-wall-type-1",
+      "source_id": "sre",
+      "classification": "exact_published_dimensions_transient_case_requires_explicit_glaser_adaptation",
+      "negative": false,
+      "support": [
+        {"pdf_page": 17, "figure": 5, "description": "External Wall Type 1 material list, exterior to interior: Solid Brick Masonry 0.215 m; Lime Plaster (stucco, A-value: 3.0 kg/m2h0.5) 0.015 m; Mineral Wool (heat cond.: 0.04 W/mK) 0.05 m; Gypsum Board 0.013 m."},
+        {"pdf_page": 17, "quote": "The model of the proposed wall build-up is analysed under the London City weather file and humidity class 2, as described in Section 1.2.1."}
+      ],
+      "layers": [
+        {"material": "solid brick masonry", "thickness_mm": 215},
+        {"material": "lime plaster (stucco)", "thickness_mm": 15},
+        {"material": "mineral wool", "thickness_mm": 50, "lambda_W_mK": 0.04},
+        {"material": "gypsum board", "thickness_mm": 13}
+      ],
+      "conditions": {
+        "indoor_temperature_C": 20,
+        "indoor_RH_percent": null,
+        "indoor_humidity_model": "ISO 13788 Humidity Class 2",
+        "weather_file": "London City_Oiko.TMY.epw",
+        "orientation": "Southwest",
+        "calculation_period": "2025-2035, 10 years",
+        "condition_source": "PDF page 15 Table 3",
+        "monthly_climate": null,
+        "assumptions": []
+      },
+      "published_reference_only": {"method": "WUFI Pro transient simulation", "U_W_m2K": 0.548, "Glaser_expected_output": null},
+      "readiness": "Good fully dimensioned four-layer editor case after independently sourced material mapping and explicitly approved climate adaptation. WUFI outcome is not an expected Glaser verdict. Do not round 13 mm gypsum to 12.5 mm and call it exact."
+    },
+    {
+      "id": "sre-maidstone-wall-type-4",
+      "source_id": "sre",
+      "classification": "exact_published_dimensions_transient_case_requires_explicit_glaser_adaptation",
+      "negative": false,
+      "support": [
+        {"pdf_page": 46, "figure": 47, "description": "External Wall Type 4 material list: Lime Mortar, fine 0.025 m; Concrete Blocks, pumice aggregate 0.1 m; Mineral Wool (heat cond.: 0.04 W/mK) 0.07 m; Concrete Blocks, pumice aggregate 0.1 m; Mineral Wool (heat cond.: 0.04 W/mK) 0.05 m; Gypsum Board 0.013 m."},
+        {"pdf_page": 46, "quote": "The model of the proposed wall build-up is analysed under the London City weather file and humidity class 2, as described in Section 1.2.1."}
+      ],
+      "layers": [
+        {"material": "lime mortar, fine", "thickness_mm": 25},
+        {"material": "concrete blocks, pumice aggregate", "thickness_mm": 100},
+        {"material": "mineral wool", "thickness_mm": 70, "lambda_W_mK": 0.04},
+        {"material": "concrete blocks, pumice aggregate", "thickness_mm": 100},
+        {"material": "mineral wool", "thickness_mm": 50, "lambda_W_mK": 0.04},
+        {"material": "gypsum board", "thickness_mm": 13}
+      ],
+      "conditions": {
+        "indoor_temperature_C": 20,
+        "indoor_RH_percent": null,
+        "indoor_humidity_model": "ISO 13788 Humidity Class 2",
+        "weather_file": "London City_Oiko.TMY.epw",
+        "orientation": "Southwest",
+        "calculation_period": "2025-2035, 10 years",
+        "condition_source": "PDF page 15 Table 3",
+        "monthly_climate": null,
+        "assumptions": []
+      },
+      "published_reference_only": {"method": "WUFI Pro transient simulation", "U_W_m2K": 0.234, "Glaser_expected_output": null},
+      "readiness": "Fully dimensioned six-layer candidate; needs the correct pumice block and mortar mappings, not a generic brick substitution. Same publication as Type 1. Climate adaptation remains unresolved."
+    },
+    {
+      "id": "spab-abbeyforegate-woodfibre",
+      "source_id": "spab",
+      "classification": "published_measured_retrofit_and_transient_model_not_exact_glaser_fixture",
+      "negative": false,
+      "support": [
+        {"pdf_page": 38, "printed_page": 33, "quote": "Curiously, the thickness of the brick wall is actually between 362mm and 377mm"},
+        {"pdf_page": 41, "printed_page": 36, "quote": "After the refurbishment has taken place the wall has an additional 40mm of woodfibre insulation on the inside (Fig. 7). This is split into two layers, one of 5mm and another of 35mm"},
+        {"pdf_page": 41, "printed_page": 36, "figure": 7, "description": "Exterior-to-interior model diagram represents masonry as brick/mortar bands 96/44/96/44/96 mm, then a narrow lime-plaster layer, 5 and 35 mm woodfibre subdivisions, and 12 mm internal lime plaster. The crowded narrow plaster dimension is not accepted here without a higher-resolution check."},
+        {"pdf_page": 56, "printed_page": 51, "table": 7, "description": "Reference internal climate characteristics: approximate internal temperature 16 C; 0.92 air changes per hour including chimney; volume 134 m3; 1 occupant."}
+      ],
+      "layers": [
+        {"material": "solid brick masonry (model band)", "thickness_mm": 96},
+        {"material": "lime plaster used to represent mortar (model band)", "thickness_mm": 44},
+        {"material": "solid brick masonry (model band)", "thickness_mm": 96},
+        {"material": "lime plaster used to represent mortar (model band)", "thickness_mm": 44},
+        {"material": "solid brick masonry (model band)", "thickness_mm": 96},
+        {"material": "lime plaster behind woodfibre", "thickness_mm": null, "note": "Narrow dimension overlaps adjacent labels in Figure 7; do not guess."},
+        {"material": "woodfibre board insulation, interface monitoring subdivision", "thickness_mm": 5},
+        {"material": "woodfibre board insulation", "thickness_mm": 35},
+        {"material": "lime plaster internal finish", "thickness_mm": 12}
+      ],
+      "conditions": {
+        "reference_indoor_temperature_C_approximate": 16,
+        "indoor_RH_percent": null,
+        "indoor_model": "ASHRAE 160P, reference Case 1; Table 8 also lists other explicitly published scenarios",
+        "external_climate": "Synthetic Shrewsbury data created in Meteonorm 6, WAC format; Case 1 applies the published +2 C external temperature shift",
+        "condition_sources": "PDF pages 56-57 / printed pages 51-52, Tables 6-8",
+        "monthly_climate": null,
+        "assumptions": []
+      },
+      "published_reference_only": {
+        "method": "WUFI Pro 5.1, south-facing ground-floor wall",
+        "quote_location": "PDF page 63 / printed page 58",
+        "quote": "Case 1 rises to 87% in winter and is over 80% for more than half the year.",
+        "quantity": "Relative humidity in the 5 mm woodfibre layer at the masonry interface, NOT indoor room RH",
+        "Glaser_expected_output": null
+      },
+      "readiness": "Useful authentic woodfibre/lime retrofit provenance, but not complete runnable inputs. Confirm the narrow plaster dimension and retain the distinction between measured masonry and the source's artificial 1-D mortar bands. Do not relabel a simplified 377 mm brick / 40 mm woodfibre / 12 mm lime stack as the exact published simulation."
+    }
+  ],
+  "contract_boundary_adaptation": {
+    "id": "physibel-derived-indoor-rh-95",
+    "classification": "contract_defined_synthetic_negative_not_independent_published_case",
+    "base_fixture": "physibel-b19-interior-insulation",
+    "proposed_mutation": {"indoor_RH_percent": 95},
+    "authorization_source": "/home/yap/Hack/stem-for-tomorrow/contracts/slice.md:132-135",
+    "published_source_permits_this_as_its_own_worked_example": false,
+    "included_in_published_case_count": false,
+    "expected_behavior_source": "The local contract requires refusal with an explanation and next step. This is a UI validation expectation, not a predicted physical outcome.",
+    "physics_expected_output": null,
+    "gap": "No independently published 95% indoor-RH wall worked example, or universal Glaser 95% indoor validity cutoff, was verified in this bounded research. Do not confuse AMBA's high outdoor humidity or SPAB's 95% interface criterion with 95% indoor RH."
+  },
+  "additional_verified_leads_not_counted": [
+    {
+      "source_id": "sre",
+      "pdf_page": 26,
+      "figure": 19,
+      "name": "External Wall Type 2",
+      "layers_mm_outside_to_inside": [
+        {"material": "solid brick masonry", "thickness_mm": 215},
+        {"material": "Air Layer 10 mm; metallic", "thickness_mm": 10},
+        {"material": "mineral wool", "thickness_mm": 50},
+        {"material": "gypsum board", "thickness_mm": 13}
+      ],
+      "reason_not_selected": "Same practitioner publication and explicit air-layer treatment needed."
+    },
+    {
+      "source_id": "sre",
+      "pdf_page": 36,
+      "figure": 33,
+      "name": "External Wall Type 3",
+      "layers_mm_outside_to_inside": [
+        {"material": "lime mortar, fine", "thickness_mm": 25},
+        {"material": "lime plaster (stucco)", "thickness_mm": 15},
+        {"material": "solid brick masonry", "thickness_mm": 215},
+        {"material": "lime plaster (stucco)", "thickness_mm": 15},
+        {"material": "mineral wool", "thickness_mm": 50},
+        {"material": "gypsum board", "thickness_mm": 13}
+      ],
+      "reason_not_selected": "Good exterior-layer editor alternative but shares the same source and climate limitations as Types 1 and 4."
+    },
+    {
+      "source_id": "amba",
+      "pdf_page": 4,
+      "table": 2,
+      "name": "Continuous foil-faced PIR alternative",
+      "quoted_rows": ["Brickwork (2.75kg)", "Cavity (50mm)", "Foil Faced PIR Board (20mm)", "Cavity (70mm)", "Plasterboard (10mm)"],
+      "reason_not_selected": "Brickwork row reports mass, not thickness; do not silently inherit 110 mm from Table 1. Same publication and cavity treatment unresolved."
+    }
+  ],
+  "existing_product_case_warning": {
+    "source_url": "https://www.greenbuildingadvisor.com/question/brick-house-insulation",
+    "http_status": 200,
+    "verified_source_quotes": [
+      "I planned to install 2 inch of polyiso board R13 (cut and cobble method) and 3.5 inches of Roxul R15",
+      "so the wall is brick veneer, then air gap, then another layer of brick veneer, air gap, and plaster walls mounted without framing"
+    ],
+    "quote_locations": "Owner's 2018-01-01 reply #11 and 2018-02-23 reply #16 respectively",
+    "finding": "The owner revised the initially assumed construction after taking possession. This thread does not source 215 mm solid brick + 60 mm PIR + 12.5 mm board at 20 C / 55% RH. Those product inputs remain a project-defined representative scenario, not an exact transcription of this practitioner case."
+  },
+  "unresolved": [
+    "Five independently published, fully specified runnable monthly cases were not established. Four source publications support the five candidate records above.",
+    "Only Physibel provides a complete exact single-condition Glaser reference in this set. Its annual outputs are not published.",
+    "To run the WUFI-derived dimensions in the app, obtain or explicitly approve a labelled climate adaptation rather than imply that BRE London monthly means reproduce London City TMY or Shrewsbury Meteonorm.",
+    "No catalogue substitutions, missing layer dimensions, fixed room RH values, expected annual results or pass/fail grades were invented.",
+    "The AMBA condensation-positive case supplies a real negative screening example, but not the contract's 95% indoor-RH refusal case."
+  ]
+}

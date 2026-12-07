@@ -1,0 +1,279 @@
+                                                          technical data sheet
+
+STEICOtherm dry
+Rigid wood fibre insulation
+
+
+
+
+                                                     Rigid wood fibre insulation board for a wide range of applications in the building
+                                                     envelope
+
+                                                     • Very good insulating properties in winter
+                                                     • Ideal as above rafter insulation in combination with a STEICO sheathing board
+                                                     • Lightweight yet stable insulation boards
+                                                     • Diffusion-open for increased structural safety
+                                                     • Wood from responsible forestry - PEFC certified
+
+
+
+
+                          Application area
+
+
+
+
+• Stable thermal insulation for fully supported applications in roof
+  and wall areas, can be used in combination with a sarking board or
+  underlay membrane
+• Stable insulation material for floor structures
+
+
+
+                                                                Technical data
+
+ Produced and supervised according to                                      EN 13171
+                                                                           WF – EN 13171 – T5 – WS1,0 – MU3 – CS(10\Y)50 – DS(70,90)3
+ Board designation
+                                                                           – TR10
+ Fire class (RTF) according to EN 13501-1                                  E
+ Permanent temperature range                                               ≤ 100 °C
+ Declared thermal conductivity                                             0.037 W/(m*K)
+ Density                                                                   ~ 110 kg/m³
+ Water vapour diffusion resistance factor µ                                3
+ Short-term water absorption                                               ≤ 1.0 kg/m²
+ Specific heat capacity                                                    2,100 J/(kg*K)
+ Compressive strength at 10% compression δ10                               0.05 N/mm²
+ Compression strength                                                      ≥ 50 kPa
+ Tensile strength perpendicular to face                                    ~ 10 kPa
+ Manufacturing process                                                     dry process / utilisation polyurethane resin for panel bonding
+ Ingredients                                                               wood fibre, polyurethane resin, paraffin wax
+ Declared level of airflow resistance                                      ≥5 (kPa*s)/m²
+
+
+
+
+                      Date: 2026-11-11      Version: 20    Regional document validity: GBR, IRL       Caption see last page
+
+
+
+
+                                                              www.steico.com
+                                                         technical data sheet
+
+STEICOtherm dry
+Rigid wood fibre insulation
+
+
+
+
+                                                         Additional technical data
+
+
+                Thickness [mm]                      Declared thermal resistance [(m²*K)/W]                                    sd value [m]
+
+                      40                                                 1.05                                                    0.12
+                      60                                                 1.60                                                    0.18
+                      80                                                 2.15                                                    0.24
+                     100                                                 2.70                                                    0.30
+
+
+
+                                                                 Bonded carbon
+
+CO2-storage
+
+During growth, trees absorb carbon dioxide (CO2) and split the molecule into carbon (C) and oxygen (O2). The carbon is bound in the wood. The
+amount of bound carbon (C) is therefore also referred to as CO2 equivalent (CO2eq). As long as the wood is used in the form of wood products,
+the carbon remains bound and is removed from the atmosphere.
+
+ Biogenic carbon content in the product according to EN 15804+A2                approx. 185 kg CO₂eq/m³
+
+
+
+                                                                Forms of delivery
+
+Handy formats
+
+   Thickness                                                        Number/pal.          Coverage/pal.
+                 Edge profile    Length [mm]      Width [mm]
+     [mm]                                                             [pcs.]              gross [m2]
+      40                 SE         1350                 600               56               45.360
+      60                 SE         1350                 600               38               30.780
+      80                 SE         1350                 600                                                    28              22.680
+     100                 SE         1350                 600               22               17.820
+
+
+
+                                                               Weight and packing
+
+Handy formats
+
+                                                                                                pac./pal.
+                                                                                                                pac./pal.        pac./pal.
+  Thickness                                                    Weight/m²    Weight/pcs.          paper/                                        Weight./pal.
+               Edge profile Length [mm] Width [mm]                                                             plastic (ap-      wood (ap-
+    [mm]                                                         [kg]          [kg]            cardboard                                      (approx.) [kg]
+                                                                                                                prox) [kg]       prox) [kg]
+                                                                                              (approx) [kg]
+     40             SE           1350           600              4.40              3.6            0.10               1.0            20.3          230
+     60             SE           1350           600              6.60              5.3            0.10               1.0            20.3          225
+     80             SE           1350           600              8.80              7.1            0.05               1.0            20.3          220
+     100            SE           1350           600              11.00             8.9            0.05               1.0            20.3          215
+
+
+
+
+                     Date: 2026-11-11      Version: 20     Regional document validity: GBR, IRL               Caption see last page
+
+
+
+
+                                                                www.steico.com
+                                                         technical data sheet
+
+STEICOtherm dry
+Rigid wood fibre insulation
+
+
+
+
+                                                                      Notes
+
+Storage                                                                   Occupational health and safety
+
+• Store wood fibre boards horizontally, flat and dry                      • Legally valid accident prevention regulations must be observed (fall
+• Protect edges from damage                                                 protection!)
+• Only remove the film packaging when the ambient climate is dry          • HSE guidance on the safe cutting of timber and the management of
+  and keep the pallet packing label                                         wood dust should be followed
+• Maximum stacking height: 2 pallets                                      • The installation of STEICOtherm dry is not permitted on roofs wit-
+                                                                            hout a full-surface, or boarded support structure
+Disposal                                                                  • To ensure that the roof can be walked on sufficiently, it is recom-
+                                                                            mended that the water-bearing layer is laid at the same time as the
+Waste cuttings:                                                             corresponding battens.
+• Waste code according to 2014/955/EU: 03 01 05
+                                                                          Building moisture
+Dismantling:
+• Waste code according to 2014/955/EU: 17 02 01                           • Condensation on the side of the panel facing the room during the
+                                                                            construction phase disrupts (hinders) the diffusion flow.
+Cutting                                                                   • Excess moisture caused by e.g. fresh screed, plaster, or paint must
+                                                                            be removed by ventilation
+• The boards can be cut to size using the STEICOisoflex cut combi         • Dry air must be ensured inside the building during the construction
+  cutting table or a band saw, circular saw, jigsaw and other wood-         phase.
+  cutting tools.
+
+
+
+                                                                 Installation
+
+Installation roof area
+
+• The STEICOtherm dry must be backed with a full-surface wooden substrate in the roof area
+• STEICOtherm dry always requires an additional layer as a water-bearing layer, in the form of a water-repellent rigid underlay board or a diffusi-
+  on-open underlay membrane.
+
+
+
+Installation wall area
+
+• For ventilated facades, STEICOtherm dry always requires an additional water-bearing layer in the form of a water-repellent rigid underlay board
+  or a diffusion-open sarking membrane.
+• When STEICO therm dry is used for open facades, a diffusion open membrane must be used
+
+
+
+Installation in floor systems
+
+• When laying on mineral substrates, a separating layer is recommended. This protects the wood fibreboard from rising residual moisture.
+• Installation on full-surface substrate
+• The product must be laid in a bond. (min. offset 250 mm)
+• We recommend STEICOsoundstrip as edge insulation strips for rising building components.
+• When used in combination with wet screed, a separating layer must be planned.
+• The local fire protection requirements must be observed in the area of the chimney and heating systems. (Observe clearances)
+
+
+
+                                               Certificates and quality management
+
+
+
+
+                      Date: 2026-11-11     Version: 20    Regional document validity: GBR, IRL        Caption see last page
+
+
+
+
+                                                              www.steico.com
+                                                         technical data sheet
+
+STEICOtherm dry
+Rigid wood fibre insulation
+
+
+
+
+                                                                      Caption
+
+other abbreviations
+
+pal. Pallet                                      IRL Ireland
+T&G Tongue and Groove                            GBR Great Britain
+pac. Packaging
+approx. Approximately
+SE square edge
+Pcs. Pieces
+
+
+
+
+                                                                 Compliance
+
+Responsible for content
+STEICO UK Ltd
+Unit 3 Eden Brae Business Park, Dunstable Road
+Caddington LU1 4FF
+Great Britain
+Web: www.steico.com
+Mail: info@steico.com
+
+
+Version: 20
+Date: 2026-11-11
+
+
+Liability disclaimer
+The contents of this document have been compiled with the utmost care. However, applicable standards and regulations can change. STEICO
+accepts no liability for the accuracy, completeness and current applicability of the standards and regulations presented. Always check complian-
+ce with standards and regulations and the suitability of our products for the specific intended use, and make any necessary adjustments during
+installation.
+
+
+STEICO accepts no responsibility for the completeness, accuracy or quality of information provided by third parties.
+
+
+STEICO products are intended for specification and installation by suitably qualified and experienced construction professionals in accordance
+with applicable building regulations and industry standards. Installation must be carried out in line with STEICO technical guidance, relevant
+European Technical Assessment (ETA) requirements, local building regulations, and all applicable statutory legislation in the country of use.
+
+
+Regional document validity: GBR, IRL
+
+
+*Additional Validity Information
+The contents of this document have been prepared in consideration of European product standards and provide a general overview of compo-
+nent structures, construction methods, and installation. Local applicable regulations have not been considered.
+
+
+The most recent version of this document applies. This version can be found at:
+www.steico.com/tds_steicothermdry_gbr-irl_en
+
+
+
+
+                       Date: 2026-11-11    Version: 20    Regional document validity: GBR, IRL         Caption see last page
+
+
+
+
+                                                               www.steico.com
+

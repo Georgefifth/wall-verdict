@@ -1,0 +1,12 @@
+{
+  "id": "eota-mineral-wool",
+  "url": "https://www.eota.eu/download?file=/2016/16-04-0729/for%20ojeu/ead%20040729-00-1201_ojeu2020.pdf",
+  "finalUrl": "https://www.eota.eu/download?file=/2016/16-04-0729/for%20ojeu/ead%20040729-00-1201_ojeu2020.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:36:34.519583+00:00",
+  "bytes": 756105,
+  "contentType": "application/pdf",
+  "sha256": "c008cd98fd4017dfaf400941a8b78b0b43c108e4913da4b4231aedfed2958abe",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/eota-mineral-wool.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/eota-mineral-wool.txt"
+}

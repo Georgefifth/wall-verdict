@@ -1,0 +1,12 @@
+{
+  "id": "verified-hemp",
+  "url": "https://www.thermo-hanf.de/wp-content/uploads/2026/02/260226_TDS_THERMO-HEMP-COMBI-JUTE-1.pdf",
+  "finalUrl": "https://www.thermo-hanf.de/wp-content/uploads/2026/02/260226_TDS_THERMO-HEMP-COMBI-JUTE-1.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:49:03.280435+00:00",
+  "bytes": 318511,
+  "contentType": "application/pdf",
+  "sha256": "51d02c23e983cde2914852d027bbc49ed2e2a652571e2be7fbdb4ed1bcf6750e",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-hemp.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-hemp.txt"
+}

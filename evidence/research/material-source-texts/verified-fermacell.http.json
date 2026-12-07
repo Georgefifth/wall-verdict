@@ -1,0 +1,12 @@
+{
+  "id": "verified-fermacell",
+  "url": "https://www.fermacell.com/eu-en/products/wall-solutions/gypsum-fibreboard",
+  "finalUrl": "https://www.fermacell.com/eu-en/products/wall-solutions/gypsum-fibreboard",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:48:09.909107+00:00",
+  "bytes": 404566,
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "2fde5747165f5dbe3061dd998ecfb496ba971df1ccbcf9559d4c24287c6abf2e",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-fermacell.html",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-fermacell.txt"
+}

@@ -1,0 +1,351 @@
+ENVIRONMENTAL PRODUCT DECLARATION
+as per ISO 14025 and EN 15804
+
+Owner of the Declaration   Türk Ytong Sanayi A.Ş.
+Programme holder           Institut Bauen und Umwelt e.V. (IBU)
+Publisher                  Institut Bauen und Umwelt e.V. (IBU)
+Declaration number         EPD-YTO-20150044-IAD1-EN
+Issue date                 22.04.2015
+Valid to                   21.04.2020
+
+Ytong® Autoclaved Aerated Concrete
+
+
+TÜRK YTONG SANAYİ A.Ş.
+
+
+
+
+www.bau-umwelt.com / https://epd-online.com
+General Information
+
+    Türk Ytong Sanayi A.Ş.                                             Ytong® Autoclaved Aerated
+                                                                       Concrete
+    Programme holder                                                   Owner of the Declaration
+    IBU - Institut Bauen und Umwelt e.V.                               Türk Ytong Sanayi A.Ş.
+    Panoramastr. 1                                                     Central Production Site – Pendik Factory
+    10178 Berlin                                                       Pendik, 34899, Istanbul / TURKEY
+    Germany
+
+    Declaration number                                                 Declared product / Declared unit
+    EPD-YTO-20150044-IAD1-EN                                            Autoclaved Aerated Concrete Block / 1 cubic meter
+                                                                       (m3)
+    This Declaration is based on the Product                           Scope:
+    Category Rules:                                                    This Life Cycle Assessment study is carried out
+    Aerated concrete, 07.2014                                          for Autoclaved Aerated Concrete (AAC) Blocks
+    (PCR tested and approved by the SVR)                               produced in the manufacturing plant of TURK YTONG
+                                                                       located in Pendik, Antalya, Bilecik and Trakya, Turkey.
+    Issue date                                                         This EPD is prepared as an average EPD for
+    22.04.2015                                                         Autoclaved Aerated Concrete Blocks product group
+                                                                       manufactured in these plants. The data used in this
+                                                                       study is collected from four manufacturing facilities and
+    Valid to                                                           a weighted average is calculated as an annual
+    21.04.2020                                                         representative value for the year 2013.The owner of
+                                                                       the declaration shall be liable for the underlying
+                                                                       information and evidence; the IBU shall not be liable
+                                                                       with respect to manufacturer information, life cycle
+                                                                       assessment data and evidences.
+                                                                       Verification
+                                                                         The CEN Norm /EN 15804/ serves as the core PCR
+                                                                               Independent verification of the declaration
+                                                                                      according to /ISO 14025/
+    Prof. Dr.-Ing. Horst J. Bossenmayer                                                  internally              x   externally
+    (President of Institut Bauen und Umwelt e.V.)
+
+
+
+
+    Dr. Burkhart Lehmann                                               Mr Olivier Muller
+    (Managing Director IBU)                                            (Independent verifier appointed by SVR)
+
+
+
+Product
+Product description                                                 approximately 12 bar pressure in steam pressure
+The products mentioned are unreinforced building                    kettles or autoclaves, as they are called. The used
+blocks in various formats made of autoclaved aerated                substances create calcium hydro silicates, which
+concrete /TS EN 771-4: 2011/. AAC belongs to the                    correspond to the naturally occurring mineral
+porous steam-cured light-weight concrete group.                     tobermorite. The reaction of the material is complete
+                                                                    when removed from the autoclave. Therefore, the
+The ground quartzite is mixed with gypsum, cement,                  reaction does not take as long as the hardening of
+quicklime and recycled AAC materials (slurry and                    concrete. Once the steaming process is complete, the
+powder) that has been reduced to small pieces, adding               steam is used for other autoclave cycles. AAC blocks
+water and aluminum powder, in a mixer, until it                     are then piled onto wooden pallets and shrink-wrapped
+becomes a watery suspension. It is then poured into a               in polyethylene wrap.
+casting mould. The aluminum reacts in an alkaline
+milieu. Thus, gaseous hydrogen is formed which
+creates pores in the mass and escapes without leaving               Application
+any residue. The pores usually have a diameter 0.5-                 Unreinforced AAC building blocks are used for brick-
+1.5 mm and are filled exclusively with air. After setting           laid, monolithic, load bearing and non-loadbearing infill
+once, semisolid raw blocks are created, from which the              walls. As intended, direct contact with ground water is
+autoclaved aerated concrete building components are                 avoided thanks to the constructional features.
+then cut with high precision.
+
+The formation of the final qualities of the building
+component occurs during the subsequent steam-curing
+over 5 to 12 hours at approximately 190˚ C with
+
+2                               Environmental Product Declaration TURK YTONG Sanayi A.S. – Ytong® Autoclaved Aerated Concrete
+Technical Data                                             Base materials / Ancillary materials
+AAC Ytong Blocks demonstrate the following
+constructional performance:                                  Name                              Value        Unit
+                                                             Quartzite                         45-65         %
+Constructional data
+Name                                  Value      Unit        Portland cement                   15-30         %
+Compressive strength >=               1.5 - 5  N/mm2         Gypsum                              2-5         %
+Gross density                       300 - 600  kg/m3         Quick Lime                         6-20         %
+Tensile strength                     0.24 - 1  N/mm2
+                                                             Aluminium powder                0.05-0.15       %
+Modulus of elasticity               750 - 2250 N/mm2
+                                     0.085 -                 Recycled Ytong Slurry             10-20         %
+Thermal conductivity                           W/(mK)        Recycled Ytong Powder              4-10         %
+                                       0.16
+Water vapour diffusion resistance
+                                       0,5        -
+factor acc. to EN 4108-4                                   In addition, 40-60% water is used (in relation to the
+Moisture content at 23 °C, 80%         4         M.-%      solid substances).
+Shrinkage as per ZA-PBP-07-01,
+modified EN 680 must be                                    Reference service life
+indicated; adherence to the            0.2       mm/m      AAC does not change once it leaves the autoclaves.
+shrinkage value of < 0.2 mm/m                              When used as intended, it is boundlessly stable.
+should be guaranteed                                       According to the Sustainable Building Guideline of IBU
+                                                           the average life expectancy of AAC is 100 years.
+
+                                                           In this study Reference Life Value is not taken into
+                                                           consideration during the calculations, since the system
+                                                           boundary of this EPD is cradle to gate.
+
+
+
+
+LCA: Calculation rules
+Declared Unit                                              System boundary
+According to the “PCR Guidance-Texts, the functional       Type of the EPD: cradle to gate
+unit for this product category is defined as 1 cubic
+meter (m3) of Autoclaved Aerated Concrete (AAC)            The system boundaries of this life cycle assessment
+Block. As a result of this, the life cycle assessment      study are considered as cradle to gate, since all the
+results are presented for 1 m3 of the analyzed product     modules except A1-A3 product stage are not declared
+group.                                                     within the scope of this study. This means the system
+                                                           boundary covers Ytong AAC Block products from
+Declared unit                                              extraction of raw material to the production of finished
+Name                                    Value     Unit     packed product at the factory gate (cradle to gate).
+Declared unit                              1      m3
+Gross density                            398     kg/m3     The product stage contains A1 (extraction, processing,
+Conversion factor to 1 kg               0.0025     -       production of raw materials), A2 (Transport to the
+                                                           manufacturer and internal transport) and A3
+                                                           (Manufacturing operations) modules. These are
+                                                           declared separately.
+
+
+
+
+3                      Environmental Product Declaration TURK YTONG Sanayi A.S. – Ytong® Autoclaved Aerated Concrete
+Figure 1: Process Flow of Ytong-AAC Block                 Comparability
+Production                                                Basically, a comparison or an evaluation of EPD data
+                                                          is only possible if all the data sets to be compared
+                                                          were created according to /EN 15804/ and the building
+                                                          context, respectively the product-specific
+                                                          characteristics of performance, are taken into account.
+
+
+LCA: Scenarios and additional technical information
+As stated in the system boundary chapter above, only
+A1, A2 and A3 modules are declared within the scope
+of this study.
+
+Therefore, there are no scenarios provided below
+regarding the other modules B1-B7, A4, A5, C1-C4
+and D.
+
+In this study, closed-loop recycling was used. Ytong
+plant utilizes recycled waste (slurry and powder)
+internally.
+
+
+
+
+4                     Environmental Product Declaration TURK YTONG Sanayi A.S. – Ytong® Autoclaved Aerated Concrete
+LCA: Results
+DESCRIPTION OF THE SYSTEM BOUNDARY (X = INCLUDED IN LCA; MND = MODULE NOT DECLARED)
+                                                                                                                                                                                                                                                  BENEFITS AND
+                                           CONSTRUCTI                                                                                                                                                                                                 LOADS
+    PRODUCT STAGE                          ON PROCESS                                               USE STAGE                                                                                 END OF LIFE STAGE                                    BEYOND THE
+                                              STAGE                                                                                                                                                                                                  SYSTEM
+                                                                                                                                                                                                                                                   BOUNDARIES
+
+
+
+
+                                                                                                                                           Operational energy
+                                           Transport from the
+
+
+
+
+                                                                                                                                                                                                                    Waste processing
+                                                                                                                                                                Operational water
+                                                                                                                         Refurbishment1)
+
+
+
+
+                                                                                                                                                                                    De-construction
+                                             gate to the site
+
+
+
+
+                                                                                                         Replacement1)
+                           Manufacturing
+Raw material
+
+
+
+
+                                                                                 Maintenance
+
+
+
+
+                                                                                                                                                                                                                                                   Recycling-
+                                                                                                                                                                                                                                                   Recovery-
+                                                                                                                                                                                      demolition
+                                                                Assembly
+               Transport
+
+
+
+
+                                                                                                                                                                                                        Transport
+
+
+
+
+                                                                                                                                                                                                                                       Disposal
+
+
+
+
+                                                                                                                                                                                                                                                    potential
+                                                                                                                                                                                                                                                     Reuse-
+                                                                                               Repair
+  supply
+
+
+
+
+                                                                           Use
+
+
+
+
+                                                                                                                                                  use
+
+                                                                                                                                                                      use
+    A1         A2           A3                  A4              A5         B1     B2           B3         B4              B5                    B6                  B7                  C1              C2           C3                C4                D
+    X            X            X             MND MND MND MND MND MND MND MND MND MND MND MND MND                                                                                                                                                       MND
+RESULTS OF THE LCA - ENVIRONMENTAL IMPACT: AAC Blocks /1 m3
+                                               Parameter                                                 Unit                                           A1                                                    A2                                    A3
+
+                     Global warming potential                        [kg CO2-Eq.]                                                                 1.25E+2                                               4.72E+0                                   3.74E+1
+        Depletion potential of the stratospheric ozone layer      [kg CFC11-Eq.]                                                                  5.34E-6                                               3.28E-7                                   4.25E-7
+             Acidification potential of land and water               [kg SO2-Eq.]                                                                 3.23E-1                                               2.19E-2                                   1.40E-1
+                      Eutrophication potential                     [kg (PO4)3--Eq.]                                                               5.20E-2                                               4.97E-3                                   3.48E-2
+ Formation potential of tropospheric ozone photochemical oxidants [kg ethene-Eq.]                                                                 2.86E-2                                               7.08E-4                                   6.59E-3
+        Abiotic depletion potential for non-fossil resources          [kg Sb-Eq.]                                                                 5.90E-5                                               1.08E-5                                   4.00E-6
+          Abiotic depletion potential for fossil resources                [MJ]                                                                    4.17E+2                                               6.95E+1                                   4.48E+2
+RESULTS OF THE LCA - RESOURCE USE: AAC Blocks /1 m3
+                                                 Parameter                                              Unit                                   A1                                                       A2                                          A3
+              Renewable primary energy as energy carrier                                                [MJ]                               1.21E+1                                                    0.00E+0                                     0.00E+0
+        Renewable primary energy resources as material utilization                                      [MJ]                               0.00E+0                                                    0.00E+0                                     0.00E+0
+            Total use of renewable primary energy resources                                             [MJ]                               1.21E+1                                                    0.00E+0                                     0.00E+0
+            Non-renewable primary energy as energy carrier                                              [MJ]                               7.90E+2                                                    7.55E+1                                     4.65E+2
+          Non-renewable primary energy as material utilization                                          [MJ]                               0.00E+0                                                    0.00E+0                                     0.00E+0
+          Total use of non-renewable primary energy resources                                           [MJ]                               7.90E+2                                                    7.55E+1                                     4.65E+2
+                        Use of secondary material                                                        [kg]                                  -                                                          -                                           -
+                    Use of renewable secondary fuels                                                    [MJ]                                   -                                                          -                                           -
+                  Use of non-renewable secondary fuels                                                  [MJ]                                   -                                                          -                                           -
+                          Use of net fresh water                                                        [m³]                               4.18E-2                                                    1.61E-3                                     4.42E-1
+RESULTS OF THE LCA – OUTPUT FLOWS AND WASTE CATEGORIES:
+AAC Blocks /1 m3
+                                                 Parameter                                              Unit                                   A1                                                       A2                                          A3
+                            Hazardous waste disposed                                                     [kg]                                    -                                                        -                                       1.21E-1
+                           Non-hazardous waste disposed                                                  [kg]                                    -                                                        -                                       4.88E-1
+                            Radioactive waste disposed                                                   [kg]                                    -                                                        -                                          -
+                              Components for re-use                                                      [kg]                                    -                                                        -                                          -
+                               Materials for recycling                                                   [kg]                                    -                                                        -                                          -
+                            Materials for energy recovery                                                [kg]                                    -                                                        -                                          -
+                             Exported electrical energy                                                 [MJ]                                     -                                                        -                                          -
+                             Exported thermal energy                                                    [MJ]                                     -                                                        -                                          -
+
+
+
+
+5                                                        Environmental Product Declaration TURK YTONG Sanayi A.S. – Ytong® Autoclaved Aerated Concrete
+References
+PCR Part B                                                 TURKAK
+Institut Bauen und Umwelt e.V., Berlin (pub.): Product     Turkish Accredidation Agency:
+Category Rules for Construction Products from the          http://www.turkak.org.tr/TURKAKSITE/Default_eng.asp
+range of Environmental Product Declarations of Institut    x
+Bauen und Umwelt (IBU), Part B: Requirements on the
+EPD for Aerated concrete, 12.07.2014                       1999/31/EC and 2003/33/EC:
+www.bau-umwelt.de                                          Council Directive on the Landfill of Waste /1999/31/EC/
+                                                           and the related Council Decision /2003/33/EC/
+EN 4108-4
+Thermal insulation and energy economy in buildings -       Institut Bauen und Umwelt
+Part 4: Hygrothermal design values                         Institut Bauen und Umwelt e.V., Berlin(pub.):
+                                                           Generation of Environmental Product Declarations
+TS EN 771-4: 2011                                          (EPDs);
+Specification for masonry units - Part 4: Autoclaved
+aerated concrete masonry units                             General principles
+                                                           for the EPD range of Institut Bauen und Umwelt e.V.
+EN 680: 2005 / ZA-PBP 07 01                                (IBU), 2013/04
+Determination of the drying shrinkage of autoclaved        www.bau-umwelt.de
+aerated concrete
+                                                           ISO 14025
+SUSTAINABLE BUILDING GUIDELINE                             DIN EN ISO 14025:2011-10: Environmental labels and
+http://www.iisbe.org/iisbe/gbpn/documents/policies/gui     declarations — Type III environmental declarations —
+delines/Germany_guideline_SB.pdf                           Principles and procedures
+
+TAEK                                                       EN 15804
+Turkish Atomic Energy Authority:                           EN 15804:2012-04+A1 2013: Sustainability of
+http://www.taek.gov.tr/en/home.html                        construction works — Environmental Product
+                                                           Declarations — Core rules for the product category of
+                                                           construction products
+
+
+
+
+6                      Environmental Product Declaration TURK YTONG Sanayi A.S. – Ytong® Autoclaved Aerated Concrete
+Publisher
+Institut Bauen und Umwelt e.V.        Tel    +49 (0)30 3087748- 0
+Panoramastr. 1                        Fax    +49 (0)30 3087748- 29
+10178 Berlin                          Mail   info@bau-umwelt.com
+Germany                               Web    www.bau-umwelt.com
+
+
+
+
+Programme holder
+Institut Bauen und Umwelt e.V.        Tel    +49 (0)30 - 3087748- 0
+Panoramastr 1                         Fax    +49 (0)30 – 3087748 - 29
+10178 Berlin                          Mail   info@bau-umwelt.com
+Germany                               Web    www.bau-umwelt.com
+
+
+
+
+Author of the Life Cycle Assessment
+ALTENSIS                              Tel    + 90 216 410 61 35
+Kayisdagi Cad. Baris Sk. 2            Fax    + 90 216 410 61 53
+34750 Istanbul                        Mail   info@altensis.com
+Turkey                                Web    www.altensis.com
+
+
+
+Owner of the Declaration
+Türk Ytong Sanayi A.S.                Tel    +90 216396 66 00
+Pendik Ytong                          Fax    +90 216396 19 61
+34899 Istanbul                        Mail   ytong@ytong.com.tr
+Turkey                                Web    http://www.ytong.com.tr
+

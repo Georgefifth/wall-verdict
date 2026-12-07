@@ -1,0 +1,12 @@
+{
+  "id": "steico-studs-catalog",
+  "url": "https://www.steico.com/uk/products/insulation/insulation-between-studs/flexible-thermal-insulation",
+  "finalUrl": "https://www.steico.com/uk/products/insulation/insulation-between-studs/flexible-thermal-insulation",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:38:11.492066+00:00",
+  "bytes": 52941,
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "ba7c5704f35f894f49c80730f64e1079d23acea458863d5c3183bdf7caf94ff1",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/steico-studs-catalog.html",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/steico-studs-catalog.txt"
+}

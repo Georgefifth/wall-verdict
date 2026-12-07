@@ -1,0 +1,12 @@
+{
+  "id": "knauf-range",
+  "url": "https://knauf.com/api/download-center/v1/assets/10f76a14-9114-4a6a-805d-d67346fa5a36?download=true&country=gb&locale=en-GB&tenant=knauf",
+  "finalUrl": "https://knauf.com/api/download-center/v1/assets/10f76a14-9114-4a6a-805d-d67346fa5a36?download=true&country=gb&locale=en-GB&tenant=knauf",
+  "httpStatus": 403,
+  "fetchedAt": "2026-12-07T15:37:22.735137+00:00",
+  "bytes": 5736,
+  "contentType": "text/html; charset=UTF-8",
+  "sha256": "b42054345065f514637ade3194eb6400ca492a3f2ff429b160e8645f2c302caa",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/knauf-range.html",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/knauf-range.txt"
+}

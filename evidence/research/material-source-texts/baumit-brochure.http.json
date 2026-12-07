@@ -1,0 +1,12 @@
+{
+  "id": "baumit-brochure",
+  "url": "https://baumit.co.uk/files/uk/brochure/BAUMIT_2019_BROCHURE_ONLINE.pdf",
+  "finalUrl": "https://baumit.co.uk/files/uk/brochure/BAUMIT_2019_BROCHURE_ONLINE.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:36:37.756396+00:00",
+  "bytes": 26432404,
+  "contentType": "application/pdf",
+  "sha256": "a9ffffbb3df18b23bfc0239769e97a364998b3370dae8c5f3820c249b083e649",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/baumit-brochure.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/baumit-brochure.txt"
+}

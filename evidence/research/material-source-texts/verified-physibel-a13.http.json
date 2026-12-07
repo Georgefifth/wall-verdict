@@ -1,0 +1,12 @@
+{
+  "id": "verified-physibel-a13",
+  "url": "https://www.physibel.be/uploads/knowledge_bases/document/124/A13-Vapour_resistance_factor.pdf",
+  "finalUrl": "https://www.physibel.be/uploads/knowledge_bases/document/124/A13-Vapour_resistance_factor.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:43:12.876033+00:00",
+  "bytes": 627252,
+  "contentType": "application/pdf",
+  "sha256": "57465d00f3ef09ab086b182616150d6431007b4d40ad53831c201972e27e0717",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-physibel-a13.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-physibel-a13.txt"
+}

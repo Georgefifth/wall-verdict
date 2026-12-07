@@ -1,0 +1,12 @@
+{
+  "id": "verified-osb",
+  "url": "https://forest.one/media/sparsh/product_attachment/EGGER_-_OSB_TDS.pdf",
+  "finalUrl": "https://forest.one/media/sparsh/product_attachment/EGGER_-_OSB_TDS.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:46:37.025233+00:00",
+  "bytes": 147660,
+  "contentType": "application/pdf",
+  "sha256": "7e4f002f6f095b68bdce1f49798321e242ba27cc9683d36bd1aaefc7a95abac9",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-osb.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-osb.txt"
+}

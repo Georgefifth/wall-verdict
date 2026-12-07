@@ -1,0 +1,263 @@
+                                                                                                                           Product data sheet
+                                                                                                                                                            Stand: 18.09.26   Page: 1/4
+
+
+
+
+Rigips Die Leichte 25, MR Plasterboard
+(moisture resistant)
+
+
+
+                   ​
+
+
+
+
+Product description: Gypsum plasterboard acc. to DIN EN 520, type H2, moistureresistant, made of a special,
+reinforced gypsum core encased in cardboard.
+Area of application: For installation of wall- and ceiling systems usually without fire protection requirements e. g.
+in domestic bathrooms and similarly used rooms.
+
+
+
+
+The information in this publication is based on our current technical knowledge and experience. In view of the many factors that may affect processing and application of our products,
+these data do not relieve the users of our products from the responsibility of carrying out their own inspections and tests, as they only represent general guidelines. They neither
+do imply any legally binding assurance of certain properties or of suitability for a particular application. It is the responsibility of those to whom we supply our products to ensure
+that any proprietary rights and existing laws and regulations are observed. We reserve the right to modifications in the interests of technical advancement without prior notice.
+
+
+
+
+                              SAINT-GOBAIN RIGIPS GMBH • Willstätterstr. 60 • D-40549 Düsseldorf • Postfach 11 09 48 • D-40509 Düsseldorf
+                                          Tel +49 (0)211 5503-0 • Fax +49 (0)211 5503-208 • www.rigips.de • info@rigips.de
+                                                                                                                           Product data sheet
+                                                                                                                                                            Stand: 18.09.26   Page: 2/4
+
+
+
+
+​
+Technical specifications
+​
+​
+    Parameters                                                        Sign                   Value                             Unit                 Certification
+    Material
+    Type of material                                                                         gypsum plasterboard
+
+    Typesetting
+                                                                                             H2                                                     EN 520
+    Type
+                                                                                             GKBI                                                   DIN 18180
+
+    Building material class
+    Fire behaviour                                                                           A2-s1, d0                                              EN 13501-1
+
+    Edges
+    Longitudinal edge                                                                        VARIO
+
+    Transverse edge                                                                          SK_SKF
+
+    Dimensions
+    Thickness                                                         t                      25.0                              mm
+    Width                                                             w                      625                               mm                   EN 520
+    Length                                                            l                      2.000 / 2.500                     mm
+
+    Tolerances
+    Thickness                                                                                ±1                                mm
+
+    Width                                                                                    +0/-4                             mm
+                                                                                                                                                    EN 520
+    Length                                                                                   +0/-5                             mm
+
+    Perpendicularity:
+                                                                                             ≤2.5                              mm/m
+    deviation per meter of width
+
+    Nominal Weight
+    Surface-related mass                                              ≥                      17.0                              kg/m²                DIN 18180
+    Bulk density                                                      ≥                      680                               kg/m³                EN 520
+
+
+
+
+The information in this publication is based on our current technical knowledge and experience. In view of the many factors that may affect processing and application of our products,
+these data do not relieve the users of our products from the responsibility of carrying out their own inspections and tests, as they only represent general guidelines. They neither
+do imply any legally binding assurance of certain properties or of suitability for a particular application. It is the responsibility of those to whom we supply our products to ensure
+that any proprietary rights and existing laws and regulations are observed. We reserve the right to modifications in the interests of technical advancement without prior notice.
+
+
+
+
+                              SAINT-GOBAIN RIGIPS GMBH • Willstätterstr. 60 • D-40549 Düsseldorf • Postfach 11 09 48 • D-40509 Düsseldorf
+                                          Tel +49 (0)211 5503-0 • Fax +49 (0)211 5503-208 • www.rigips.de • info@rigips.de
+                                                                                                                           Product data sheet
+                                                                                                                                                            Stand: 18.09.26   Page: 3/4
+
+
+
+
+    Parameters                                                        Sign                   Value                             Unit                 Certification
+​
+    Characteristic strength values
+    Bending fracture load -
+                                                                      ≥                      1.075                             N
+    in transverse direction of the board                                                                                                            EN 520 /
+    Bending breaking load -                                                                                                                         DIN 18180
+                                                                      ≥                      420                               N
+    in parallel direction of the board
+    Bending tensile strength -
+    parallel to the fibre (in the transverse directi-                                        1.2                               N/mm²
+    on of the sheet)
+                                                                                                                                                    Calculated
+    Bending tensile strength -
+    transverse to the fibre (in the longitudinal                                             3.0                               N/mm²
+    direction of the panel)
+    Tensile strengths -
+    across the board fibre (in board transverse                                              1.0-1.2
+    direction) approx.
+    Tensile strengths -
+                                                                                             1.8-2.5
+    in longitudinal direction of board approx.
+    Modulus of elasticity -
+    parallel to the fibre (in the transverse directi-                 ≥                      2.000                             N/mm²
+    on of the board)
+                                                                                                                                                    DIN 18180
+    Modulus of elasticity -
+    transverse to the fibre (in the longitudinal                      ≥                      2.500                             N/mm²
+    direction of the panel)
+    Adhesion strength -
+                                                                                             0.25                                                   EN 13963
+    of joint filler
+    Shear strength -
+    of the connection between panel and subst-                                               NPD
+    ructure
+    Shear strength -
+                                                                                             3.0-4.5
+    vertical to the surface approx.
+    Shear strength -
+                                                                                             2.5-4.0
+    parallel to the surface approx.
+    Compressive strength -
+                                                                                             5-10
+    perpendicular to the surface approx.
+
+    Surface hardness - according to Brinell                                                  10-18
+
+    Improved structural cohesion at high tempe-
+                                                                                             approved
+    ratures
+
+    Arc resistance approved                                                                  LV 1.1.1.2
+
+    Heat
+    Thermal conductivity                                                                     0.25                              W/(mK)               EN ISO 10456
+
+    Specific heat capacity c at 20°C                                                         0.96                              kJ/(kg·K)            Gypsum data book
+
+    Specific heat capacity                                                                   0.96                              kJ/(kg·K)
+
+    Coefficient of thermal expansion at 60% rela-
+                                                                                             0.013-0.020
+    tive humidity approx.
+    Limit load by heat                                                                       max. 50
+                                                                                                                                                    Gypsum data book
+    (long-term exposure)                                                                     (short term 60)
+
+
+
+The information in this publication is based on our current technical knowledge and experience. In view of the many factors that may affect processing and application of our products,
+these data do not relieve the users of our products from the responsibility of carrying out their own inspections and tests, as they only represent general guidelines. They neither
+do imply any legally binding assurance of certain properties or of suitability for a particular application. It is the responsibility of those to whom we supply our products to ensure
+that any proprietary rights and existing laws and regulations are observed. We reserve the right to modifications in the interests of technical advancement without prior notice.
+
+
+
+
+                              SAINT-GOBAIN RIGIPS GMBH • Willstätterstr. 60 • D-40549 Düsseldorf • Postfach 11 09 48 • D-40509 Düsseldorf
+                                          Tel +49 (0)211 5503-0 • Fax +49 (0)211 5503-208 • www.rigips.de • info@rigips.de
+                                                                                                                           Product data sheet
+                                                                                                                                                            Stand: 18.09.26   Page: 4/4
+
+
+
+
+    Parameters                                                        Sign                   Value                             Unit                 Certification
+​
+    Humidity
+    Moisture absorption at 20°C, 80% rel. h.
+                                                                                             1.0-2.0
+    approx.»
+    Moisture absorption at 20°C, 60% rel. humi-
+                                                                                             0.6-1.0
+    dity approx.
+    Moisture absorption at 20°C, 40% rel. humi-
+                                                                                             0.3-0.6
+    dity approx.
+    Capillary rise of water / immersion time                                                                                                        Gypsum data book
+                                                                                             1.5-2.0
+    approx. 24 h
+    Capillary rise of water / diving time approx.
+                                                                                             0.5
+    2h
+
+    Capillary rise of water / dive time approx. ½ h                                          0
+
+    Drying time after 2 h water storage approx.                                              15                                hr
+
+    (total) water absorption after 2 h storage
+                                                                                             ≤10
+    under water
+    Water vapour diffusion equivalent air layer
+                                                                                             0.10                              m
+    thickness (wet)
+    Water vapour diffusion equivalent air layer
+                                                                                             0.25                              m
+    thickness (dry)
+
+                                                                                             4
+    Water vapour diffusion resistance factor                                                                                                        EN ISO 10456
+                                                                                             10
+
+    Miscellaneous
+    Air permeability                                                                         1.4 · 106
+
+    pH value                                                                                 6-9                               ph
+
+    Notes
+                                                                                             Dry
+                                                                                             Flat and level
+    Storage
+                                                                                             Shady
+                                                                                             Air access
+
+    Shelf Life                                                                               Unlimited
+
+                                                                                             According to
+    Form of delivery
+                                                                                             Pricelist
+
+    Waste key number                                                                         17 08 02
+
+
+
+
+    The values listed in this product data sheet only reflect the performance characteristics of the products. In addition, gypsum
+    plaster systems have structural and structural properties, which can be found in our system documentation (e. g. Planen und
+    Bauen).
+
+
+
+
+The information in this publication is based on our current technical knowledge and experience. In view of the many factors that may affect processing and application of our products,
+these data do not relieve the users of our products from the responsibility of carrying out their own inspections and tests, as they only represent general guidelines. They neither
+do imply any legally binding assurance of certain properties or of suitability for a particular application. It is the responsibility of those to whom we supply our products to ensure
+that any proprietary rights and existing laws and regulations are observed. We reserve the right to modifications in the interests of technical advancement without prior notice.
+
+
+
+
+                              SAINT-GOBAIN RIGIPS GMBH • Willstätterstr. 60 • D-40549 Düsseldorf • Postfach 11 09 48 • D-40509 Düsseldorf
+                                          Tel +49 (0)211 5503-0 • Fax +49 (0)211 5503-208 • www.rigips.de • info@rigips.de
+

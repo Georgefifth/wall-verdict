@@ -1,0 +1,12 @@
+{
+  "id": "verified-steico-therm-dry-pdf",
+  "url": "https://www.steico.com/fileadmin/user_upload/importer/downloads/40281de298de2e31019976a2d166293b/STEICO_technical-data-sheet_therm-dry_GBR_en_i.pdf",
+  "finalUrl": "https://www.steico.com/fileadmin/user_upload/importer/downloads/40281de298de2e31019976a2d166293b/STEICO_technical-data-sheet_therm-dry_GBR_en_i.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:42:47.368427+00:00",
+  "bytes": 99888,
+  "contentType": "application/pdf",
+  "sha256": "2b752b9ee378fbce82b2a09be84a62ae1f0335218ed499124d160f410491a1b2",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-steico-therm-dry-pdf.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-steico-therm-dry-pdf.txt"
+}

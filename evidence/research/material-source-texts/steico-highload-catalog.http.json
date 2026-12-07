@@ -1,0 +1,12 @@
+{
+  "id": "steico-highload-catalog",
+  "url": "https://www.steico.com/uk/products/insulation/high-load-bearing-thermal-insulation",
+  "finalUrl": "https://www.steico.com/uk/products/insulation/high-load-bearing-thermal-insulation",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:38:09.157759+00:00",
+  "bytes": 53080,
+  "contentType": "text/html; charset=utf-8",
+  "sha256": "8aff519751ff5244361e14f76ed2c79c0060e12aaf83fd65e31e92e97a3a8d7f",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/steico-highload-catalog.html",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/steico-highload-catalog.txt"
+}

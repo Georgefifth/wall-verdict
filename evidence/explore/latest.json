@@ -1,0 +1,281 @@
+{
+  "url": "http://localhost:5173",
+  "seed": 42,
+  "steps_per_viewport": 20,
+  "checked_at": "2026-12-07T16:32:57.421Z",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "select",
+          "targetIdx": 13,
+          "optionIdx": 4,
+          "label": "select:Material for layer 3, outside to inside"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 18,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 3,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 5,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 6,
+          "label": "button:Move layer 1 towards the room"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 19,
+          "label": "button:Check this wall, month by month"
+        },
+        {
+          "step": 6,
+          "action": "fill",
+          "targetIdx": 9,
+          "value": "-999999",
+          "label": "input:Thickness in millimetres for layer 2, Solid brick — Wienerbe"
+        },
+        {
+          "step": 7,
+          "action": "click",
+          "targetIdx": 16,
+          "label": "button:Remove layer 3, Gypsum plasterboard — Rigips Die Leichte 25"
+        },
+        {
+          "step": 8,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 5,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 9,
+          "action": "click",
+          "targetIdx": 11,
+          "label": "button:Remove layer 2, Solid brick — Wienerberger Sandown Class B"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 18,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 13,
+          "action": "select",
+          "targetIdx": 13,
+          "optionIdx": 0,
+          "label": "select:Material for layer 3, outside to inside"
+        },
+        {
+          "step": 14,
+          "action": "fill",
+          "targetIdx": 5,
+          "value": "",
+          "label": "input:Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+        },
+        {
+          "step": 15,
+          "action": "select",
+          "targetIdx": 4,
+          "optionIdx": 7,
+          "label": "select:Material for layer 1, outside to inside"
+        },
+        {
+          "step": 16,
+          "action": "dblclick",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 17,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 8,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 18,
+          "action": "click",
+          "targetIdx": 10,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Remove layer 1, Internal wood-fibre board — STEICOinternal"
+        },
+        {
+          "step": 20,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "",
+          "label": "input:input"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 12,
+          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
+        },
+        {
+          "step": 2,
+          "action": "select",
+          "targetIdx": 4,
+          "optionIdx": 6,
+          "label": "select:Material for layer 1, outside to inside"
+        },
+        {
+          "step": 3,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 3,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 12,
+          "label": "button:Add a layer"
+        },
+        {
+          "step": 5,
+          "action": "dblclick",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 6,
+          "action": "dblclick",
+          "targetIdx": 6,
+          "label": "button:Move layer 1 towards the room"
+        },
+        {
+          "step": 7,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
+        },
+        {
+          "step": 8,
+          "action": "fill",
+          "targetIdx": 14,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Thickness in millimetres for layer 3, Cement-lime render, ex"
+        },
+        {
+          "step": 9,
+          "action": "dblclick",
+          "targetIdx": 20,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 20,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 20,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 13,
+          "action": "fill",
+          "targetIdx": 2,
+          "value": "",
+          "label": "input:input"
+        },
+        {
+          "step": 14,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Remove layer 1, Solid brick — Wienerberger Sandown Class B"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 10,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 16,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
+        },
+        {
+          "step": 17,
+          "action": "dblclick",
+          "targetIdx": 15,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 18,
+          "action": "dblclick",
+          "targetIdx": 12,
+          "label": "button:Add a layer"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 20,
+          "action": "fill",
+          "targetIdx": 2,
+          "value": "-999999",
+          "label": "input:input"
+        }
+      ]
+    }
+  ],
+  "status": "ok",
+  "reproduced": null,
+  "flaky_warning": false,
+  "replay_command": "node scripts/browser/explore.mjs \"http://localhost:5173\" --seed 42 --steps 20 --out \"/home/yap/Hack/stem-for-tomorrow/evidence/explore\""
+}

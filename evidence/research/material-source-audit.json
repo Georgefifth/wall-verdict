@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "status": "complete",
+  "scope": "Stage 3 material sourcing only; not completion or approval of the app slice",
+  "verifiedDate": "2026-12-07",
+  "module": "src/data/materials.ts",
+  "export": "materials",
+  "rowCount": 17,
+  "units": { "lambda": "W/(m·K)", "mu": "dimensionless" },
+  "method": "Every cited URL was fetched again in this session with an HTTP GET. Earlier caches and search snippets were used only as leads. The new verified-* HTTP records retain request/final URLs, timestamp, status, byte count, content type and SHA-256. Numeric support was read from the newly fetched text or visually from the PDF, not inferred from the old cache. Each row uses an individual manufacturer technical publication or product ETA, not a competitor calculator table.",
+  "quoteConvention": "Text quotes preserve wording and numbers but collapse extraction whitespace. Label and value quotes may be separate cells of the specified table, not a continuous sentence. Visual PDF transcriptions are marked individually; subscript/symbol descriptions in selectionBasis are explanatory rather than verbatim quotes. Page numbers are one-based PDF pages.",
+  "licencePolicy": "The module publishes selected numeric facts with attribution and links, not complete third-party tables, document artwork or an open-licence claim. Open HTTP access is not a licence. No open document licence was found for these sources. Copyright and document-reproduction restrictions remain with the original owners; neither documents nor trademarks are relicensed by the project's MIT licence. Cached documents are research evidence, not app assets. This records the reuse position, not a legal clearance opinion.",
+  "selectionPolicy": "No interpolation, averaging, or conversion of vapour resistivity into mu. Where a source gives a range or dry/wet alternatives, the selected published endpoint/condition is explicit. A higher mu is NOT universally conservative for condensation or drying; these are fixed screening assumptions and should be sensitivity-tested for a real assembly. Declared/dry conductivities are not automatically in-service design conductivities. The current Material type cannot encode ranges, conditioning, layers of facings or thickness constraints, so consumers must retain and display each note.",
+  "coreIds": ["brick", "pir", "wood-fibre", "lime-plaster", "plasterboard", "mineral-wool"],
+  "validation": {
+    "status": "PASS",
+    "typeCheck": {
+      "command": "node_modules/.bin/tsc --strict --noEmit --skipLibCheck --target ES2022 --module ESNext --moduleResolution bundler src/data/materials.ts",
+      "exitCode": 0,
+      "scope": "Only the material module and its type dependency, not the app or solver"
+    },
+    "moduleAuditCheck": "PASS: transpiled module has 17 unique IDs and names; each name, source URL, lambda and mu equals its audit row; all six core IDs, licence notes and caveats exist; wood-fibre lambda is inside 0.036–0.050.",
+    "http200Sources": 17,
+    "rawFileSha256Matches": 17,
+    "exactNormalizedTextQuotes": 102,
+    "visuallyVerifiedQuotes": 22,
+    "unverifiedQuotes": 0,
+    "quoteCheckMethod": "Recomputed SHA-256 and byte counts against each verified HTTP record; normalized whitespace and checked quoted substrings against the newly fetched extracted text. The 22 visual quotes were read directly from the indicated PDF pages; four are table-column labels interrupted by numeric columns in text extraction. Visual readings are human-readable transcriptions, not claimed OCR output.",
+    "stageGateRun": false,
+    "stageGateReason": "Sourcing-only assignment; the coordinating builder owns solver/UI validation and the full Stage 3 gate."
+  },
+  "rows": [
+    {
+      "id": "brick",
+      "name": "Solid brick — Wienerberger Sandown Class B",
+      "values": { "lambda": 0.72, "mu": 10 },
+      "url": "https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:42:38.657931+00:00", "record": "material-source-texts/verified-sandown-solid-brick.http.json", "redirected": false },
+      "sourceKind": "Wienerberger product technical information sheet, merchant-hosted primary document",
+      "edition": "October 2007; product reference 24190036",
+      "support": [
+        { "property": "identity", "page": 1, "position": "Product name and configuration", "quotes": ["PRODUCT NAME : SOLID SANDOWN CLASS B ENGINEERING", "CONFIGURATION : SOLID"] },
+        { "property": "lambda", "page": 1, "position": "Guaranteed properties, thermal conductivity", "quotes": ["THERMAL CONDUCTIVITY", "0.72W/m.K"], "selectionBasis": "Dry lambda, as labelled in the source." },
+        { "property": "mu", "page": 1, "position": "Guaranteed properties, water vapour permeability", "quotes": ["5/10 (tabulated)"], "selectionBasis": "Select 10, the higher endpoint of 5/10; the sheet does not label the endpoint conditions." }
+      ],
+      "textEvidence": "material-source-texts/verified-sandown-solid-brick.txt",
+      "caveats": ["Archived 2007 sheet, not a claim about current production.", "Brick-unit dry value, not a measured historic brick-and-mortar wall.", "Do not infer a wet/dry assignment that this sheet does not state."],
+      "licenceNote": "Fact citation only; primary document is on a merchant host, with no open document licence found. Document not relicensed."
+    },
+    {
+      "id": "pir",
+      "name": "Foil-faced PIR — Ediltec POLIISO EXTRA",
+      "values": { "lambda": 0.022, "mu": 89000 },
+      "url": "https://ediltec.com/wp-content/uploads/download/en/POLIISO_EXTRA_EN.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:45:08.399704+00:00", "record": "material-source-texts/verified-poliiso.http.json", "redirected": false },
+      "sourceKind": "Manufacturer technical datasheet",
+      "edition": "Rev. 06/26; footer POLIISO EXTRA 06/2026 – 09.26",
+      "support": [
+        { "property": "identity-and-facings", "page": 1, "position": "Title and description", "quotes": ["THERMAL INSULATION PANEL MADE OF RIGID CLOSED-CELL POLYISO (PIR) FOAM EXPANDED BETWEEN TWO MULTILAYER ALUMINIUM FACINGS", "APPLICATIONS OF POLIISO® EXTRA: Cavity walls"] },
+        { "property": "lambda", "page": 2, "position": "Declared thermal conductivity/resistance table, 60 mm row (same lambda in every 20–160 mm row)", "quotes": ["Thickness 60 mm", "0,022", "2,73"], "selectionBasis": "lambdaD 0.022, EN 13165; 2.73 is the supporting RD, not an input to our row." },
+        { "property": "mu", "page": 2, "position": "Water vapour diffusion resistance factor row, EN 12086:2013", "quotes": ["Water vapour diffusion resistance factor (?)", "≈ 89.000"], "selectionBasis": "The document uses comma decimals elsewhere; 89.000 is 89,000. Approximate product-level value, not foam-core mu.", "visualCrossCheck": true }
+      ],
+      "textEvidence": "material-source-texts/verified-poliiso.txt",
+      "caveats": ["Facings are part of the named product and its declared performance.", "Do not silently replace this with the generic bare-core mu 60.", "A homogeneous lambda/mu layer cannot locate the two foil facings separately, nor model joints, holes, air gaps or leakage.", "The sheet does not specify the mu test specimen thickness; using one effective mu across product thicknesses is a screening approximation.", "No claim is made that this row yields a particular comparison verdict."],
+      "licenceNote": "Selected numeric fact citation to manufacturer publication; no open licence found. Document not relicensed."
+    },
+    {
+      "id": "wood-fibre",
+      "name": "Internal wood-fibre board — STEICOinternal",
+      "values": { "lambda": 0.038, "mu": 5 },
+      "url": "https://www.steico.com/uk/products/insulation/internal-wall-insulation/render-boards-for-internal-insulation/steicointernal",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:43:25.331489+00:00", "record": "material-source-texts/verified-steico-internal.http.json", "redirected": false },
+      "sourceKind": "Manufacturer HTML technical specifications",
+      "edition": "Live product page retrieved 2026-12-07",
+      "support": [
+        { "property": "identity", "position": "Product introduction, extracted lines 124–132", "quotes": ["Wood fibre insulation board for internal masonry and timber frame insulation", "Can be combined with recommended Lime and Clay plasters"] },
+        { "property": "lambda", "position": "Technical Specifications, extracted lines 157–158", "quotes": ["Declared thermal conductivity", "0,038 W/(m*K)"] },
+        { "property": "mu", "position": "Technical Specifications, extracted lines 161–162", "quotes": ["Water vapour diffusion resistance factor µ", "5"] },
+        { "property": "density", "position": "Technical Specifications, extracted lines 159–160", "quotes": ["Density", "160 kg/m³"] }
+      ],
+      "textEvidence": "material-source-texts/verified-steico-internal.txt",
+      "caveats": ["Named insulation-grade board with lambdaD inside 0.036–0.050; never the solid-wood 0.16.", "Moisture storage and capillary transport are not represented by the single mu.", "No claim that all wood-fibre products share this pair."],
+      "licenceNote": "Selected facts attributed to STEICO; no open page/document licence found. Page not relicensed."
+    },
+    {
+      "id": "lime-plaster",
+      "name": "Lime plaster — Baumit Klima RK 70 N",
+      "values": { "lambda": 0.93, "mu": 10 },
+      "url": "https://naturalbuildingstore.com/wp-content/uploads/2021/08/Baumit-RK70_N_product-data-sheet_pdbl_klima_rk_70_n.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:42:39.084937+00:00", "record": "material-source-texts/verified-baumit-rk70.http.json", "redirected": false },
+      "sourceKind": "Baumit manufacturer product sheet, merchant-hosted primary document",
+      "edition": "Undated sheet at merchant URL uploaded under 2021/08",
+      "support": [
+        { "property": "identity", "page": 1, "position": "Title and composition", "quotes": ["Baumit Klima RK 70 N", "Pure Lime Plaster", "Sand, lime, hydraulic lime, trass lime and additives to improve workability and adhesion."] },
+        { "property": "lambda", "page": 1, "position": "Technical Data, thermal conductivity", "quotes": ["Thermal conductivity λ,10,dry:", "≤ 0.93 W/mK (P = 90% tabulated)", "≤ 0,83 W/mK (P = 50% tabulated)"], "selectionBasis": "Use the stated P90 upper bound 0.93, not a claim of an exact measured conductivity." },
+        { "property": "mu", "page": 1, "position": "Technical Data, diffusion resistance", "quotes": ["Water vapour diffusion resistance μ:", "approx. 10"] }
+      ],
+      "textEvidence": "material-source-texts/verified-baumit-rk70.txt",
+      "caveats": ["Product-specific lime contact/topcoat mortar with hydraulic additives.", "Not an unqualified generic value for historic lime plaster.", "Lambda bound and approximate mu are preserved in the module note."],
+      "licenceNote": "Numeric facts only from merchant-hosted manufacturer sheet; no open document licence found. Document not relicensed."
+    },
+    {
+      "id": "plasterboard",
+      "name": "Gypsum plasterboard — Rigips Die Leichte 25",
+      "values": { "lambda": 0.25, "mu": 10 },
+      "url": "https://www.rigips.de/Dokumente/produktdatenblatt/productdatasheet-rigips-die-leichte-25-mr-plasterboard.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:42:38.902246+00:00", "record": "material-source-texts/verified-rigips-leichte25.http.json", "redirected": true, "finalUrl": "https://www.rigips.de/Dokumente/produktdatenblatter-pdb/productdatasheet-rigips-die-leichte-rbi-25.pdf" },
+      "sourceKind": "Manufacturer product datasheet",
+      "edition": "18 September 2026",
+      "support": [
+        { "property": "identity", "page": 1, "position": "Title and product description", "quotes": ["Rigips Die Leichte 25, MR Plasterboard", "Gypsum plasterboard acc. to DIN EN 520, type H2"] },
+        { "property": "lambda", "page": 3, "position": "Heat, thermal conductivity row", "quotes": ["Thermal conductivity", "0.25", "W/(mK)", "EN ISO 10456"] },
+        { "property": "mu", "page": 4, "position": "Humidity, final row before Miscellaneous", "quotes": ["Water vapour diffusion resistance factor", "4", "10", "EN ISO 10456"], "selectionBasis": "Use dry 10. The same table gives wet sd 0.10 m and dry sd 0.25 m; dividing each by the stated 25 mm thickness confirms the wet/dry assignment.", "visualCrossCheck": true },
+        { "property": "condition-cross-check", "page": 4, "position": "Two sd rows immediately above mu", "quotes": ["Water vapour diffusion equivalent air layer thickness (wet)", "0.10", "Water vapour diffusion equivalent air layer thickness (dry)", "0.25"], "visualCrossCheck": true, "extractionNote": "The numeric column interrupts the label in pdftotext; complete labels were read visually." }
+      ],
+      "textEvidence": "material-source-texts/verified-rigips-leichte25.txt",
+      "caveats": ["H2 moisture-resistant paper-faced board, 25 mm supplied thickness, not all plasterboard.", "Wet mu 4 is not averaged with dry mu 10.", "Modelling a different thickness does not imply the product is sold in that size."],
+      "licenceNote": "Scalar facts cited to Saint-Gobain Rigips; no open document licence found. Document not relicensed."
+    },
+    {
+      "id": "mineral-wool",
+      "name": "Blown glass mineral wool — Knauf Supafil Cavity Wall 034",
+      "values": { "lambda": 0.034, "mu": 1 },
+      "url": "https://www.ergontekhome.it/wp-content/uploads/2021/12/Scheda-tecnica_Supafil-Cavity-Wall-034_02-2021-1.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:42:40.294734+00:00", "record": "material-source-texts/verified-supafil034.http.json", "redirected": false },
+      "sourceKind": "Knauf Insulation technical sheet, merchant-hosted primary document",
+      "edition": "February 2021",
+      "support": [
+        { "property": "lambda", "page": 2, "position": "Dati tecnici, first row", "quotes": ["Conducibilità termica λD", "0,034 W/mK", "EN 13162 - EN 12667"] },
+        { "property": "mu", "page": 2, "position": "Dati tecnici, third row", "quotes": ["Resistenza al passaggio del vapore acqueo µ", "1", "EN 12086"] },
+        { "property": "density", "page": 2, "position": "Dati tecnici, nominal density row", "quotes": ["Densità nominale", "35 +/- 5 Kg/m"] }
+      ],
+      "textEvidence": "material-source-texts/verified-supafil034.txt",
+      "caveats": ["A blown glass mineral-wool wall fill, not a rock-wool roof slab.", "Nominal density 35 ± 5 kg/m³; installation density and cavity fill matter.", "Superscript 3 in the density unit is displaced by PDF extraction.", "The appended EPD references are not a claim that an EPD remains current."],
+      "licenceNote": "Page 2 says Copyright Knauf Insulation and reserves reproduction/electronic-storage rights. We cite the numeric facts and link to the document; no licence or document republication permission is asserted."
+    },
+    {
+      "id": "cellulose",
+      "name": "Blown cellulose — Warmcel",
+      "values": { "lambda": 0.038, "mu": 2 },
+      "url": "https://www.warmcel.co.uk/wp-content/uploads/2024/06/Warmcel-ETA.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:47:10.452124+00:00", "record": "material-source-texts/verified-warmcel-eta.http.json", "redirected": false },
+      "sourceKind": "ETA-15/0875 by Technical and Test Institute for Construction Prague, hosted by Warmcel",
+      "edition": "20 June 2016 (not 2024; that is the URL upload directory)",
+      "support": [
+        { "property": "identity", "page": 3, "position": "Section 1 trade-name list and section 2.1 intended use", "quoteMode": "visual PDF transcription", "quotes": ["WARMCEL", "density range 30-60 kg/m³"] },
+        { "property": "lambda", "page": 6, "position": "Table 2, Essential Requirement 6, row 1, first performance value", "quoteMode": "visual PDF transcription", "quotes": ["Thermal conductivity*:", "0.038"], "selectionBasis": "First lambda is labelled lambdaD,23,50 [W/m.K]; do not use the following dry limit 0.0361 or dry 90/90 0.0368 instead." },
+        { "property": "mu", "page": 6, "position": "Table 2, row 2 Water vapour diffusion resistance", "quoteMode": "visual PDF transcription", "quotes": ["Water vapour diffusion resistance", "water vapour resistance factor μ", "2.0"] },
+        { "property": "wall-density", "page": 4, "position": "Table 1, cavity walls and wall frame constructions row", "quoteMode": "visual PDF transcription", "quotes": ["cavity walls and wall frame constructions", "50"] }
+      ],
+      "rawEvidence": "material-source-texts/verified-warmcel-eta.pdf",
+      "textEvidence": "material-source-texts/verified-warmcel-eta.txt",
+      "caveats": ["Image-only PDF read visually; pdftotext has no usable numeric layer.", "Declared lambda at 23 °C / 50% RH, not a dry laboratory lambda.", "ETA wall density at least 50 kg/m³ within assessed 30–60 kg/m³ range; product must be protected and cavities filled.", "No model claim about cellulose storage, settlement or capillary flow."],
+      "licenceNote": "ETA page 2 restricts partial reproduction and requires approval. This is numeric fact citation, not an approved ETA excerpt. The full linked ETA is not relicensed and no reproduction permission is claimed."
+    },
+    {
+      "id": "aircrete",
+      "name": "Aircrete block — H+H Celcon High Strength",
+      "values": { "lambda": 0.17, "mu": 10 },
+      "url": "https://www.hplush.com/fileadmin/UK/CPR/Archive/DoP_Archive/DoP-HHUK-High-Strength-Grade-003.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:53:07.820385+00:00", "record": "material-source-texts/verified-aircrete.http.json", "redirected": false },
+      "sourceKind": "H+H manufacturer declaration of performance, archived primary document",
+      "edition": "HHUK-003, 8 April 2013",
+      "support": [
+        { "property": "identity", "page": 1, "position": "Items 1 and 3 above declaration table", "quoteMode": "visual PDF transcription", "quotes": ["High Strength Grade Aircrete", "Load bearing and non-load bearing applications in all forms of walling including single leaf, cavity, partitions, retaining and basements"] },
+        { "property": "lambda", "page": 1, "position": "Declared performance table, final row", "quoteMode": "visual PDF transcription", "quotes": ["Thermal conductivity, W/(mK)", "0,17"], "selectionBasis": "Source labels lambda10dry, P=50%; dry unit conductivity, not design conductivity." },
+        { "property": "mu", "page": 1, "position": "Declared performance table, water vapour diffusion coefficient row", "quoteMode": "visual PDF transcription", "quotes": ["Water vapour diffusion coefficient μ", "5/10", "(Tabulated value according to EN1745)"], "selectionBasis": "Use 10, the higher endpoint; no unsupported condition assignment." },
+        { "property": "density", "page": 1, "position": "Declared performance table, gross dry bulk density row", "quoteMode": "visual PDF transcription", "quotes": ["Gross dry bulk density, mean, kg/m³", "750"] }
+      ],
+      "rawEvidence": "material-source-texts/verified-aircrete.pdf",
+      "textEvidence": "material-source-texts/verified-aircrete.txt",
+      "caveats": ["Image-only declaration read visually.", "Archived High Strength grade, not Standard or Solar grades and not a current-production claim.", "Mortar and moisture corrections are excluded."],
+      "licenceNote": "Selected numeric facts attributed to H+H; no open document licence found. Declaration not relicensed."
+    },
+    {
+      "id": "eps70",
+      "name": "Expanded polystyrene — Jablite EPS 70",
+      "values": { "lambda": 0.038, "mu": 40 },
+      "url": "https://www.insulationshop.co/image/catalog/pdf/Jablite/Jablite-EPS.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:46:36.177010+00:00", "record": "material-source-texts/verified-eps.http.json", "redirected": false },
+      "sourceKind": "Jablite EPS manufacturer technical information, merchant-hosted primary document",
+      "edition": "Undated publication, BS EN 13163 product types",
+      "support": [
+        { "property": "lambda", "page": 3, "position": "Typical Properties, EPS70 column, Thermal Properties; unit continues on p. 4", "quotes": ["EPS70", "0.038", "(W/mK, at 10°C)"] },
+        { "property": "mu", "page": 3, "position": "Typical Properties, EPS70 column, Water vapour diffusion resistance factor μ", "quotes": ["20-40"], "selectionBasis": "Use 40, the upper published endpoint. This is not a claim that every specimen has mu 40." },
+        { "property": "application", "page": 1, "position": "Introduction", "quotes": ["including permanent insulation in floors, walls and roofs"] },
+        { "property": "limitation", "page": 2, "position": "Moisture Properties", "quotes": ["it should not be regarded as a damp- proof membrane or vapour-control layer"], "extractionNote": "The source wraps damp-proof across a line; the extraction hyphen and normalized space are retained." }
+      ],
+      "textEvidence": "material-source-texts/verified-eps.txt",
+      "caveats": ["Only one grade selected from this primary table; no duplication by relabelling grades.", "Unfaced EPS70, nominal density 15 kg/m³.", "Range endpoint is a modelling assumption, not universally conservative."],
+      "licenceNote": "Selected numeric facts from a primary manufacturer document; no open licence found. Document not relicensed."
+    },
+    {
+      "id": "xps",
+      "name": "Extruded polystyrene — JACKODUR KF 300 Standard",
+      "values": { "lambda": 0.035, "mu": 140 },
+      "url": "https://www.jackon-insulation.com/downloads-service/download/jackodur-kf-300-standard",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:47:50.729773+00:00", "record": "material-source-texts/verified-xps.http.json", "redirected": false },
+      "sourceKind": "Manufacturer technical data PDF, despite extensionless URL",
+      "edition": "June 2022",
+      "support": [
+        { "property": "lambda", "page": 2, "position": "Technical data table, Nominal thermal conductivity lambdaD row, 100–180 mm columns", "quotes": ["Nominal thermal conductivity λD", "0.035"], "visualCrossCheck": true },
+        { "property": "mu", "page": 2, "position": "Same table, Water vapour diffusion resistance factor μ row, 100–180 mm columns", "quotes": ["Water vapour diffusion resistance factor μ", "140"], "visualCrossCheck": true },
+        { "property": "application", "page": 1, "position": "Especially well-suited for list", "quotes": ["Basement perimeter walls", "Cavity wall insulation"] }
+      ],
+      "textEvidence": "material-source-texts/verified-xps.txt",
+      "caveats": ["Pair is thickness-specific: 100, 120, 140, 160 and 180 mm columns share both numbers.", "80 mm has lambdaD 0.035 but mu 120; 200 mm and above have lambdaD 0.036. Do not silently generalise this row.", "Only a fixed-pair screening input; current Material type cannot enforce its valid thickness range."],
+      "licenceNote": "Selected technical facts with JACKON attribution; no open document licence found. Document not relicensed."
+    },
+    {
+      "id": "osb",
+      "name": "OSB sheathing — EGGER OSB 3 E0 CE ELS",
+      "values": { "lambda": 0.13, "mu": 200 },
+      "url": "https://forest.one/media/sparsh/product_attachment/EGGER_-_OSB_TDS.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:46:37.025233+00:00", "record": "material-source-texts/verified-osb.http.json", "redirected": false },
+      "sourceKind": "EGGER technical datasheet, distributor-hosted primary document",
+      "edition": "TDEBP735EN, revision 01, approved 31 March 2022",
+      "support": [
+        { "property": "identity", "page": 1, "position": "Title and material description", "quotes": ["EGGER OSB 3 E0 CE ELS", "Recipe: 735 (unsanded)", "Plant: Radauti"] },
+        { "property": "lambda", "page": 2, "position": "Design values / classifications table", "quotes": ["Thermal conductivity", "[W/(mK)]", "0.13"] },
+        { "property": "mu", "page": 2, "position": "Water vapour permeability, µ value row", "quotes": ["dry cup: 200", "wet cup: 150"], "selectionBasis": "Select dry-cup 200; do not average the two conditions." }
+      ],
+      "textEvidence": "material-source-texts/verified-osb.txt",
+      "caveats": ["Specific unsanded recipe/plant, not generic OSB or plywood.", "The source prints EN 12752 in this row; we preserve the source rather than claiming to have checked the test standard.", "Board diffusion resistance is not joint airtightness."],
+      "licenceNote": "Selected facts attributed to EGGER through its distributor's copy; no open licence found. Document not relicensed."
+    },
+    {
+      "id": "gypsum-fibre",
+      "name": "Gypsum fibreboard — fermacell",
+      "values": { "lambda": 0.32, "mu": 13 },
+      "url": "https://www.fermacell.com/eu-en/products/wall-solutions/gypsum-fibreboard",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:48:09.909107+00:00", "record": "material-source-texts/verified-fermacell.http.json", "redirected": false },
+      "sourceKind": "Manufacturer HTML product characteristic values",
+      "edition": "Live product page retrieved 2026-12-07",
+      "support": [
+        { "property": "lambda", "position": "Gypsum fibre characteristic values, extracted lines 105–106 (also repeated at 139–140)", "quotes": ["Thermal conductivity", "λ = 0.32 W/mK"] },
+        { "property": "mu", "position": "Same characteristic table, extracted lines 103–104", "quotes": ["Water vapour diffusion resistance factor", "μ = 13"] },
+        { "property": "density", "position": "Same table, extracted lines 99–100", "quotes": ["Bulk density", "1150 ± 50 kg/m³"] }
+      ],
+      "textEvidence": "material-source-texts/verified-fermacell.txt",
+      "caveats": ["Standard gypsum fibreboard, genuinely different from the paper-faced Rigips board.", "Not fermacell Vapor coated board; coatings and joints are additional considerations."],
+      "licenceNote": "Selected manufacturer facts only; no open page licence found. Page not relicensed."
+    },
+    {
+      "id": "calcium-silicate",
+      "name": "Calcium silicate board — Clima Redboard basic",
+      "values": { "lambda": 0.075, "mu": 3 },
+      "url": "https://www.calsitherm.de/fileadmin/Downloads/Innendaemmung/redstone/EN/TM_Clima_Redboard_basic_EN.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:48:24.933301+00:00", "record": "material-source-texts/verified-calsitherm.http.json", "redirected": false },
+      "sourceKind": "redstone manufacturer technical sheet hosted by Calsitherm",
+      "edition": "12 December 2019_a",
+      "support": [
+        { "property": "identity", "page": 1, "position": "Title", "quotes": ["Clima Redboard basic", "Mineral Heat Insulation Board Made of Calcium Silicate"] },
+        { "property": "lambda", "page": 1, "position": "Technical data, thermal conductivity", "quotes": ["λD (23.50) = 0.075 W/(mK)", "λRated value = 0.080 W/(mK)"], "selectionBasis": "Use the declared 23/50 value, not the separately listed rated value." },
+        { "property": "mu", "page": 1, "position": "Technical data, water vapour resistance", "quotes": ["Water vapour resistance factor:", "μ=3"] }
+      ],
+      "textEvidence": "material-source-texts/verified-calsitherm.txt",
+      "caveats": ["Basic board, not the lower-lambda pro product.", "Capillary-active system: the diffusion-only solver does not model its complete moisture behaviour.", "Not a mould-prevention guarantee; no marketing performance claims were imported."],
+      "licenceNote": "Selected numeric facts attributed to redstone/Calsitherm; no open licence found. Document not relicensed."
+    },
+    {
+      "id": "hemp-jute",
+      "name": "Hemp and jute insulation — THERMO HEMP COMBI JUTE",
+      "values": { "lambda": 0.038, "mu": 2 },
+      "url": "https://www.thermo-hanf.de/wp-content/uploads/2026/02/260226_TDS_THERMO-HEMP-COMBI-JUTE-1.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:49:03.280435+00:00", "record": "material-source-texts/verified-hemp.http.json", "redirected": false },
+      "sourceKind": "HempFlax manufacturer technical datasheet",
+      "edition": "February 2026",
+      "support": [
+        { "property": "lambda", "page": 1, "position": "Energy saving and heat insulation, thermal conductivity", "quotes": ["Declared thermal conductivity λD(23,50)", "0,038 W/(m•K)"] },
+        { "property": "mu", "page": 1, "position": "Water vapor diffusion resistance number row", "quotes": ["Water vapor diffusion resistance number μ (according to EN 12086:2013)", "1 to 2", "Climate condition 23-50/93"], "selectionBasis": "Use 2, upper endpoint at the declared test condition, not a universal exact value." },
+        { "property": "application", "page": 2, "position": "Fields of application", "quotes": ["Internal dry-lining insulation in the refurbishment of masonry / solid constructions", "Exterior insulation behind cladding"] }
+      ],
+      "textEvidence": "material-source-texts/verified-hemp.txt",
+      "caveats": ["Current 2026 declaration, not the previous 0.040 value found in older search leads.", "Flexible hemp/jute mat, not a rigid render-support board.", "Protect from moisture and follow the manufacturer's vapour-check/airtightness instructions."],
+      "licenceNote": "Selected technical facts attributed to HempFlax; no open document licence found. Document not relicensed."
+    },
+    {
+      "id": "cork",
+      "name": "Expanded cork insulation — Amorim",
+      "values": { "lambda": 0.04, "mu": 20 },
+      "url": "https://www.amorimcorkinsulation.com/xms/files/fichas_tecnicas_2024/Corkboard/ficha_corkboard_v8.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:48:38.753037+00:00", "record": "material-source-texts/verified-cork.http.json", "redirected": false },
+      "sourceKind": "Amorim manufacturer technical datasheet",
+      "edition": "CTP-465/001, November 2024, EN",
+      "support": [
+        { "property": "lambda", "page": 1, "position": "Product specifications at bottom left", "quotes": ["Thermal Conductivity: 0,039 W/m.K", "(declared 0,040 W/m.K for ACERMI certification)"], "selectionBasis": "Use the explicitly declared ACERMI 0.040, not an averaged value.", "visualCrossCheck": true },
+        { "property": "mu", "page": 2, "position": "Technical characterization; designation line and Water vapour row", "quotes": ["Water vapour transmission", "MU20"], "selectionBasis": "Use the product's declared MU20 level (20), not old 7–14 range leads.", "visualCrossCheck": true },
+        { "property": "application", "page": 1, "position": "Description", "quotes": ["especially suitable for use in external and internal walls"] }
+      ],
+      "textEvidence": "material-source-texts/verified-cork.txt",
+      "caveats": ["MU20 is a declaration level, not an individual test measurement.", "Expanded insulation corkboard at approximately 110 kg/m³, not dense decorative cork.", "No carbon-negative or durability claims from the brochure are used in the module."],
+      "licenceNote": "Selected facts attributed to Amorim; no open document licence found. Document not relicensed."
+    },
+    {
+      "id": "wood-fibre-rigid",
+      "name": "Rigid wood-fibre insulation — STEICOtherm dry",
+      "values": { "lambda": 0.037, "mu": 3 },
+      "url": "https://www.steico.com/fileadmin/user_upload/importer/downloads/40281de298de2e31019976a2d166293b/STEICO_technical-data-sheet_therm-dry_GBR_en_i.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:42:47.368427+00:00", "record": "material-source-texts/verified-steico-therm-dry-pdf.http.json", "redirected": false },
+      "sourceKind": "Manufacturer technical datasheet",
+      "edition": "Version 20, 11 November 2026; GBR, IRL",
+      "support": [
+        { "property": "lambda", "page": 1, "position": "Technical data table", "quotes": ["Declared thermal conductivity", "0.037 W/(m*K)"] },
+        { "property": "mu", "page": 1, "position": "Technical data table", "quotes": ["Water vapour diffusion resistance factor µ", "3"] },
+        { "property": "application", "page": 1, "position": "Application area", "quotes": ["Stable thermal insulation for fully supported applications in roof and wall areas"] },
+        { "property": "facade-limitation", "page": 3, "position": "Installation wall area", "quotes": ["For ventilated facades, STEICOtherm dry always requires an additional water-bearing layer"] }
+      ],
+      "textEvidence": "material-source-texts/verified-steico-therm-dry-pdf.txt",
+      "caveats": ["A real, distinct dry-process product: approximately 110 kg/m³, MU3, fully supported wall/roof use; STEICOinternal is wet-process 160 kg/m³, MU5, internal masonry/render use.", "Not a duplicate label for the core wood-fibre row, and not weatherproof sheathing.", "Declared board sizes here are 40–100 mm."],
+      "licenceNote": "Selected manufacturer facts only; no open document licence found. Document not relicensed."
+    },
+    {
+      "id": "cement-lime-render",
+      "name": "Cement-lime topcoat render — Baumit SEP",
+      "values": { "lambda": 0.89, "mu": 20 },
+      "url": "https://baumit.co.uk/files/uk/pdf_files/pds_classico_sep__scheibenputz_sep_buk_en_51718.pdf",
+      "http": { "status": 200, "fetchedAt": "2026-12-07T15:49:21.411798+00:00", "record": "material-source-texts/verified-sep.http.json", "redirected": false },
+      "sourceKind": "Manufacturer product datasheet",
+      "edition": "27 March 2026",
+      "support": [
+        { "property": "lambda", "page": 1, "position": "Technical Data", "quotes": ["Thermal conductivity:", "0.890 W/mK (p=90% tabulated)"] },
+        { "property": "mu", "page": 1, "position": "Technical Data", "quotes": ["μ-value:", "app. 20"] },
+        { "property": "identity", "page": 1, "position": "Title and Composition", "quotes": ["Mineral based decorative topcoat render", "White lime, white cement, sand and additives to improve workability and adhesion."] }
+      ],
+      "textEvidence": "material-source-texts/verified-sep.txt",
+      "caveats": ["Thin cement-lime decorative render, not the lime contact plaster row and not a generic thick cement basecoat.", "P90 tabulated lambda and approximate mu, not exact measurements for every batch.", "Additional coatings are separate layers."],
+      "licenceNote": "Selected technical facts attributed to Baumit; no open document licence found. Document not relicensed."
+    }
+  ],
+  "excludedLeads": [
+    { "source": "Earlier material-source-texts caches", "reason": "Not verification evidence until fetched again; verified-* captures distinguish this pass." },
+    { "source": "Physibel A13, verified-physibel-a13.http.json", "httpStatus": 200, "reason": "Read all five pages visually. It gives mu/density and foil sd, NOT a lambda-plus-mu table. Historical section 6 overstated its lambda coverage. No table rows were copied into the module." },
+    { "source": "puren-PIR NE 75 (old cache)", "reason": "Fresh-value conductivity range and literature mu range; not an unambiguous declared pair for this task. Not used." },
+    { "source": "puren-PIR NE 40, verified-puren-ne40.http.json", "httpStatus": 200, "reason": "Declared lambda is thickness-dependent; mu 40–200 is explicitly a literature value, not factory-controlled. POLIISO EXTRA provides a clearer product-specific published pair with facings explicitly stated." },
+    { "source": "Klebit multi-product sheet, verified-klebit-foam.http.json", "httpStatus": 200, "reason": "PIR mu cells are absent or described as vapour-tight, not a usable finite pair. Replaced with individual manufacturer documents; no wholesale table copied." },
+    { "source": "Rockroof Flexi, verified-rockroof-flexi.http.json", "httpStatus": 200, "reason": "Readable lambda/mu but specifically a pitched-roof product; a cavity-wall mineral wool product was used instead." },
+    { "source": "Türk Ytong EPD, verified-ytong.http.json", "httpStatus": 200, "reason": "Product-family lambda range and an anomalous printed mu 0,5; not enough to pin a trustworthy individual row. H+H High Strength product DoP used instead." },
+    { "source": "Warmcel summary TDS, verified-warmcel.http.json", "httpStatus": 200, "reason": "Visually confirms lambda 0.038 but has no mu. The full Warmcel ETA supplies both numbers and conditions." },
+    { "source": "Ensign, Mosart and other competitor calculator tables", "reason": "Not used for module values or citations." }
+  ],
+  "remainingLimitations": [
+    "No missing required core pair; sourcing output contains 17 real named products.",
+    "Some manufacturer publications are archival or hosted by merchants; retrieval does not prove a current supply specification.",
+    "No open-document licence or legal permission to redistribute the original publications is asserted.",
+    "No complete hygrothermal validation, product installation approval, UI note rendering or solver comparison outcome was tested by this sourcing task.",
+    "STATE.md and project/memory.md were intentionally left to the coordinating builder because the task only authorizes this module and evidence/research writes."
+  ]
+}

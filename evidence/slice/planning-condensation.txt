@@ -1,0 +1,1951 @@
+63-79 London Road, Maidstone
+
+
+
+
+Condensation Risk Analysis
+
+
+
+
+Golding Homes
+
+63-79 London Road
+Maidstone
+Kent
+ME16 0DU
+
+Maidstone Borough Council
+
+
+
+
+1 Condensation Risk Analysis
+  63-79 London Road, Maidstone
+
+
+
+
+Version     Revision         Date         Author              Reviewer             Project Manager
+
+
+   1            A        17.06.2025   Alisha Pinheiro    Honeyksha Waghela       Honeyksha Waghela
+
+   1            B        18.06.2025   Alisha Pinheiro                            Honeyksha Waghela
+
+
+   1            C        19.06.2025   Alisha Pinheiro                            Honeyksha Waghela
+
+
+   2            A        29.08.2025   Alisha Pinheiro    Nikolaos Protogeros     Honeyksha Waghela
+
+
+
+
+  Advisory note regarding BS 5250 and BS EN ISO 137788:2012
+  Studies carried out by The University College London identified the limitations of assessing a
+  “Steady-State” condensation using British Standards BS 5250 and BS EN ISO 13788:2002
+  (now amended to 13788:2012) compared to a Complex Condensation Risk Analysis.
+
+  This report has been created based on a complex condensation risk analysis using the
+  “Transient Method”. SRE Ltd does not accept any responsibility or liability should the results
+  shown in this report differ from reality as there are limitations in assessing condensation risks.
+
+  All results are based on the simulation output and should be considered as an indication of
+  the expected final situation. Accurate building performance will depend on actual conditions
+  on-site.
+
+
+
+  © Copyright SRE Ltd 2025
+
+  All rights reserved. No part of this publication may be reproduced, distributed, or transmitted
+  in any form or by any means, including photocopying, recording, or other electronic or
+  mechanical methods, without the prior written permission of the author, except in the case of
+  brief quotations embodied in critical reviews and certain other non-commercial uses permitted
+  by copyright law. For permission requests, write to the author, at the address below:
+
+
+  SRE Main Office
+  3 London Square | Cross Lanes
+  Guildford | Surrey | GU1 1UJ
+  T: +44 (0)1730 710044
+  E: info@sre.co.uk
+  W: www.sre.co.uk
+
+
+
+
+  2 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Contents
+
+Executive Summary                                                                        4
+
+1.0      Introduction                                                                    7
+1.1      Background on Interstitial Condensation Risk, Surface Condensation & Humidity    7
+
+1.2      Interstitial Condensation Risk Analysis                                          8
+
+1.3      Thermal Bridging                                                                10
+
+
+2.0      WUFI Condensation Risk Modelling                                                15
+2.1      External Wall Type 1                                                            17
+
+2.2      External Wall Type 2                                                            26
+
+2.3      External Wall Type 3                                                            36
+
+2.4      External Wall Type 4                                                            46
+
+2.5      Internal Floor                                                                  58
+
+
+3.0      Thermal Bridge Modelling                                                        70
+3.1      Detail 1: Internal Floor/External Wall                                          71
+
+
+4.0      Conclusion                                                                      76
+
+
+
+
+3 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Executive Summary
+This Condensation Risk Analysis Report has been compiled by SRE Ltd for Golding Homes
+(The Client) in order to address the condensation risks associated with 4 no. exterior wall
+buildups and 1 no. internal floor buildup of the proposed refurbishment at 63-79 London Road,
+Maidstone, Kent (The Proposed Development).
+
+The analysis has been undertaken using a dynamic “Transient Method” condensation risk
+analysis software WUFI Pro 6.8 and 7.0, to address any risk of interstitial condensation and
+mould growth associated with the proposed buildups.
+
+WUFI condensation risk analysis is a coupled heat and moisture transport simulation to look
+at the impact of long-term exposure to high moisture conditions. This involves dynamic hourly
+condensation risk analysis over a period of at least 5-10 years. An assessment period of 10
+years is used for this study. Since the material library in WUFI software is limited, products
+with similar properties to those of the proposed wall buildups have been used.
+
+The assessment has been conducted in accordance with the following standards:
+
+    •    BS EN ISO 13788
+    •    BS EN ISO 6946
+    •    BS 5250
+    •    BS EN 15026
+
+The drawing reference for the buildup is as follows:
+
+    •    811-WD-515 - P1 - Wall Type Details 1, 2, 3 & 4
+    •    811-WD-518 - P1 - Villa Floor and External Wall Detail
+
+Condensation risk calculations were carried out in WUFI Pro 6.8 for the external wall buildups
+and WUFI Pro 7.0 for the internal floor buildup to understand the risk of condensation and
+mould growth. The buildups were assessed with humidity class 2: Offices, dwellings with
+normal occupancy and ventilation under the London City Typical Meteorological Year (TMY)
+weather file.
+
+The results in the 10-year assessment period (2025 - 2035) indicated there is no risk of
+condensation and mould growth for the assessed external wall buildups. Although the relative
+humidity reaches above 80% during winter/rainy season in the external face of the insulation,
+the corresponding temperature is above 0 OC. Hence, there is no risk of localised frost or
+corrosion unless the unlikely situation of temperature dropping below 0 °C for a prolonged
+period in the future.
+
+The results of the internal floor buildup also indicated that there is no risk of condensation and
+mould growth for the assessed buildup. The internal humidity is always between 50 (summer)
+– 75% (rainy season) with a corresponding temperature of 20 OC. A thermal bridge
+assessment was also conducted for the junction between the internal floor and external wall
+to determine the risk of condensation and mould growth. The results of the assessment show
+that the junction achieves an FRsi (surface temperature coefficient) value of 0.778, which is
+greater than the BRE recommended threshold of 0.75. Hence, there is no risk of condensation
+and mould growth associated with the junction.
+
+
+
+
+4 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+The results are based on the proposed materials and construction details provided to SRE,
+and the results are only applicable if proper thermal comfort (heating and ventilation) is
+maintained in the spaces as per design.
+
+
+
+
+5 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Introduction
+
+
+
+
+6 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+1.0 Introduction
+
+This Condensation Risk Analysis report has been prepared by SRE Ltd in order to address
+the condensation risks associated with 4 no. exterior wall buildups and 1 no. internal floor
+buildup of the proposed refurbishment at 63-79 London Road, Maidstone, Kent (The Proposed
+Development).
+
+The assessment documented within the report has been undertaken in accordance with British
+Standards BS 5250:2021 and BS EN ISO 13788:2012. This methodology assesses the risk in
+up to five situations (classes) in which internal relative humidity can achieve levels between
+40 – 80% for a location covered under the London City weather file.
+
+Simulations were undertaken using the WUFI Pro 6.8 and 7.0 software to address any risk of
+condensation and mould growth associated with the proposed buildups.
+
+1.1      Background on Interstitial Condensation Risk, Surface Condensation & Humidity
+
+In buildings, interstitial condensation can occur when warm water vapour (usually produced
+by the building occupants and their activities) condenses within the building structure on the
+exposed, heat-loss elements.
+
+When the water vapour condenses on the internal face of an exposed element, this is referred
+to as critical surface humidity and surface condensation is produced, which leads to
+deterioration of the surface, and specifically can support mould growth.
+
+Condensation regularly occurs on the inner surface of the outer (external) leaf of a cavity wall
+or roof finish/membrane on a typical roof structure. The external façade is subjected to higher
+water levels due to its exposure to rain and wind.
+
+As a result, moisture damage can occur to the building fabric, finishes and contents, and the
+dampness and associated mould can lead to health problems (which can be distressing &
+potentially life-threatening) for building occupants.
+
+Surface condensation occurs on any surface in a structural build-up, such as the internal
+surface of external fabric elements or cold pipes and cisterns, which are at or below the
+‘dewpoint’ of the air in contact with them. Surface condensation is controlled by the
+temperature of the surface and the vapour pressure of the air (level of humidity).
+
+The temperature of the surface depends on the following factors:
+   • the type(s), amount, time and rate of heating of the building;
+   • the ventilation rate;
+   • the thermal properties and surface finish of the building fabric;
+   • the external temperature.
+
+The vapour pressure of the air is determined by:
+   • the water vapour production within the building;
+   • the ventilation rate;
+   • the moisture content of the “replacement” outdoor air;
+   • the ability of the building fabric and contents to absorb or desorb water vapour (sponge
+      effect). This will reduce or increase the vapour pressure depending on whether the
+      building is cooling or heating.
+
+
+
+
+7 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+NOTE: Anything that warms surfaces or reduces the vapour pressure of the air will reduce the
+incidence of surface condensation.
+
+Interstitial Condensation calculations undertaken under ISO 13788:2012 refer to 5 ‘internal
+humidity classes’. Each class describes different internal humidity loads and the classes reflect
+different types of buildings.
+
+The 5 humidity classes (1-5) have limited internal moisture excess (kg/m3) and internal vapour
+excess (Pa) values for temperature ranges (from -5 through to 25 degrees Celsius) in each
+month.
+
+The Internal Humidity Classes are summarised in Table 1 within ISO 13788:2012.
+
+          Humidity class            Building
+
+          1                         Unoccupied buildings, storage of dry goods
+
+          2                         Offices, dwellings with normal occupancy and ventilation
+
+          3                         Buildings with unknown occupancy
+
+          4                         Sports halls, kitchens, canteens
+
+          5                         Special buildings, e.g. laundry, brewery, swimming pool
+
+              Table 1 - Internal humidity classes, taken from Table A.1 – Internal humidity classes, ISO 13788:2012
+
+
+
+
+1.2       Interstitial Condensation Risk Analysis
+
+All calculations have been undertaken in WUFI Pro 6.8 software in line with the following
+guidance as follows:
+      •   BS EN ISO 13788:2012 ‘Hygrothermal performance of building components and
+          building elements — Internal surface temperature to avoid critical surface humidity and
+          interstitial condensation — Calculation methods’
+      •   BS5250-2021 ‘New Guidance on Managing Moisture Risk in Buildings’
+      •   BRE Information Paper ‘Modelling and controlling interstitial condensation in buildings
+          by C Sanders’ (23-Feb-2005)
+      •   BS EN 15026 ‘Hygrothermal performance of building components and building
+          elements. Assessment of moisture transfer by numerical simulation’
+      •   BS EN ISO 6946 ‘Building components and building elements — Thermal resistance
+          and thermal transmittance — Calculation methods’
+The buildup of the building component to be analysed for the risk of condensation is modelled
+in WUFI Pro 6.8 under the specific component category with accurate thickness and thermal
+properties. The modelled buildup is analysed for condensation risk analysis, which conducts
+the calculation based on BS EN ISO 13788 for the selected location and humidity class.
+
+
+
+
+8 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+1.2.1      Environmental Conditions
+
+The environmental conditions associated with the London City TMY weather file1, with
+humidity class 2: Offices, dwellings with normal occupancy and ventilation in accordance with
+BS EN ISO 13788 Annex A have been used within this study, as shown below in Figure 1 and
+Figure 2. An internal temperature of 20 ° C has been used.
+
+
+
+
+                           Figure 1 - Environnemental Conditions for London City – External Conditions
+
+
+
+
+1
+    https://oikolab.com/
+
+
+
+9 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                        Figure 2 - Environmental Conditions for London City – Internal Conditions
+
+
+
+
+1.3      Thermal Bridging
+
+Thermal bridging (sometimes also called cold bridging) refers to heat loss through a disruption
+in a homogenous wall build-up.
+
+Generally, the thermal elements of a building are made of homogenous (uniform) layers
+consisting of construction and insulating material. An example of this could be a cavity wall
+construction (Figure 3).
+
+
+
+
+                                Figure 3 - Section of a typical homogenous cavity wall build-up
+
+
+Heat loss along this element is uniform, and therefore no bridging occurs. The heat loss
+through this element can therefore be calculated using U-value Calculations.
+
+
+
+
+10 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Bridging occurs when there is a break in the uniform layer of insulation. This could be a
+penetration through the structure such as a balcony fixing, ventilation duct, or window
+casement, or a geometric bridge such as a corner detail (Figure 4).
+
+
+
+
+                                Figure 4 - Plan section of typical corner detail
+
+
+Within a corner, the external area of heat loss in relation to the internal surface of the corner
+is increased, causing accelerated heat loss within this area. This is the reason why corners of
+rooms can often feel cooler and are the first places for dampness and mould to form in extreme
+conditions.
+
+1.3.1    Methodology – Calculations and Conventions
+
+The analysis has been undertaken using THERM software through the GUI of Ladybug and
+Honeybee tools plugins in Rhino/Grasshopper and has been based on the sectional details
+and specifications provided by the client. The THERM Software helps to analyse the heat
+transfer effects in two-dimensional models thus helping to investigate the temperature
+patterns, condensation, moisture damages etc. in building components.
+
+All calculations have been undertaken in line with the following guidance as follows:
+
+    •    Building Research Establishment (BRE) 497 ‘Conventions for Calculating Linear
+         Thermal Transmittance and Temperature Factors’ - 2nd edition 2016
+    •    BS EN ISO 10211:2017 ‘Thermal Bridges in building construction – Heat flows and
+         surface temperatures – Detailed Calculations’
+    •    BS EN ISO 6946:2017 Building components and building elements - Thermal
+         resistance and thermal transmittance - Calculation methods (Incorporating
+         corrigendum December 2021)
+    •    BRE IP 1/06 - ‘Assessing the effects of thermal bridging at junctions and around
+         openings’
+
+
+With the following are highlighted as key to the methodology undertaken:
+    •    Window frames: window frames cannot be calculated within the bridging software, as
+         these will be taken into account via the thermal parameters entered within the SAP
+         modelling for the window frames. Therefore, where needed, details have been
+         truncated to remove these elements and replaced with adiabatic boundaries
+         (boundaries within no thermal loss)
+    •    Repeating thermal bridges are discounted from the modelling where they are within
+         half of their normal centre spacing distance of the junction calculated.
+
+
+
+
+11 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+During the modelling, two calculations are undertaken. Thermal Transmittance (U - value)
+calculations, and surface temperature calculations (FRsi).
+
+Surface temperature calculations (FRsi) focus on the internal surface temperatures on the
+bridge in question. During cool winter periods, internal walls can become cold in places
+causing condensation to form where the moisture in the air is condensing on the surface. This
+in turn can cause mould growth and the subsequent health concerns that come with this.
+
+To ensure that the building does not unnecessarily foster cool surfaces, the surface
+temperature calculations (or FRsi value) should be >0.75 for domestic buildings as per the
+BRE information paper IP 1/06, and ideally >0.80 where possible.
+
+Despite this, there are research papers that show that it is possible for FRsi values to be <0.75
+if ventilation within the space is sufficient. An FRsi <0.75 would have an internal surface
+temperature of ~15oC. FRsi values can be as low as 0.55 where humidity levels are low, and
+ventilation rates are high2. Based on the article, in dwellings (commonly apartments of high
+occupancy or low ventilation), to avoid mould growth on the thermal bridges, the spot
+temperature factor should be FRsi ≥ 0.80 and to avoid surface condensation FRsi ≥ 0.70. In
+detached houses with low occupancy and normal ventilation, to avoid mould growth, the
+temperature factor should be FRsi ≥ 0.65 and to avoid surface condensation FRsi ≥ 0.55. For
+this assessment, the BRE recommended threshold FRsi value is utilised.
+
+During the construction of the detail within the thermal bridging software, materials have been
+assigned to specific construction elements in line with the predicted construction materials
+specified by the design team to be used. These elements have been assigned typical thermal
+values which represent these materials and may not represent the actual data for the specific
+materials or products used on site. An outline of the materials used, and their thermal
+properties is provided within each thermal bridge explanation below.
+
+1.3.2      Environmental Conditions
+
+Within the models, internal and external temperatures, as well as surface resistances have to
+be added in order to give a fair representation of real-life circumstances and the action of heat
+transfer from a gas (air) to a solid construction material.
+
+Internal temperatures have been modelled at 20°C and external temperatures at 0°C, in line
+with BRE guidance. Where the junctions are associated with an unheated corridor, an external
+boundary condition with a temperature of 10°C has been applied to the corridor as a worst-
+case scenario, even though unheated corridors in the UK generally experience a temperature
+of 15-18°C.
+
+Surface resistances have been allocated to each exposed surface in order to account for the
+resistance associated with still air layers adjacent to a surface. As expected, these resistance
+values are lower for external surfaces due to the greater movement of air when compared to
+internal surfaces. These have been allocated to each surface as shown in Table 2 3.
+
+
+
+
+2
+    Critical values for the temperature factor to assess thermal bridges: Targo Kalamees (2006)
+3
+  Section 6.8, Table 7 of Building components and building elements - Thermal resistance and thermal
+transmittance - Calculation methods (ISO 6946:2017)
+
+
+
+12 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                      Surface                           Direction of heat flow
+                      resistance
+                      (m2.K/W)                    Up           Horizontal            Down
+
+                      Rsi                        0.10              0.13              0.17
+
+                      Rse                        0.04              0.04              0.04
+
+                                Table 2 - Surface resistances for exposed surfaces
+
+
+
+
+13 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Condensation Risk
+Modelling/Results
+
+
+
+
+14 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+2.0 WUFI Condensation Risk Modelling
+The condensation risk analysis was carried out for 4 no. exterior wall buildups and 1 no.
+internal floor buildup associated with the Proposed Development in WUFI Pro 6.8 and 7.0
+(Transient Simulation). Environmental conditions used for the assessment are detailed in the
+previous section of the report.
+
+Details provided by Golding Homes were used to create the models in the software.
+
+WUFI condensation risk analysis is a coupled heat and moisture transport simulation to look
+at the impact of long-term exposure to high moisture conditions. This involves dynamic hourly
+condensation risk analysis over a period of at least 5-10 years. An assessment period of 10
+years is used for this study. Since the material library in WUFI software is limited, products
+with similar properties to those of the proposed wall buildups have been used.
+
+Table 3 provides details of the data inputted into the WUFI Pro software.
+
+
+                Parameter                                  Input Data
+
+                 Location                                   London
+
+               Weather File                        London City_Oiko.TMY.epw
+
+               Orientation                                 Southwest
+
+             Element Height                     Short Building, Height up to 10m
+
+           Calculation Period                        10 Years (2025-2035)
+
+           Internal Conditions           ISO 13788, Humidity Class 2, Temperature 20oC
+
+            Min. Temperature                                  -3.2
+
+            Max. Temperature                                 35.8
+
+           Mean Temperature                                   11.2
+
+         Min. Relative Humidity                               28
+
+         Max. relative Humidity                               100
+
+
+        Mean Relative Humidity                               80.5
+
+
+            Normal Rain Sum                                  742.4
+
+
+           Mean Wind Speed                                    3.9
+
+
+               Cloud Index                                   0.66
+
+
+
+
+15 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                Parameter                                            Input Data
+
+       External Heat Resistance
+                                                            0.0588 (External Wall)
+     including long-wave radiation
+
+           Sd-value (External)                                           -
+
+         Short Wave Radiation
+                                                      0.68 (External Wall – Red Brick)
+              Absorptivity
+
+       Adhering Fraction of Rain                              0.7 (External Wall)
+
+
+       Explicit Radiation Balance                                       Yes
+
+
+    Ground Short Wave Reflectivity                                      0.2
+
+
+         Long Wave Emissivity                                           0.9
+
+
+        Interior Heat Resistance                                       0.125
+
+
+           Sd-value (Internal)                                       No Coating
+
+                                     Table 3 - WUFI Pro input data
+
+
+
+
+16 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+2.1      External Wall Type 1
+
+The model of the external wall build-up in WUFI Pro and all its materials are depicted below
+in the Figure 5.
+
+
+
+
+                           Figure 5. The external wall buildup modelled in WUFI Pro Software
+
+
+The model of the proposed wall build-up is analysed under the London City weather file and
+humidity class 2, as described in Section 1.2.1.
+
+
+
+
+17 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Exterior Surface
+
+As per the results, the relative humidity on the exterior face is constantly above 80%, and as
+the temperature falls below 0°C during the winter months, there can be localised frost
+formation on the surface of the external brickwork, which is relatively common. Since it is not
+a prolonged exposure, the risk of frost damage is negligible. The surface temperature is
+always above the dewpoint temperature, and so there is no risk of dew water formation on the
+exterior face.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is below the critical water content,
+constantly providing an unfavourable condition for the mould to grow.
+
+
+
+
+                                Figure 6. Exterior Surface – Temperature/Humidity Graph
+
+
+
+
+18 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 7. Exterior Surface – Temperature/Dewpoint Graph
+
+
+
+
+                                         Figure 8. Exterior Surface – WUFI Bio
+
+
+
+
+19 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Insulation Layer – External Face
+
+Insulation layers are critical points where condensation can potentially occur. As per the
+results, the relative humidity on the external face of the insulation is between 60-95% during
+the 10-year assessment period, with the humidity reaching close to 95% during winter and
+then dropping close to 60% in summer. Although the relative humidity is above 80%, the
+majority of the time (as seen in the graph below), the temperature is always above 0 OC.
+Hence, there is no risk of localised frost or corrosion. Also, as the surface temperature is
+constantly above the dewpoint temperature, there is no risk of dew water formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 9. Insulation Layer (Exterior Face) – Temperature/Humidity Graph
+
+
+
+
+20 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                       Figure 10. Insulation Layer (Exterior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                Figure 11. Insulation Layer (Exterior Face) – WUFI Bio
+
+
+
+
+21 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Insulation Layer –Internal Face
+
+As per the results, the relative humidity on the internal face of the insulation is between 45-
+95% during the 10-year assessment period, peaking during the rainy season and then
+gradually dropping. Since the relative humidity is not constantly above 80%, there is no risk
+of corrosion and localised frost formation. The surface temperature is constantly above the
+dewpoint temperature, hence there is no risk of dew water formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 12. Insulation Layer (Interior Face) – Temperature/Humidity Graph
+
+
+
+
+22 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                        Figure 13. Insulation Layer (Interior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                 Figure 14. Insulation Layer (Interior Face) – WUFI Bio
+
+
+
+Interior Surface
+
+The results of the interior face show that the relative humidity is between 54-80% in the 10-
+year assessment period, which is below the 80% threshold mark, indicating there is no risk of
+corrosion. The dewpoint temperature is below the surface temperature, hence there is no risk
+of dew water formation and frost.
+
+
+
+23 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+The LIM B1 and LIM B2 curves (Figure 17) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. As per the results, the internal
+surface (gypsum plasterboard) is below the LIM B1 curve and the B2 curve. Further
+assessment was conducted using the WUFI Bio plugin, which indicated that there is no risk of
+mould growth as the water content in the spores is not reaching the critical water content
+(Figure 18) and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                                Figure 15. Internal Surface – Temperature/Humidity Graph
+
+
+
+
+                                Figure 16. Internal Surface – Temperature/Dewpoint Graph
+
+
+
+
+24 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 17. Internal Surface – Isopleth Graph
+
+
+
+
+                                  Figure 18. Internal Surface – WUFI Bio
+
+
+Overall, there is no risk of condensation and mould growth for the assessed external wall
+buildup. Although the relative humidity reaches above 80% during winter/rainy season in the
+external face of the insulation, the corresponding temperature is above 0 OC. Hence, there is
+no risk of localised frost and corrosion.
+
+
+
+
+25 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+2.2      External Wall Type 2
+
+The model of the external wall build-up modelled in WUFI Pro and all its materials are depicted
+below in the Figure 19.
+
+
+
+
+                          Figure 19. The external wall buildup modelled in WUFI Pro Software
+
+
+The model of the proposed wall build-up is analysed under the London City weather file and
+humidity class 2, as described in Section 1.2.1.
+
+
+
+
+26 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Exterior Surface
+
+As per the results, the relative humidity on the exterior face is constantly above 80%, and as
+the temperature falls below 0°C during the winter months, there can be localised frost
+formation on the surface of the external brickwork, which is relatively common. Since it is not
+a prolonged exposure, the risk of frost damage is negligible. The surface temperature is
+always above the dewpoint temperature, and so there is no risk of dew water formation on the
+exterior face.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is below the critical water content,
+constantly providing an unfavourable condition for the mould to grow.
+
+
+
+
+                                Figure 20. Exterior Surface – Temperature/Humidity Graph
+
+
+
+
+27 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 21. Exterior Surface – Temperature/Dewpoint Graph
+
+
+
+
+                                         Figure 22. Exterior Surface – WUFI Bio
+
+
+
+
+28 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Insulation Layer – External Face
+
+Insulation layers are critical points where condensation can potentially occur. As per the
+results, the relative humidity on the external face of the insulation is between 70-90% during
+the 10-year assessment period, with the humidity reaching close to 90% during the rainy
+season and then dropping close to 70% in summer. Although the relative humidity is above
+80%, the majority of the time (as seen in the graph below), the temperature is always above
+0 OC. Hence, there is no risk of localised frost or corrosion. Also, as the surface temperature
+is constantly above the dewpoint temperature, there is no risk of dew water formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 23. Insulation Layer (Exterior Face) – Temperature/Humidity Graph
+
+
+
+
+29 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                       Figure 24. Insulation Layer (Exterior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                Figure 25. Insulation Layer (Exterior Face) – WUFI Bio
+
+
+
+
+30 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Insulation Layer –Internal Face
+
+As per the results, the relative humidity on the internal face of the insulation is between 45-
+95% during the 10-year assessment period. As the relative humidity is below 80% majority of
+the time, and the surface temperature is constantly above the dewpoint temperature, there is
+no risk of corrosion, frost or dew water formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 26. Insulation Layer (Interior Face) – Temperature/Humidity Graph
+
+
+
+
+31 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                        Figure 27. Insulation Layer (Interior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                 Figure 28. Insulation Layer (Interior Face) – WUFI Bio
+
+
+
+
+32 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Interior Surface
+
+The results of the interior face show that the relative humidity is between 48-78% in the 10-
+year assessment period, which is below the 80% threshold mark, indicating there is no risk of
+corrosion. The dewpoint temperature is below the surface temperature, hence there is no risk
+of dew water formation and frost.
+
+The LIM B1 and LIM B2 curves (Figure 31) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. As per the results, the internal
+surface (gypsum plasterboard) is below the LIM B1 curve and the B2 curve. Further
+assessment was conducted using the WUFI Bio plugin, which indicated that there is no risk of
+mould growth as the water content in the spores is not reaching the critical water content
+(Figure 32) and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                                Figure 29. Internal Surface – Temperature/Humidity Graph
+
+
+
+
+33 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 30. Internal Surface – Temperature/Dewpoint Graph
+
+
+
+
+                                       Figure 31. Internal Surface – Isopleth Graph
+
+
+
+
+34 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 32. Internal Surface – WUFI Bio
+
+
+Overall, there is no risk of condensation and mould growth for the assessed external wall
+buildup. Although the relative humidity reaches above 80% during winter/rainy season in the
+external face of the insulation, the corresponding temperature is above 0 OC. Hence, there is
+no risk of localised frost and corrosion.
+
+
+
+
+35 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+2.3      External Wall Type 3
+
+The model of the external wall build-up modelled in WUFI Pro, and all its materials are depicted
+below in the Figure 33.
+
+
+
+
+                          Figure 33. The external wall buildup modelled in WUFI Pro Software
+
+
+The model of the proposed wall build-up is analysed under the London City weather file and
+humidity class 2, as described in Section 1.2.1.
+
+
+
+
+36 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Exterior Surface
+
+As per the results, the relative humidity on the exterior face is constantly above 80%, and as
+the temperature falls below 0°C during the winter months, there can be localised frost
+formation on the surface of the external brickwork, which is relatively common. Since it is not
+a prolonged exposure, the risk of frost damage is negligible. The surface temperature is
+always above the dewpoint temperature, and so there is no risk of dew water formation on the
+exterior face.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is below the critical water content,
+constantly providing an unfavourable condition for the mould to grow.
+
+
+
+
+                                Figure 34. Exterior Surface – Temperature/Humidity Graph
+
+
+
+
+37 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 35. Exterior Surface – Temperature/Dewpoint Graph
+
+
+
+
+                                         Figure 36. Exterior Surface – WUFI Bio
+
+
+
+
+38 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Insulation Layer – External Face
+
+Insulation layers are critical points where condensation can potentially occur. As per the
+results, the relative humidity on the external face of the insulation is between 70-95% during
+the 10-year assessment period, with the humidity reaching close to 95% during winter/rainy
+season and then dropping close to 70% in summer. Although the relative humidity is above
+80%, the majority of the time (as seen in the graph below), the temperature is always above
+0 OC. Hence, there is no risk of localised frost or corrosion. Also, as the surface temperature
+is constantly above the dewpoint temperature, there is no risk of dew water formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 37. Insulation Layer (Exterior Face) – Temperature/Humidity Graph
+
+
+
+
+39 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                       Figure 38. Insulation Layer (Exterior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                Figure 39. Insulation Layer (Exterior Face) – WUFI Bio
+
+
+
+
+40 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Insulation Layer –Internal Face
+
+Insulation layers are critical points where condensation can potentially occur. As per the
+results, the relative humidity on the internal face of the insulation is between 50-95% during
+the 10-year assessment period. The relative humidity is below 80% the majority of the time,
+and the surface temperature is also constantly above the dewpoint temperature. Hence, there
+is no risk of corrosion, frost or dew water formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 40. Insulation Layer (Interior Face) – Temperature/Humidity Graph
+
+
+
+
+41 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                        Figure 41. Insulation Layer (Interior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                 Figure 42. Insulation Layer (Interior Face) – WUFI Bio
+
+
+
+
+42 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Interior Surface
+
+The results of the interior face show that the relative humidity is between 50-95% in the 10-
+year assessment period, which is below the 80% threshold mark, indicating there is no risk of
+corrosion. The dewpoint temperature is below the surface temperature, hence there is no risk
+of dew water formation and frost.
+
+The LIM B1 and LIM B2 curves (Figure 45) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. As per the results, the internal
+surface (gypsum plasterboard) is below the LIM B1 curve and the B2 curve. Further
+assessment was conducted using the WUFI Bio plugin, which indicated that there is no risk of
+mould growth as the water content in the spores is not reaching the critical water content
+(Figure 46) and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                                Figure 43. Internal Surface – Temperature/Humidity Graph
+
+
+
+
+43 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 44. Internal Surface – Temperature/Dewpoint Graph
+
+
+
+
+                                       Figure 45. Internal Surface – Isopleth Graph
+
+
+
+
+44 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 46. Internal Surface – WUFI Bio
+
+
+Overall, there is no risk of condensation and mould growth for the assessed external wall
+buildup. Although the relative humidity reaches above 80% during winter/rainy season in the
+external face of the insulation, the corresponding temperature is above 0 OC. Hence, there is
+no risk of localised frost and corrosion.
+
+
+
+
+45 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+2.4      External Wall Type 4
+
+The model of the external wall build-up modelled in WUFI Pro and all its materials are depicted
+below in the Figure 47.
+
+
+
+
+                          Figure 47. The external wall buildup modelled in WUFI Pro Software
+
+
+The model of the proposed wall build-up is analysed under the London City weather file and
+humidity class 2, as described in Section 1.2.1.
+
+
+
+
+46 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Exterior Surface
+
+As per the results, the relative humidity on the exterior face is constantly above 80%, and as
+the temperature falls below 0°C during the winter months, there can be localised frost
+formation on the surface of the external brickwork, which is relatively common. Since it is not
+a prolonged exposure, the risk of frost damage is negligible. The surface temperature is
+always above the dewpoint temperature, and so there is no risk of dew water formation on the
+exterior face.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is below the critical water content,
+constantly providing an unfavourable condition for the mould to grow.
+
+
+
+
+                                Figure 48. Exterior Surface – Temperature/Humidity Graph
+
+
+
+
+47 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 49. Exterior Surface – Temperature/Dewpoint Graph
+
+
+
+
+                                         Figure 50. Exterior Surface – WUFI Bio
+
+
+
+
+48 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Outer Insulation Layer – External Face
+
+Insulation layers are critical points where condensation can potentially occur. As per the
+results, the relative humidity on the external face of the insulation is between 80-100% during
+the 10-year assessment period, with the humidity reaching close to 98% during winter/rainy
+season and then dropping close to 80% in summer. Although the relative humidity is above
+80%, the majority of the time (as seen in the graph below), the temperature is always above
+0 OC. Hence, there is no risk of localised frost or corrosion. Also, as the surface temperature
+is constantly above the dewpoint temperature, there is no risk of dew water formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 51. Insulation Layer (Exterior Face) – Temperature/Humidity Graph
+
+
+
+
+49 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                       Figure 52. Insulation Layer (Exterior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                Figure 53. Insulation Layer (Exterior Face) – WUFI Bio
+
+
+
+
+50 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Outer Insulation Layer –Internal Face
+
+Insulation layers are critical points where condensation can potentially occur. As per the
+results, the relative humidity on the internal face of the insulation is between 65-90% during
+the 10-year assessment period. As previously mentioned, although the relative humidity is
+above 80%, the majority of the time (as seen in the graph below), the temperature is always
+above 0 OC. Hence, there is no risk of localised frost or corrosion. Also, as the surface
+temperature is constantly above the dewpoint temperature, there is no risk of dew water
+formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 54. Insulation Layer (Interior Face) – Temperature/Humidity Graph
+
+
+
+
+51 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                        Figure 55. Insulation Layer (Interior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                 Figure 56. Insulation Layer (Interior Face) – WUFI Bio
+
+
+
+
+52 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Inner Insulation Layer – External Face
+
+As per the results, the relative humidity on the internal face of the insulation is between 60-
+85% during the 10-year assessment period. The relative humidity is below 80% the majority
+of the time, and the surface temperature is also constantly above the dewpoint temperature.
+Hence, there is no risk of corrosion, frost or dew water formation.
+
+Further assessment was conducted using the WUFI Bio plugin, which indicated that there is
+no risk of mould growth as the water content in the spores is not reaching the critical water
+content and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                        Figure 57. Insulation Layer (Interior Face) – Temperature/Humidity Graph
+
+
+
+
+53 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                        Figure 58. Insulation Layer (Interior Face) – Temperature/Dewpoint Graph
+
+
+
+
+                                 Figure 59. Insulation Layer (Interior Face) – WUFI Bio
+
+
+
+
+54 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Interior Surface
+
+The results of the interior face show that the relative humidity is between 50-78% in the 10-
+year assessment period, which is below the 80% threshold mark, indicating there is no risk of
+corrosion. The dewpoint temperature is below the surface temperature, hence there is no risk
+of dew water formation and frost.
+
+The LIM B1 and LIM B2 curves (Figure 62) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. As per the results, the internal
+surface (gypsum plasterboard) is below the LIM B1 curve and the B2 curve. Further
+assessment was conducted using the WUFI Bio plugin, which indicated that there is no risk of
+mould growth as the water content in the spores is not reaching the critical water content
+(Figure 63) and also because mould requires prolonged favourable conditions to grow.
+
+
+
+
+                                Figure 60. Internal Surface – Temperature/Humidity Graph
+
+
+
+
+55 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 61. Internal Surface – Temperature/Dewpoint Graph
+
+
+
+
+                                       Figure 62. Internal Surface – Isopleth Graph
+
+
+
+
+56 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 63. Internal Surface – WUFI Bio
+
+
+Overall, there is no risk of condensation and mould growth for the assessed external wall
+buildup. Although the relative humidity reaches above 80% during winter/rainy season in the
+external insulation, the corresponding temperature is above 0 OC. Hence, there is no risk of
+localised frost and corrosion.
+
+
+
+
+57 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+2.5      Internal Floor
+
+The model of the internal floor build-up is modelled in WUFI Pro 7.0, and all its materials are
+depicted below in the Figure 47.
+
+
+
+
+                          Figure 64. The internal floor buildup modelled in WUFI Pro Software
+
+
+The model of the proposed internal floor build-up is analysed under the London City weather
+file and humidity class 2, as described in Section 1.2.1.
+
+
+
+
+58 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Floor Board Layer
+
+As per the results, the relative humidity on the exterior face is between 50-75% with a
+corresponding temperature of 20 oC. As the relative humidity is below 80% and there is
+constant drying happening during the summer months, there is no risk of corrosion,
+condensation and mould growth.
+
+The LIM B1 and LIM B2 curves (Figure 66) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. The results for the floorboard
+are below the LIM B1 curve and the B2 curve, hence no risk of mould growth.
+
+
+
+
+                                Figure 65. Floorboard – Temperature/Humidity Graph
+
+
+
+
+59 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 66. Floorboard – Isopleth Graph
+
+
+
+
+60 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Lathe and Plaster Layer
+
+As per the results, the relative humidity on the exterior face is between 50-70% with a
+corresponding temperature of approx. 20 oC. As the relative humidity is below 80% and there
+is constant drying happening during the summer months, there is no risk of corrosion,
+condensation and mould growth.
+
+The LIM B1 and LIM B2 curves (Figure 68) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. The results for the lathe and
+plaster layer are below the LIM B1 curve and the B2 curve, hence no risk of mould growth.
+
+
+
+
+                                Figure 67. Lathe and Plaster – Temperature/Humidity Graph
+
+
+
+
+61 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 68. Lathe and Plaster – Isopleth Graph
+
+
+
+
+62 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Insulation Layer
+
+As per the results, the relative humidity on the exterior face is between 50-70% with a
+corresponding temperature of approx. 20 oC. As the relative humidity is below 80% and there
+is constant drying happening during the summer months, there is no risk of corrosion,
+condensation and mould growth.
+
+The LIM B1 and LIM B2 curves (Figure 70) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. The results for the insulation
+layer are below the LIM B1 curve and the B2 curve, hence no risk of mould growth.
+
+
+
+
+                                Figure 69. Insulation Layer – Temperature/Humidity Graph
+
+
+
+
+63 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 70. Insulation Layer – Isopleth Graph
+
+
+
+
+64 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Insulation Layer (Ceiling)
+
+As per the results, the relative humidity on the exterior face is between 50-72% with a
+corresponding temperature of approx. 20 oC. As the relative humidity is below 80% and there
+is constant drying happening during the summer months, there is no risk of corrosion,
+condensation and mould growth.
+
+The LIM B1 and LIM B2 curves (Figure 72) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. The results for the insulation
+layer in contact with the ceiling board are below the LIM B1 curve and the B2 curve, hence no
+risk of mould growth.
+
+
+
+
+                           Figure 71. Insulation Layer (Ceiling) – Temperature/Humidity Graph
+
+
+
+
+65 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 72. Insulation Layer (Ceiling) – Isopleth Graph
+
+
+
+
+66 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Plasterboard (Internal Ceiling)
+
+As per the results, the relative humidity on the exterior face is between 50-75% with a
+corresponding temperature of approx. 20 oC. As the relative humidity is below 80% and there
+is constant drying happening during the summer months, there is no risk of corrosion,
+condensation and mould growth.
+
+The LIM B1 and LIM B2 curves (Figure 72) depict the conditions for mould growth in
+biodegradable and non-biodegradable materials, respectively. The results for the plasterboard
+are below the LIM B1 curve and the B2 curve, hence no risk of mould growth.
+
+
+
+
+                                Figure 73. Plasterboard – Temperature/Humidity Graph
+
+
+
+
+67 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 74. Plasterboard – Isopleth Graph
+
+
+
+Further assessment was conducted for the buildup using the WUFI Bio plugin, which indicated
+that there is no risk of mould growth as the water content in the spores is not reaching the
+critical water content (Figure 75) and also because mould requires prolonged favourable
+conditions to grow.
+
+
+
+
+68 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                    Figure 75. WUFI Bio Results
+
+
+Overall, there is no risk of corrosion, condensation or mould growth for the assessed internal
+floor buildup.
+
+
+
+
+69 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+    3.0 Thermal Bridge Modelling
+
+The thermal bridge assessment has been conducted for the junction between the internal floor
+and external wall to determine the risk of condensation and mould growth at the junction. The
+detail has been replicated within the modelling software in order to match the proposed
+construction, and a copy of the architect's detailed drawing has been provided for comparison
+and referenced in the analysis below.
+
+FRsi calculation has been undertaken on the assessed bridge, with the minimum temperature
+of internal surfaces shown. Generally, the minimum surface temperature which must be
+achieved on all surfaces is ~15oC. This will ensure that condensation is kept to a minimum.
+FRsi values can be as low as 0.55 where humidity levels are low, and ventilation rates are
+high4. Based on the article, in dwellings (commonly apartments of high occupancy or low
+ventilation), to avoid mould growth on the thermal bridges, the spot temperature factor should
+be FRsi ≥ 0.80 and to avoid surface condensation FRsi ≥ 0.70. In detached houses with low
+occupancy and normal ventilation, to avoid mould growth, the temperature factor should be
+FRsi ≥ 0.65 and to avoid surface condensation FRsi ≥ 0.55.
+
+The thermal bridge calculation has been performed for the junction using BRE standards, i.e.
+for an external temperature of 0°C and an internal temperature of 20°C.
+
+
+
+
+4
+    Critical values for the temperature factor to assess thermal bridges: Targo Kalamees (2006)
+
+
+
+
+70 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+3.1      Detail 1: Internal Floor/External Wall
+
+
+A detailed model of the junction was created in Rhino /Grasshopper and assessed using the
+THERM software through the GUI of Ladybug and Honeybee tools plugins. The FRsi value of
+0.778 > 0.75 indicates this junction is not at risk of condensation and mould growth.
+
+
+
+
+                       Figure 76. Detailed construction drawing of the junction (Ubique Architects)
+
+
+
+
+71 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+    Figure 77. The bridge modelled in Rhino/Grasshopper software with materials assigned alongside their conductivities.
+
+
+
+
+                                     Figure 78 - Thermal plan of the modelled junction
+
+
+
+
+72 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+                                Figure 79 - Heat flux through the modelled junction
+
+
+
+
+73 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+             Figure 80 - Dewpoint plan (dewpoint temperature of 1.9 degree Celsius) of the modelled junction
+
+
+
+The line of condensation (white line) in the Figure 80 is determined by calculating the thermal
+profile within the buildup under the conditions of 30 % internal humidity and delta T
+(temperature difference) of 20oC. This analysis helps to determine the position at which the
+dew point temperature (1.9oC) is reached with the buildup and provides a graphical
+representation of the temperature distribution. The analysis is purely based on temperature
+and does not consider the movement of vapour/moisture or vapour pressure distribution.
+
+
+
+
+74 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+Conclusion
+
+
+
+
+75 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+4.0 Conclusion
+This Condensation Risk Analysis Report has been compiled by SRE Ltd for Golding Homes
+(The Client) in order to address the condensation risks associated with 4 no. exterior wall
+buildups and 1 no. internal floor buildup of the proposed refurbishment at 63-79 London Road,
+Maidstone, Kent (The Proposed Development).
+
+The analysis has been undertaken using a dynamic “Transient Method” condensation risk
+analysis software WUFI Pro 6.8 and 7.0, to address any risk of interstitial condensation and
+mould growth associated with the proposed wall buildups.
+
+WUFI condensation risk analysis is a coupled heat and moisture transport simulation to look
+at the impact of long-term exposure to high moisture conditions. This involves dynamic hourly
+condensation risk analysis over a period of at least 5-10 years. An assessment period of 10
+years is used for this study. Since the material library in WUFI software is limited, products
+with similar properties as that of the proposed wall buildups have been used.
+
+The assessment has been conducted in accordance with the following standards:
+
+    •    BS EN ISO 13788:2012
+    •    BS EN ISO 6946
+    •    BS 5250-2021
+    •    BS EN 15026
+
+The drawing references for the buildup and sectional details are as follows:
+
+    •    811-WD-515 - P1 - Wall Type Detail 1, 2, 3 & 4
+    •    811-WD-518 - P1 - Villa Floor and External Wall Detail
+
+Condensation risk calculations were carried out in WUFI Pro 6.8 for the external wall buildups
+and WUFI Pro 7.0 for the internal floor buildup to understand the risk of condensation and
+mould growth. The buildups were assessed with humidity class 2: Offices, dwellings with
+normal occupancy and ventilation under the London City Typical Meteorological Year (TMY)
+weather file.
+
+The results in the 10-year assessment period (2025 - 2035) indicated there is no risk of
+condensation and mould growth for the assessed external wall buildups. Although the relative
+humidity reaches above 80% during winter/rainy season in the external face of the insulation,
+the corresponding temperature is above 0 OC. Hence, there is no risk of localised frost or
+corrosion unless the unlikely situation of temperature dropping below 0 °C for a prolonged
+period in the future.
+
+The results of the internal floor buildup also indicated that there is no risk of condensation and
+mould growth for the assessed buildup. The internal humidity is always between 50 (summer)
+– 75% (rainy season) with a corresponding temperature of 20 OC. A thermal bridge
+assessment was also conducted for the junction between the internal floor and external wall
+to determine the risk of condensation and mould growth. The results of the assessment show
+that the junction achieves an FRsi (surface temperature coefficient) value of 0.778, which is
+greater than the BRE recommended threshold of 0.75. Hence, there is no risk of condensation
+and mould growth associated with the junction.
+
+All of the results within this report are based on the proposed materials and construction details
+provided to SRE – and assume that on-site construction quality of workmanship is as per
+
+
+
+76 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+manufacturers’ specifications/requirements. The results are only applicable if a proper thermal
+comfort range (heating and ventilation) is maintained in the spaces as designed and SRE does
+not take responsibility if the built components are not as per the details and design
+specifications provided and do not ensure thermal comfort within spaces.
+
+
+
+
+77 Condensation Risk Analysis
+63-79 London Road, Maidstone
+
+
+
+
+ T. +44 (0)1730 710044
+ E. info@sre.co.uk
+ W. sre.co.uk
+
+ 3 London Square
+ Cross Lanes
+ Guildford
+ GU1 1UJ
+
+
+
+78 Condensation Risk Analysis
+

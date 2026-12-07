@@ -166,3 +166,100 @@ Consequences, recorded so Stage 3 does not re-litigate them:
    λ 0.16 for wood-fibre insulation board.
 4. Every figure in the agent's report is treated as a **lead, not a source**, until re-fetched in the
    session that uses it. The URLs above are the corrected starting points.
+
+## 7. Stage 3 completed material-source audit (2026-12-07)
+
+**Material sourcing completed: 17 named product rows, including all six required core materials.**
+This supersedes the sourcing blockers above, not the historical record or the app's Stage 3 status.
+The worked-example fixture in §3 was not changed. Solver, comparison, UI and deployment validation
+remain the coordinating builder's work.
+
+Deliverables:
+
+- `src/data/materials.ts`: exports `materials: Material[]`; every row has its citation, source label,
+  licence note and product/condition caveat. No other application code was changed by this task.
+- `evidence/research/material-source-audit.json`: each row's URL, HTTP result and retrieval time,
+  exact supporting quotes and page/section positions, selected numbers, selection basis and caveats.
+- `evidence/research/material-source-texts/verified-*`: fresh HTTP records (including final URL,
+  content type, size and SHA-256), fetched documents and extracted text. Earlier cache files remain
+  untouched leads, not verification. No source numbers were accepted from search snippets alone.
+
+### Verified rows
+
+λ is in W/(m·K); μ is dimensionless. These are fixed screening inputs, not installation specifications.
+The audit links each ID below to its individual primary publication. Merchant-hosted documents are
+identified as such rather than passed off as manufacturer-hosted URLs.
+
+| ID | Named product / material | λ | μ | Selection or limitation |
+|---|---|---:|---:|---|
+| `brick` | Wienerberger Sandown Class B solid brick | 0.72 | 10 | Dry unit value; higher endpoint of tabulated 5/10; October 2007 sheet |
+| `pir` | Ediltec POLIISO EXTRA foil-faced PIR | 0.022 | 89000 | Declared λD; published μ ≈ 89,000 for the aluminium-faced product, **not bare PIR** |
+| `wood-fibre` | STEICOinternal internal insulation board | 0.038 | 5 | Declared λD, 160 kg/m³ insulation board; never the solid-timber 0.16 |
+| `lime-plaster` | Baumit Klima RK 70 N lime plaster | 0.93 | 10 | Uses dry P90 bound ≤ 0.93; μ approximately 10 |
+| `plasterboard` | Rigips Die Leichte 25 MR gypsum plasterboard | 0.25 | 10 | Dry μ; wet μ is 4; supplied board is 25 mm |
+| `mineral-wool` | Knauf Supafil Cavity Wall 034 blown glass mineral wool | 0.034 | 1 | Declared λD at nominal 35 ± 5 kg/m³; wall-fill product |
+| `cellulose` | Warmcel blown cellulose | 0.038 | 2 | ETA declared λ at 23 °C / 50% RH; wall density at least 50 kg/m³ |
+| `aircrete` | H+H Celcon High Strength block | 0.17 | 10 | Archived DoP; dry P50 λ, 750 kg/m³; higher endpoint of μ 5/10 |
+| `eps70` | Jablite EPS 70 expanded polystyrene | 0.038 | 40 | 10 °C conductivity; upper endpoint of μ 20–40 |
+| `xps` | JACKODUR KF 300 Standard extruded polystyrene | 0.035 | 140 | Pair applies to **100–180 mm only**; other thickness columns differ |
+| `osb` | EGGER OSB 3 E0 CE ELS sheathing, recipe 735 | 0.13 | 200 | Dry-cup μ; wet-cup value 150; not generic plywood/OSB |
+| `gypsum-fibre` | fermacell standard gypsum fibreboard | 0.32 | 13 | Not paper-faced plasterboard or the coated Vapor variant |
+| `calcium-silicate` | Clima Redboard basic calcium silicate board | 0.075 | 3 | Declared 23/50 λ; rated value 0.080; capillary behaviour not modelled |
+| `hemp-jute` | THERMO HEMP COMBI JUTE flexible insulation | 0.038 | 2 | February 2026 declaration; upper endpoint of μ 1–2 |
+| `cork` | Amorim expanded insulation corkboard | 0.040 | 20 | Explicit ACERMI declared λ; published MU20 declaration |
+| `wood-fibre-rigid` | STEICOtherm dry rigid insulation | 0.037 | 3 | Distinct dry-process 110 kg/m³ board for supported wall/roof use; not weatherproof sheathing |
+| `cement-lime-render` | Baumit SEP decorative cement-lime topcoat | 0.89 | 20 | P90 tabulated λ; approximate μ; not a generic basecoat |
+
+No duplicate labels or thickness variants were added to inflate the count. The two STEICO rows are
+separate products with different processes, densities, μ values and intended wall applications.
+The EPS, plasterboard and mineral-wool rows each select one identifiable product, not a family average.
+
+### Important corrections and modelling limits
+
+- **Physibel A13 does not contain λ.** A fresh HTTP-200 fetch and visual reading of all five pages
+  showed μ/density tables and foil sd values only. The earlier §6 description of a “λ-plus-μ set” was
+  mistaken. None of that table was copied into the module.
+- **The image-only blocker is resolved by visual reading, not invented OCR.** Warmcel ETA-15/0875
+  page 6 supplies λD,23,50 = 0.038 and μ = 2.0. H+H HHUK-003 page 1 supplies dry λ = 0.17 and μ 5/10.
+  Both were fetched HTTP 200 in this session. Their text extraction is still essentially empty.
+- **PIR facings matter.** POLIISO EXTRA explicitly has two multilayer aluminium facings. Its approximate
+  μ 89,000 must not be described as foam-core μ 60. A homogeneous layer cannot locate the two foils
+  separately; the datasheet does not state the μ test specimen thickness. Joints, punctures and air
+  leakage are outside the calculation. No desired verdict was used to choose or alter these values.
+- **One number does not remove uncertainty.** Higher μ is not universally conservative for condensation
+  or drying. Dry/wet alternatives, bounds, approximate numbers and thickness-specific pairs are stated
+  in the module notes and audit. Declared/dry λ is not automatically in-service design λ. The present
+  `Material` type has no range/conditioning/thickness fields; consumers must preserve the notes rather
+  than presenting each pair as universally valid. XPS requires particular attention to its 100–180 mm
+  range; the Rigips source specifies a 25 mm product.
+- A readable source does not prove current supply performance. The older brick and aircrete documents
+  are clearly labelled archival. The table is not a substitute for the actual installed product's data.
+
+### Reuse and licence position
+
+This delivers **individually attributed numeric facts**, not an open-licensed copy of the manufacturers'
+publications and not a wholesale competitor table. No open document licence was found or invented.
+The original owners retain copyright; linked documents, artwork and trademarks are not relicensed by
+this project's MIT licence. Research caches are not imported into the app. Warmcel's ETA page 2 limits
+partial reproduction; its row explicitly says numeric fact citation only, not an approved ETA extract.
+Knauf's source also expressly reserves reproduction rights. This is an honest reuse record, not legal
+clearance to redistribute the source PDFs. The old “licence solved” interpretation must not reappear.
+
+### Checks and handoff to the solver/UI builder
+
+- `node_modules/.bin/tsc --strict --noEmit --skipLibCheck --target ES2022 --module ESNext
+  --moduleResolution bundler src/data/materials.ts` → **exit 0** for the 17-row module and its type dependency.
+- Runtime extraction of the module and comparison to the JSON audit → **PASS**: 17 unique IDs/names,
+  identical URLs and λ/μ pairs, six core IDs present, every row has a note/licence/source label, and
+  the core wood-fibre λ is in 0.036–0.050.
+- All **17** row citations have fresh **HTTP 200** records; all **17** cached raw files match their
+  recorded SHA-256 and byte count. **102** whitespace-normalized quotes match extracted source text;
+  **22** short quotes were verified visually (including four labels interrupted by table columns in
+  text extraction). No quote remains unverified.
+- No npm install, provider retries, secret access, contract/spec/config/AGENTS edits, app implementation,
+  commit or deployment was performed. The full Stage 3 gate was not run for this sourcing-only task.
+- Core IDs for integration: `brick`, `pir`, `wood-fibre`, `lime-plaster`, `plasterboard`, `mineral-wool`.
+  Use the exported `materials` array. Keep names, citations and notes visible and revalidate the actual
+  representative comparison rather than assuming generic material values still apply.
+- Scope deliberately leaves `STATE.md` and `project/memory.md` to the coordinating builder. Source data
+  is available before UI reliance; this section is the sourcing handoff, not approval of the slice.

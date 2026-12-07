@@ -4,12 +4,15 @@ Durable facts a fresh session needs. Read at session start. Keep it short and cu
 
 ## Current handoff (2026-12-07 Stage 3)
 
+- Physics tests completed: `src/lib/glaser.test.ts` (40) and `src/lib/uvalue.test.ts` (11) validate the recorded Physibel B19 profile plus independent analytic monthly/annual balances. Fixed one-sided vapour films in `glaser.ts`: a zero film must prescribe pressure at the face, not create a duplicate diffusion coordinate. Exported API unchanged; no U-value implementation fix needed. Final full suite: `npm run test` 82/82; local `tsc --noEmit` and whitespace check pass. Annual validation remains analytic rather than a sourced annual reference. No dependency installation or grading was performed by this task.
 - Gate 2 now passes; approved digest remains `ce6ae0e17251064737264875131f662a8f25cfb72d598862b5504a683214a955`. Frozen brief/spec/direction/UX/contract files were not changed.
-- **STOP: open `evidence/postmortems/01-npm-peer-resolver.md`.** Three root `npm install` attempts hit the same npm 10.9.7 Arborist `#loadPeerSet` null `edgesOut` crash. No more retries in this session. Resume with a genuinely different dependency/runtime diagnostic, not another unchanged install or a peer-check bypass.
-- MIT LICENSE, package/TS/Vite scaffold, climate data and pure solver draft exist. No main.tsx, UI, tests, material table or lockfile yet. The draft is unvalidated and must not be deployed. `live_url` is empty; not ready for independent slice evaluation.
+- Postmortem 01 is **resolved**: pinned compatible dependencies installed with a reproducible lockfile. Do not reinstall. Resumed session confirmed Gate 2 green and is completing material audit, solver tests, validation/report and UI before hard checks/deploy.
+- MIT LICENSE, package/TS/Vite scaffold, climate data and solver draft exist; material provenance and analytic test work are in progress. `live_url` is empty; not ready for independent slice evaluation.
 - **Worked-example blocker resolved:** Physibel B19 PDF page 2 Figure 2 is an image of the numeric spreadsheet, readable with the vision-capable Read tool. Exact temperatures, unconstrained and corrected pressures are now in material-properties.md §3 BEFORE tests. It includes vapour film sd 0.0014/0.0084 m. Prior pdftotext-only failure does not mean numbers are absent.
 - BRE IP 2/05 Table 2 was fetched HTTP 200 and supplies London/Edinburgh monthly temperature + RH in src/data/climates.ts. These are labelled long-term means, not current or design-year weather. Copies retained under evidence/research/datasheets/.
-- Material sourcing remains incomplete. Background research stopped at circuit breaker; `evidence/research/material-source-texts/` is an unverified partial cache, not audit evidence. No material-source-audit.json or src/data/materials.ts was delivered.
+- Resumed material audit is still running; wait for its completion and verify the delivered table and source evidence before the editor uses it.
+- Fixture research is recorded in `evidence/slice/fixture-provenance.json`: only Physibel is a fully specified exact Glaser example. SRE/SPAB wall dimensions require clearly labelled material/climate adaptations; do not call their WUFI outputs Glaser validation. The GBA thread does not source the exact project-defined 215/60/12.5 mm representative case.
+- Deployment security choice was asked (run enabled L3 review or skip for this handoff) and is unanswered. Automated task notifications are not approval.
 - Modern Web Guidance installed project-locally (`2026_12_03-43a3eefc`); forms and validation guides read. Existing .gitignore already excludes node_modules/ and dist/.
 
 ## Decisions
@@ -58,3 +61,5 @@ Durable facts a fresh session needs. Read at session start. Keep it short and cu
 - `python3 scripts/ui_lint.py --design-only` → exit 0, 0 warnings, against `design/direction.md` + `design/tokens.css`.
 - `python3 scripts/benchmark_ux.py history` → 3 entries (build4all, minimum-hack, devwoc); the carried lessons are written up in `design/direction.md` under "Lessons carried from earlier builds".
 - `python3 scripts/gate.py 2` → exit 1 on 2026-12-07 with **only** the four `evaluation/contract-review-slice.md` checks failing; every automated Stage 2 check is green.
+
+- 2026-12-08 Stage 3: mobile horizontal overflow root cause = grid `1fr` tracks + auto table layout stretched by printed source URLs; fix = minmax(0,1fr) + table-layout:fixed + overflow-wrap:anywhere on .method-columns/.sources-table/.buildup-grid. Playwright note: scripts must run with cwd=repo root (paths) — playwright still resolves because module resolution is script-relative (scripts/browser/node_modules). Closed <dialog> is hidden: never waitForSelector('dialog:not([open])') for visibility; use waitForTimeout or state:'hidden'. vercel --prod --yes may end with a "Promote to production" JSON instead of a URL — always confirm and re-run before setting live_url.

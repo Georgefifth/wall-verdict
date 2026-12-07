@@ -1,0 +1,38 @@
+PRODUCT TECHNICAL INFORMATION SHEET
+
+PRODUCT NAME :            SOLID SANDOWN CLASS B ENGINEERING
+REF. CODE          :      24190036
+DESCRIPTION        :      RED
+MANUFACTURE        :      EXTRUSION
+APPEARANCE         :      WIRECUT      - SMOOTH
+
+CONFIGURATION :           SOLID
+                          REAR FACE - SMOOTH
+
+WORK SIZE *        :      215 x 102.5 x 65
+
+
+GUARANTEED PROPERTIES                   EN771-1: 2003
+COMPRESSIVE STRENGTH               :    MIN. 75N/mm2
+WATER ABSORPTION                   :    MAX. 7%
+DURABILITY DESIGNATION             :    F2
+ACTIVE SOLUBLE SALTS               :    S2
+SIZE TOLERANCE * ( / RANGE)        :    T2- R1
+GROSS DENSITY (Tolerance)          :    2310Kg/m3 (D1)
+NET DENSITY (Tolerance)            :    2310Kg/m3 (D1)
+THERMAL CONDUCTIVITY               :    0.72W/m.K (,dry)
+INITIAL RATE OF WATER ABS.         :    0.1Kg/m2.minute
+BOND STRENGTH (General Mortar) :        0.15N/mm2 (fixed value)
+REACTION TO FIRE                   :    Class A1
+WATER VAPOUR PERMEABILITY () :         5/10 (tabulated)
+PACK QUANTITY - SIZE               :    400 no - 860 x 860 x 820 H
+TYPICAL PACK WEIGHT                :    1250 Kg
+PACKAGING                          :    Shrink Wrapping [YES] Pallet [NO]
+BATCH IDENTIFICATION               :    Shrink Wrapping [YES] Product [YES]
+ADDITIONAL FEATURES                :    Quality (Kitemark) Certified [YES]
+                                   :    Packaging – CE Marked [NO]
+
+
+
+ISSUE : OCTOBER 2007
+

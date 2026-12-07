@@ -1,0 +1,239 @@
+Skip to content
+Architecture
+Consulting
+Learning
+Pulse
+Tools
+Projects
+Insights
+About
+START A PROJECT
+The toolbox
+All tools →
+
+Calculators
+
+U-value calculator
+BS EN ISO 6946
+Live
+Airtightness converter
+n50, q50 and permeability
+Live
+Fabric heat-loss
+Per element, whole envelope
+Live
+Treated floor area (TFA)
+PHPP TFA rules
+Live
+Condensation and dew-point
+Glaser, interstitial risk
+Live
+Overheating quick-check
+TM59 and Part O screen
+Live
+
+Quote generators
+
+Thermal bridge estimator
+Scope and indicative fee
+Live
+
+Resources
+
+Building science benchmark
+10-question quiz
+Live
+Lambda-value library
+Reference data
+Live
+Home / Tools / Condensation and dew-point
+Condensation & dew-point checker
+
+Glaser method · surface & interstitial risk
+
+Build up the construction and set the conditions. We run the temperature and vapour-pressure profile through the wall and flag where it crosses the dew point, the first-pass screen before a full WUFI analysis.
+
+Glaser  the steady-state screening method
+fRsi  surface mould-risk factor checked
+→  flags details that need full WUFI
+Build-up & conditions
+Element
+Wall
+Roof / ceiling
+Layers · outside → inside
+mm
+Brick, outer leaf
+Dense concrete block
+Aircrete / AAC block
+Reinforced concrete
+Cement render
+Lime render
+Gypsum plaster
+Plasterboard
+Mineral wool
+Wood fibre
+EPS
+XPS
+PIR / PUR
+OSB
+Plywood
+Softwood timber
+mm
+×
+λ 1.000 · μ 25 · s_d 0.50 m
+Brick, outer leaf
+Dense concrete block
+Aircrete / AAC block
+Reinforced concrete
+Cement render
+Lime render
+Gypsum plaster
+Plasterboard
+Mineral wool
+Wood fibre
+EPS
+XPS
+PIR / PUR
+OSB
+Plywood
+Softwood timber
+mm
+×
+λ 0.036 · μ 40 · s_d 6.00 m
+Brick, outer leaf
+Dense concrete block
+Aircrete / AAC block
+Reinforced concrete
+Cement render
+Lime render
+Gypsum plaster
+Plasterboard
+Mineral wool
+Wood fibre
+EPS
+XPS
+PIR / PUR
+OSB
+Plywood
+Softwood timber
+mm
+×
+λ 1.130 · μ 80 · s_d 12.00 m
+Brick, outer leaf
+Dense concrete block
+Aircrete / AAC block
+Reinforced concrete
+Cement render
+Lime render
+Gypsum plaster
+Plasterboard
+Mineral wool
+Wood fibre
+EPS
+XPS
+PIR / PUR
+OSB
+Plywood
+Softwood timber
+mm
+×
+λ 0.400 · μ 10 · s_d 0.15 m
++ Add material
++ Vapour control layer
+Internal
+°C
+RH %
+External
+°C
+RH %
+Interstitial condensation · Glaser
+No interstitial condensation predicted
+Internal surface temperature
+19.4 °C
+Surface factor fRsi
+0.97
+Internal dew point
+9.3 °C
+Worst-case margin
+56 Pa
+Surface stays above dew point, low mould risk
+Get it checked in WUFI
+→
+
+A steady-state Glaser screen, not a WUFI result. It ignores moisture storage, rain, summer drying and built-in moisture. Use it to flag risk, not to clear a detail for construction.
+
+Email me this result
+A copy in your inbox, no account.
+Your email
+Send
+Keep me updated with occasional building-science insights. You can unsubscribe anytime. Privacy policy.
+How the screen works
+Marginal? Get it modelled transiently.
+
+Glaser is a screen. When a detail is close, or there is a vapour-open build-up, retrofit, or built-in moisture, we run it in WUFI over a full year to see if it dries. Send us the build-up.
+
+Keep me updated with occasional building-science insights. You can unsubscribe anytime.
+Privacy policy
+.
+Send to a certifier
+→
+
+A certifier replies within one working day. No mailing list unless you tick the box.
+
+The Performance Brief
+
+One email a month: regulation changes, measured building data, and one tool worth knowing. No noise, unsubscribe any time.
+
+Work email
+SIGN UP
+Keep me updated with occasional building-science insights. You can unsubscribe anytime. Privacy policy.
+
+Passivhaus architecture, consulting and education. Passivhaus experts with a global portfolio.
+
+Redefining Building Performance.
+
+Quality management to ISO 9001:2015 · PHI-accredited certifiers
+
+Practice
+Architecture
+Consulting
+Passivhaus designer
+Passive House certifier
+Learning
+Pulse
+How we work
+Sectors
+Residential
+Student accommodation
+Build-to-rent
+Commercial & mixed-use
+Education & civic
+Explore
+Projects
+Why Passivhaus
+EnerPHit retrofit
+Ireland
+England
+London
+Scotland
+United States
+Tools
+Insights
+ZEB Summit
+Connect
+Start a project
+About
+Careers
+info@mosartgroup.com
+LinkedIn
+Facebook
+© 2026 Mosart, Redefining Building Performance.
+Wicklow County Campus, Clermont House, Rathnew, Co. Wicklow
+Privacy Policy
+Terms
+ISO 9001
+
+We use analytics and marketing cookies to understand how the site is used and to improve our campaigns. Nothing non-essential loads until you choose. More in our privacy policy.
+
+Essential only
+Accept all

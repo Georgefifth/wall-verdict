@@ -1,0 +1,12 @@
+{
+  "id": "verified-warmcel",
+  "url": "https://www.warmcel.co.uk/wp-content/uploads/2025/08/Warmcel-PYC-Technical-Data-Sheet-2023.pdf",
+  "finalUrl": "https://www.warmcel.co.uk/wp-content/uploads/2025/08/Warmcel-PYC-Technical-Data-Sheet-2023.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:43:58.119310+00:00",
+  "bytes": 349178,
+  "contentType": "application/pdf",
+  "sha256": "fd674979a3d67a51f647300ed51e8e29166ab047b0987db8e79c4fc8d8bf13ce",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-warmcel.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-warmcel.txt"
+}

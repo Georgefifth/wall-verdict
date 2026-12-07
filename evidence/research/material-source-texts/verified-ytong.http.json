@@ -1,0 +1,12 @@
+{
+  "id": "verified-ytong",
+  "url": "https://ytong.com.tr/dosyalar/user/Ytong_EPD.pdf",
+  "finalUrl": "https://ytong.com.tr/dosyalar/user/Ytong_EPD.pdf",
+  "httpStatus": 200,
+  "fetchedAt": "2026-12-07T15:46:17.739326+00:00",
+  "bytes": 916873,
+  "contentType": "application/pdf",
+  "sha256": "9be3260a66bba91a998e4932e0528e6bd932ff57e39363628b93c9507ab1a5b3",
+  "rawFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-ytong.pdf",
+  "textFile": "/home/yap/Hack/stem-for-tomorrow/evidence/research/material-source-texts/verified-ytong.txt"
+}

@@ -1,0 +1,115 @@
+import type { Material } from '../lib/types';
+
+export interface SectionRow { material: Material; mm: number; label: string }
+
+interface Props {
+  rows: SectionRow[];
+  wetInterface: number | null;
+  wetText: string | null;
+  width: number;
+}
+
+const groupFill: Record<Material['group'], string> = {
+  brick: 'var(--layer-brick)',
+  block: 'var(--layer-block)',
+  insulation: 'var(--layer-insulation)',
+  board: 'var(--layer-board)',
+  render: 'var(--layer-render)',
+};
+
+export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
+  const height = 236;
+  const wallTop = 58;
+  const wallH = 124;
+  const padL = 16;
+  const padR = 16;
+  const plotW = Math.max(10, width - padL - padR);
+  const total = rows.reduce((s, r) => s + (Number.isFinite(r.mm) ? r.mm : 0), 0);
+
+  if (!rows.length || total <= 0) {
+    return (
+      <div className="section-empty" style={{ minHeight: height }}>
+        <svg width="100%" height="120" aria-hidden="true">
+          <rect x="8" y="8" width="95%" height="104" fill="none" stroke="var(--border-strong)" strokeDasharray="6 5" rx="6" />
+        </svg>
+        <p>Add your first layer (start with the outside brick or block)</p>
+      </div>
+    );
+  }
+
+  const x = (mm: number): number => padL + (mm / total) * plotW;
+  let cursor = 0;
+  const bands = rows.map(row => {
+    const x0 = x(cursor);
+    cursor += row.mm;
+    const x1 = x(cursor);
+    return { row, x0, w: Math.max(1, x1 - x0), mid: (x0 + x1) / 2 };
+  });
+
+  const wetX = wetInterface !== null && wetInterface > 0 && wetInterface < rows.length
+    ? x(rows.slice(0, wetInterface).reduce((s, r) => s + r.mm, 0))
+    : null;
+  const wetLeft = wetX !== null && wetX > padL + plotW / 2;
+
+  return (
+    <svg width={width || '100%'} height={height} viewBox={`0 0 ${Math.max(width, 10)} ${height}`} role="img" aria-label={`Section drawing of the wall, outside face on the left, room on the right. Layers outside to inside: ${rows.map(r => `${r.label} millimetres of ${r.material.name}`).join(', ')}.${wetText ? ` ${wetText}` : ''}`}>
+      <defs>
+        <pattern id="sec-brick" width="26" height="13" patternUnits="userSpaceOnUse">
+          <rect width="26" height="13" fill={groupFill.brick} />
+          <path d="M0 6.5 H26 M13 0 V6.5 M0 6.5 H26 M6.5 6.5 V13 M19.5 6.5 V13" stroke="var(--text-primary)" strokeOpacity="0.22" strokeWidth="1" fill="none" />
+        </pattern>
+        <pattern id="sec-block" width="10" height="10" patternUnits="userSpaceOnUse">
+          <rect width="10" height="10" fill={groupFill.block} />
+          <circle cx="2.5" cy="2.5" r="0.8" fill="var(--text-primary)" fillOpacity="0.22" />
+          <circle cx="7.5" cy="7.5" r="0.8" fill="var(--text-primary)" fillOpacity="0.22" />
+        </pattern>
+        <pattern id="sec-wet" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <rect width="7" height="7" fill="var(--state-fail-soft)" />
+          <line x1="0" y1="0" x2="0" y2="7" stroke="var(--state-fail)" strokeWidth="2" />
+        </pattern>
+      </defs>
+
+      <text x={padL} y={wallTop - 30} className="sec-end-label">Outside</text>
+      <text x={width - padR} y={wallTop - 30} textAnchor="end" className="sec-end-label">Room</text>
+
+      {bands.map((band, i) => {
+        const fill = band.row.material.group === 'brick' ? 'url(#sec-brick)'
+          : band.row.material.group === 'block' ? 'url(#sec-block)'
+          : groupFill[band.row.material.group];
+        return (
+          <g key={i}>
+            <rect x={band.x0} y={wallTop} width={band.w} height={wallH} fill={fill} />
+            {band.row.material.group === 'board' && band.w >= 7 && (
+              <>
+                <line x1={band.x0 + 2.5} y1={wallTop} x2={band.x0 + 2.5} y2={wallTop + wallH} stroke="var(--text-primary)" strokeOpacity="0.3" strokeWidth="1" />
+                <line x1={band.x0 + band.w - 2.5} y1={wallTop} x2={band.x0 + band.w - 2.5} y2={wallTop + wallH} stroke="var(--text-primary)" strokeOpacity="0.3" strokeWidth="1" />
+              </>
+            )}
+            <rect x={band.x0} y={wallTop} width={band.w} height={wallH} fill="none" stroke="var(--text-primary)" strokeOpacity="0.35" strokeWidth="1" />
+          </g>
+        );
+      })}
+
+      {bands.map((band, i) => (
+        <g key={`dim-${i}`} className="sec-dim">
+          <line x1={band.x0 + 1} y1={wallTop + wallH + 10} x2={band.x0 + band.w - 1} y2={wallTop + wallH + 10} stroke="var(--text-muted)" strokeWidth="1" />
+          <line x1={band.x0 + 1} y1={wallTop + wallH + 6} x2={band.x0 + 1} y2={wallTop + wallH + 14} stroke="var(--text-muted)" strokeWidth="1" />
+          <line x1={band.x0 + band.w - 1} y1={wallTop + wallH + 6} x2={band.x0 + band.w - 1} y2={wallTop + wallH + 14} stroke="var(--text-muted)" strokeWidth="1" />
+          <text x={band.mid} y={wallTop + wallH + 30} textAnchor="middle" className="sec-dim-label">{band.row.label} mm</text>
+        </g>
+      ))}
+
+      {wetX !== null && (
+        <g>
+          <rect x={wetX - 5} y={wallTop} width="10" height={wallH} fill="url(#sec-wet)" stroke="var(--state-fail)" strokeWidth="1" />
+          <path d={`M ${wetX} ${wallTop - 4} l -6 -12 h 12 z`} fill="var(--state-fail)" />
+          <line x1={wetX} y1={wallTop - 16} x2={wetX} y2={wallTop - 26} stroke="var(--state-fail)" strokeWidth="1.5" />
+          <line x1={wetX} y1={wallTop - 26} x2={wetLeft ? wetX - 60 : wetX + 60} y2={wallTop - 26} stroke="var(--state-fail)" strokeWidth="1.5" />
+          <text x={wetLeft ? wetX - 66 : wetX + 66} y={wallTop - 30} textAnchor={wetLeft ? 'end' : 'start'} className="sec-wet-label">
+            {wetText}
+          </text>
+        </g>
+      )}
+    </svg>
+  );
+}
