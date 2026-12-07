@@ -16,7 +16,7 @@ body {
 .page {
   max-width: var(--page-max);
   margin: 0 auto;
-  padding: var(--space-4) var(--sheet-pad) calc(var(--space-8) + 64px);
+  padding: var(--space-3) var(--sheet-pad) calc(var(--space-8) + 64px);
 }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: var(--leading-display); margin: 0; }
@@ -29,7 +29,7 @@ a:hover { color: var(--accent-hover); }
 .data-value { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
 
 /* ---------- Masthead ---------- */
-.masthead { margin-bottom: var(--space-2); }
+.masthead { margin-bottom: var(--space-1); }
 .brand {
   font-family: var(--font-data);
   font-size: var(--text-label);
@@ -39,7 +39,7 @@ a:hover { color: var(--accent-hover); }
   margin: 0 0 var(--space-1);
 }
 .masthead h1 { font-size: var(--text-display-xl); font-weight: 700; margin-bottom: var(--space-1); }
-.lead { font-size: var(--text-body-lg); max-width: 46em; margin: 0 0 var(--space-2); }
+.lead { font-size: var(--text-body-lg); max-width: 46em; margin: 0 0 var(--space-1); }
 .example-note {
   display: inline-flex;
   align-items: center;
@@ -55,7 +55,7 @@ a:hover { color: var(--accent-hover); }
 
 /* ---------- Bands ---------- */
 .band { padding: var(--space-5) 0; border-top: 1px solid var(--border-subtle); }
-.band:first-of-type { border-top: none; padding-top: var(--space-3); }
+.band:first-of-type { border-top: none; padding-top: var(--space-1); }
 .band h2 { font-size: var(--text-heading); display: flex; align-items: center; gap: var(--space-2); }
 .band-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-3); margin-bottom: var(--space-2); }
 .head-side { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: var(--space-2); }
@@ -177,7 +177,7 @@ a:hover { color: var(--accent-hover); }
   display: inline-block;
   font-family: var(--font-data);
   font-size: var(--text-label);
-  color: var(--text-muted);
+  color: var(--text-primary); /* 13.9:1 on --bg-sunken; --text-muted measured 4.48:1 */
   border: 1px solid var(--border-subtle);
   background: var(--bg-sunken);
   border-radius: var(--radius-sm);
@@ -211,7 +211,7 @@ a:hover { color: var(--accent-hover); }
   min-height: var(--tap-min);
 }
 
-.conditions-row { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-2); }
+.conditions-row { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-1); }
 .field { display: block; }
 .field input, .field select, .climate-field select {
   font: inherit;
@@ -290,7 +290,7 @@ a:hover { color: var(--accent-hover); }
 .numbers-list li { display: flex; flex-direction: column; gap: 2px; font-size: var(--text-small); border-top: 1px solid var(--border-subtle); padding-top: var(--space-2); }
 
 /* ---------- Action row ---------- */
-.action-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-top: var(--space-2); }
+.action-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-top: var(--space-1); }
 .action-row .pill-primary { padding-inline: var(--space-6); }
 
 /* ---------- Verdict ---------- */
@@ -486,13 +486,15 @@ a:hover { color: var(--accent-hover); }
 .gauge-ends .data-value { font-size: var(--text-label); color: var(--text-muted); }
 
 /* ---------- Custom monthly weather ---------- */
+.climate-field-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-1) var(--space-2); flex-wrap: wrap; }
+.climate-field-head .field-label { margin-bottom: 0; }
 .climate-toggle {
   display: inline-flex;
   align-items: center;
   gap: var(--space-1);
   min-height: var(--tap-min);
-  margin-top: var(--space-1);
-  padding: var(--space-2);
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
   background: none;
   border: none;
   color: var(--accent-primary);

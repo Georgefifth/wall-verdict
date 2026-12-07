@@ -2,7 +2,7 @@
   "url": "http://localhost:5173",
   "seed": 42,
   "steps_per_viewport": 20,
-  "checked_at": "2026-12-07T19:44:49.000Z",
+  "checked_at": "2026-12-07T20:22:42.908Z",
   "viewports": [
     {
       "viewport": "desktop",
@@ -23,21 +23,21 @@
         },
         {
           "step": 3,
-          "action": "select",
+          "action": "click",
           "targetIdx": 3,
-          "optionIdx": 5,
-          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+          "label": "button:Customise monthly weather"
         },
         {
           "step": 4,
-          "action": "click",
-          "targetIdx": 4,
-          "label": "button:Customise monthly weather"
+          "action": "fill",
+          "targetIdx": 11,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:April outdoor temperature in degrees Celsius"
         },
         {
           "step": 5,
           "action": "click",
-          "targetIdx": 37,
+          "targetIdx": 36,
           "label": "button:Remove layer 2, Gypsum plasterboard — Rigips Die Leichte 25"
         },
         {
@@ -49,9 +49,10 @@
         },
         {
           "step": 7,
-          "action": "click",
-          "targetIdx": 29,
-          "label": "button:Back to UK · Edinburgh (Turnhouse)"
+          "action": "fill",
+          "targetIdx": 28,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:December outdoor relative humidity in percent"
         },
         {
           "step": 8,
@@ -156,49 +157,49 @@
         },
         {
           "step": 3,
-          "action": "click",
+          "action": "select",
           "targetIdx": 4,
-          "label": "button:Customise monthly weather"
+          "optionIdx": 3,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
         },
         {
           "step": 4,
-          "action": "fill",
-          "targetIdx": 35,
-          "value": "-999999",
-          "label": "input:Thickness in millimetres for layer 2, Gypsum plasterboard — "
+          "action": "click",
+          "targetIdx": 16,
+          "label": "button:Move layer 3 towards the outside"
         },
         {
           "step": 5,
-          "action": "fill",
-          "targetIdx": 24,
-          "value": "",
-          "label": "input:October outdoor relative humidity in percent"
+          "action": "dblclick",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the outside"
         },
         {
           "step": 6,
           "action": "fill",
-          "targetIdx": 13,
+          "targetIdx": 6,
           "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-          "label": "input:May outdoor temperature in degrees Celsius"
+          "label": "input:Thickness in millimetres for layer 1, Rigid foam EPS — Jabli"
         },
         {
           "step": 7,
-          "action": "select",
-          "targetIdx": 3,
-          "optionIdx": 6,
-          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
         },
         {
           "step": 8,
-          "action": "click",
-          "targetIdx": 32,
-          "label": "button:Move layer 1 towards the room"
+          "action": "fill",
+          "targetIdx": 15,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Thickness in millimetres for layer 3, Gypsum plasterboard — "
         },
         {
           "step": 9,
           "action": "dblclick",
-          "targetIdx": 44,
-          "label": "button:Change these layers"
+          "targetIdx": 21,
+          "label": "button:Load the example wall"
         },
         {
           "step": 10,
@@ -251,20 +252,21 @@
         },
         {
           "step": 18,
-          "action": "dblclick",
-          "targetIdx": 16,
-          "label": "button:Move layer 3 towards the outside"
+          "action": "fill",
+          "targetIdx": 17,
+          "value": "",
+          "label": "input:Thickness in millimetres for layer 3, Gypsum plasterboard — "
         },
         {
           "step": 19,
           "action": "click",
-          "targetIdx": 11,
+          "targetIdx": 13,
           "label": "button:Move layer 2 towards the outside"
         },
         {
           "step": 20,
           "action": "fill",
-          "targetIdx": 2,
+          "targetIdx": 3,
           "value": "-999999",
           "label": "input:input"
         }

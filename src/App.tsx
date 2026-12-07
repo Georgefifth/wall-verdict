@@ -121,15 +121,15 @@ export default function App() {
   }
 
   // Validation fires when the visitor leaves the field (blur or Enter) or presses Check.
-  // The typed text stays, the field is marked and focused, and the last valid solve stays.
+  // The typed text stays and the field is marked, but focus is never moved here: a click
+  // or tap must always land on the field that was clicked, even while another month is
+  // invalid. Only the Check button (commitClimateDraft) focuses an invalid field.
   function onClimateDraftCommit(index: number, kind: ClimateFieldKind): void {
     if (!climateDraft) return;
     const key = climateFieldKey(index, kind);
     const message = validateClimateValue(kind, climateDraft.months[index][kind]);
     if (message) {
       setClimateErrors(e => ({ ...e, [key]: message }));
-      const el = fieldRefs.current.get(key);
-      if (el) el.focus();
       return;
     }
     setClimateErrors(e => {
@@ -328,22 +328,24 @@ export default function App() {
                 {rhError && <span className="field-error" id="err-humidity" role="alert">{rhError.message}</span>}
               </label>
               <div className="field climate-field">
-                <label className="field-label" htmlFor="climate-select">
-                  Outside weather <span className="example-tag">{climateIsCustom ? 'custom climate' : 'example data'}</span>
-                </label>
+                <div className="climate-field-head">
+                  <label className="field-label" htmlFor="climate-select">
+                    Outside weather <span className="example-tag">{climateIsCustom ? 'custom climate' : 'example data'}</span>
+                  </label>
+                  <button
+                    type="button"
+                    className="climate-toggle"
+                    aria-expanded={climateOpen}
+                    aria-controls="climate-editor"
+                    onClick={toggleClimateOpen}
+                  >
+                    <ChevronDown size={16} strokeWidth={1.75} aria-hidden="true" className={climateOpen ? 'chevron-open' : undefined} />
+                    Customise monthly weather
+                  </button>
+                </div>
                 <select id="climate-select" value={climateId} onChange={e => onPresetChange(e.target.value)}>
                   {climates.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
                 </select>
-                <button
-                  type="button"
-                  className="climate-toggle"
-                  aria-expanded={climateOpen}
-                  aria-controls="climate-editor"
-                  onClick={toggleClimateOpen}
-                >
-                  <ChevronDown size={16} strokeWidth={1.75} aria-hidden="true" className={climateOpen ? 'chevron-open' : undefined} />
-                  Customise monthly weather
-                </button>
               </div>
             </div>
 
@@ -353,6 +355,7 @@ export default function App() {
                 monthNames={baseClimate.months.map(m => m.name)}
                 baseName={baseClimate.name}
                 errors={climateErrors}
+                showReset={climateDraft.edited.some(Boolean)}
                 registerField={(key, el) => { if (el) fieldRefs.current.set(key, el); else fieldRefs.current.delete(key); }}
                 onChange={onClimateDraftChange}
                 onCommit={onClimateDraftCommit}

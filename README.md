@@ -28,7 +28,7 @@ npm run test
 - **Drying** — whether the wall dries out again within the annual cycle.
 - **Surface mould risk** — fRsi and the coldest inside surface temperature against the fixed government thresholds.
 - **U-value** — an ISO 6946 series calculation, printed with no regulatory pass/fail.
-- **Worked equations** — “Show worked equations” prints every number on the sheet with its formula and this build-up's own values substituted: R = d/λ per layer, R_total, U = 1/R_total, fRsi, Tsi taken from the coldest month (named; an explicit line appears when the coldest month differs from the worst condensation month), and per-layer sd = μ·d at the worst condensation month — with plain words beside every symbol.
+- **Worked equations** — “Show worked equations” prints every number on the sheet with its formula and this build-up's own values substituted: R = d/λ per layer, R total, U = 1/R total, fRsi, Tsi taken from the coldest month (named; an explicit line appears when the coldest month differs from the worst condensation month; sub-zero outdoor temperatures print as “20 °C − (−5 °C)”, never a double negative), and per-layer sd = μ·d at the worst condensation month — with plain words beside every symbol.
 - **Custom monthly weather** — “Customise monthly weather” expands twelve month rows of outdoor temperature and relative humidity with validated ranges. The tag flips from “example data” to “custom climate”, the check re-solves offline, “Back to <preset>” resets in one click, and the copied report prints “Custom monthly climate” with all twelve monthly pairs, marking edited months.
 - **Side-by-side comparison** — up to several build-ups in the same weather, each column equal to a fresh solve of that column's stack.
 
@@ -41,7 +41,7 @@ npm run test
 
 ## Tests
 
-131 unit tests (Vitest) cover the solver against published fixtures, the gauge scales, input validation, the custom climate draft, the worked-equation strings and the report text.
+134 unit tests (Vitest) cover the solver against published fixtures, the gauge scales, input validation, the custom climate draft (including every comparison column re-solved with the custom months), the worked-equation strings and the report text.
 
 ## License
 

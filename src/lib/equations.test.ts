@@ -39,6 +39,11 @@ describe('worked equations', () => {
     expect(eq.sdLines[0]).toContain('sd = μ × d = 10 × 0.275 m = 2.75 m of air');
     expect(eq.sdLines[1]).toContain('sd = μ × d = 5 × 0.05 m = 0.25 m of air');
     expect(eq.sdTotalLine).toContain('2.75 + 0.25 = 3.00 m of air');
+    // "R total" is written without an underscore and every vapour row carries its own plain words
+    expect(eq.rTotalLine).toContain('(R total)');
+    expect(eq.rTotalLine).not.toContain('R_total');
+    expect(eq.uLine).toContain('1 / R total');
+    for (const line of eq.sdLines) expect(line).toContain('moisture blocked by this layer');
     // every symbol carries plain words somewhere in the printed set
     const all = [eq.filmLine, ...eq.rLines, eq.rTotalLine, eq.uLine, eq.frsiLine, eq.tsiLine, eq.sdHeader, ...eq.sdLines, eq.sdTotalLine].join(' ');
     for (const phrase of ['resistance to heat flow', 'how fast heat passes', 'Heat leaking through the wall', 'Cold-surface factor', 'Inside surface temperature', 'Moisture blocked by each layer', 'how much the material blocks moisture']) {
@@ -57,5 +62,20 @@ describe('worked equations', () => {
     expect(eq.worstMonth).toBe('March');
     expect(eq.monthNote).toBeNull();
     expect(eq.tsiLine).toContain('in March, the coldest month');
+  });
+
+  it('formats a sub-zero outdoor temperature without a double negative', () => {
+    const shifted: Climate = {
+      ...london,
+      months: london.months.map((m, i) => (i === 2 ? { ...m, temperature: -5 } : m)),
+    };
+    const year = solveYear(layers, room, shifted);
+    const eq = workedEquations(layers, year, room, shifted);
+    expect(eq.coldestMonth).toBe('March');
+    expect(eq.tsiLine).toContain('= −5 °C +');
+    expect(eq.tsiLine).toContain('(20 °C − (−5 °C))');
+    expect(eq.tsiLine).not.toContain('− -');
+    expect(eq.tsiLine).not.toContain('- -');
+    expect(eq.tsiLine).not.toContain('−−');
   });
 });

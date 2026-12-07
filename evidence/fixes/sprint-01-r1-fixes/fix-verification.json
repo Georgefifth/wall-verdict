@@ -1,0 +1,145 @@
+{
+  "focus": {
+    "invalidState": {
+      "ariaInvalid": "true",
+      "hasInvalidClass": true,
+      "errorText": "Enter an outdoor temperature between -30 °C and 45 °C.",
+      "valueKept": "-31",
+      "focusedAfterBlur": "January outdoor relative humidity in percent"
+    },
+    "afterClickingFebruary": {
+      "januaryValue": "-31",
+      "februaryValue": "10",
+      "activeElement": "February outdoor temperature in degrees Celsius",
+      "PASS": true
+    },
+    "checkButtonFocusesInvalid": "January outdoor temperature in degrees Celsius"
+  },
+  "reset": {
+    "visibleWhileCustom": true,
+    "hiddenAfterReset": true,
+    "PASS": true
+  },
+  "worked": {
+    "tsiLine": "Inside surface temperature (Tsi) in January, the coldest month: Tsi = Te + fRsi × (Ti − Te) = −5 °C + 0.932 × (20 °C − (−5 °C)) = 18.3 °C. Te is the outdoor temperature of January; Ti is the room temperature.",
+    "rTotalLine": "Total resistance (R total) = Rsi + ΣR + Rse = 0.13 + 0.382 + 1.316 + 0.050 + 0.04 = 1.918 m²K/W — how much the whole wall, including both air films, slows down heat.",
+    "PASS_negative": true,
+    "PASS_rTotal": true,
+    "PASS_sdWords": true
+  },
+  "fold.1366x625": {
+    "drawing": {
+      "top": 252,
+      "bottom": 488,
+      "left": 130,
+      "right": 444
+    },
+    "layerRows": [
+      {
+        "top": 393,
+        "bottom": 446
+      },
+      {
+        "top": 446,
+        "bottom": 499
+      },
+      {
+        "top": 499,
+        "bottom": 551
+      }
+    ],
+    "primary": {
+      "top": 568,
+      "bottom": 612,
+      "left": 117,
+      "right": 442
+    },
+    "stickyBar": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    },
+    "headline": {
+      "top": 34,
+      "bottom": 80,
+      "left": 117,
+      "right": 1249
+    },
+    "lead": {
+      "top": 84,
+      "bottom": 138,
+      "left": 117,
+      "right": 945
+    },
+    "climateToggle": {
+      "top": 265,
+      "bottom": 309,
+      "left": 998.3,
+      "right": 1219.3
+    },
+    "scrollWidth": 1366,
+    "innerWidth": 1366,
+    "maxBottom": 612,
+    "PASS_allEndAtOrBelow615": true
+  },
+  "fold.390x760": {
+    "drawing": {
+      "top": 399.3,
+      "bottom": 635.3,
+      "left": 29,
+      "right": 361
+    },
+    "layerRows": [
+      {
+        "top": 958.8,
+        "bottom": 1059.8
+      },
+      {
+        "top": 1059.8,
+        "bottom": 1160.8
+      },
+      {
+        "top": 1160.8,
+        "bottom": 1260.8
+      }
+    ],
+    "primary": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    },
+    "stickyBar": {
+      "top": 704,
+      "bottom": 748,
+      "left": 16,
+      "right": 374
+    },
+    "headline": {
+      "top": 34,
+      "bottom": 103,
+      "left": 16,
+      "right": 374
+    },
+    "lead": {
+      "top": 107,
+      "bottom": 215,
+      "left": 16,
+      "right": 374
+    },
+    "climateToggle": {
+      "top": 853.8,
+      "bottom": 897.8,
+      "left": 16,
+      "right": 237
+    },
+    "scrollWidth": 390,
+    "innerWidth": 390
+  },
+  "sourcesLine": {
+    "text": "Outside weather: Custom monthly climate. User-entered monthly values; starting point: UK · London (Heathrow), published long-term monthly means — Source: BRE IP 2/05 — https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf",
+    "PASS": true
+  },
+  "tagColor": "rgb(27, 26, 23)"
+}

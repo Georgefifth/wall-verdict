@@ -24,6 +24,12 @@ export interface WorkedEquations {
 const r3 = (v: number): string => v.toFixed(3);
 const d2 = (v: number): string => v.toFixed(2);
 
+// A sub-zero outdoor temperature must never print as "20 °C − -5 °C": the value
+// itself carries a true minus sign, and when it is the subtracted term it is
+// bracketed — "20 °C − (−5 °C)".
+const signed = (v: number): string => (v < 0 ? `−${Math.abs(v)}` : String(v));
+const subtracted = (v: number): string => (v < 0 ? `(−${Math.abs(v)} °C)` : `${v} °C`);
+
 export function coldestMonthIndex(year: YearResult): number {
   return year.months.reduce((best, m, i) => (m.tsi < year.months[best].tsi ? i : best), 0);
 }
@@ -45,10 +51,10 @@ export function workedEquations(layers: Layer[], year: YearResult, room: Conditi
     return `${i + 1}. ${l.material.name}, ${l.mm} mm — resistance to heat flow (R) = thickness (d) ÷ how fast heat passes (λ): R = d/λ = ${d} m ÷ ${l.material.lambda} W/m·K = ${r3(resistances[i])} m²K/W.`;
   });
 
-  const rTotalLine = `Total resistance (R_total) = Rsi + ΣR + Rse = ${RSI} + ${resistances.map(r3).join(' + ')} + ${RSE} = ${r3(rTotal)} m²K/W.`;
-  const uLine = `Heat leaking through the wall (U-value): U = 1 / R_total = 1 / ${r3(rTotal)} = ${r3(u)} W/m²K.`;
+  const rTotalLine = `Total resistance (R total) = Rsi + ΣR + Rse = ${RSI} + ${resistances.map(r3).join(' + ')} + ${RSE} = ${r3(rTotal)} m²K/W — how much the whole wall, including both air films, slows down heat.`;
+  const uLine = `Heat leaking through the wall (U-value): U = 1 / R total = 1 / ${r3(rTotal)} = ${r3(u)} W/m²K.`;
   const frsiLine = `Cold-surface factor (fRsi) — how close the inside surface is to room temperature: fRsi = 1 − U × Rsi = 1 − ${r3(u)} × ${RSI} = ${r3(year.frsi)}.`;
-  const tsiLine = `Inside surface temperature (Tsi) in ${coldestMonth}, the coldest month: Tsi = Te + fRsi × (Ti − Te) = ${te} °C + ${r3(year.frsi)} × (${room.temperature} °C − ${te} °C) = ${year.minTsi.toFixed(1)} °C. Te is the outdoor temperature of ${coldestMonth}; Ti is the room temperature.`;
+  const tsiLine = `Inside surface temperature (Tsi) in ${coldestMonth}, the coldest month: Tsi = Te + fRsi × (Ti − Te) = ${signed(te)} °C + ${r3(year.frsi)} × (${room.temperature} °C − ${subtracted(te)}) = ${year.minTsi.toFixed(1)} °C. Te is the outdoor temperature of ${coldestMonth}; Ti is the room temperature.`;
 
   const monthNote = coldestMonth !== worstMonth
     ? `Surface temperature is taken from ${coldestMonth}, the coldest month; condensation is worst in ${worstMonth}.`
@@ -57,7 +63,7 @@ export function workedEquations(layers: Layer[], year: YearResult, room: Conditi
   const sdHeader = `Moisture blocked by each layer (m of air), at the worst month (${worstMonth}): sd = μ × d, where μ is how much the material blocks moisture.`;
   const sdValues = layers.map(l => l.mm / 1000 * l.material.mu);
   const sdLines = layers.map((l, i) =>
-    `${i + 1}. ${l.material.name}: sd = μ × d = ${l.material.mu} × ${l.mm / 1000} m = ${d2(sdValues[i])} m of air.`);
+    `${i + 1}. ${l.material.name} — moisture blocked by this layer: sd = μ × d = ${l.material.mu} × ${l.mm / 1000} m = ${d2(sdValues[i])} m of air, so this layer resists vapour like ${d2(sdValues[i])} metres of still air.`);
   const sdTotal = sdValues.reduce((s, v) => s + v, 0);
   const sdTotalLine = `Total sd = ${sdValues.map(d2).join(' + ')} = ${d2(sdTotal)} m of air — the whole wall resists vapour like ${d2(sdTotal)} metres of still air.`;
 

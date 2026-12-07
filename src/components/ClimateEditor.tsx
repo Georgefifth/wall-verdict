@@ -7,6 +7,7 @@ interface Props {
   monthNames: string[];
   baseName: string;
   errors: Record<string, string>;
+  showReset: boolean;
   registerField: (key: string, el: HTMLInputElement | null) => void;
   onChange: (index: number, kind: ClimateFieldKind, value: string) => void;
   onCommit: (index: number, kind: ClimateFieldKind) => void;
@@ -15,7 +16,7 @@ interface Props {
 
 export const climateFieldKey = (index: number, kind: ClimateFieldKind): string => `climate-${index}-${kind}`;
 
-export function ClimateEditor({ draft, monthNames, baseName, errors, registerField, onChange, onCommit, onReset }: Props) {
+export function ClimateEditor({ draft, monthNames, baseName, errors, showReset, registerField, onChange, onCommit, onReset }: Props) {
   return (
     <div className="climate-editor" id="climate-editor" role="group" aria-label="Custom monthly weather editor">
       <p className="climate-editor-note">
@@ -72,9 +73,11 @@ export function ClimateEditor({ draft, monthNames, baseName, errors, registerFie
           );
         })}
       </div>
-      <button type="button" className="pill-quiet climate-reset" onClick={onReset}>
-        <RotateCcw size={15} strokeWidth={1.75} aria-hidden="true" /> Back to {baseName}
-      </button>
+      {showReset && (
+        <button type="button" className="pill-quiet climate-reset" onClick={onReset}>
+          <RotateCcw size={15} strokeWidth={1.75} aria-hidden="true" /> Back to {baseName}
+        </button>
+      )}
     </div>
   );
 }

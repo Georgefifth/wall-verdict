@@ -75,7 +75,7 @@ export function SourcesPanel({ walls, years, room, climate, baseClimate, customE
           <p>Wall Verdict screens your build-up with the monthly Glaser method of BS EN ISO 13788: heat conduction and vapour diffusion through the layers, solved once per month against a published climate of monthly means. It is a screening flag, not a WUFI result and not a building-control approval. Public worked-method reference: <a href={METHOD_SOURCE} target="_blank" rel="noreferrer">Physibel, “Introduction to the Glaser method” (B19)</a> — {METHOD_SOURCE}</p>
           <p>Surface-mould thresholds (fRsi ≥ 0.75, Tsi ≥ 15 °C) are quoted from the UK government research summary R1_M10 under the Open Government Licence: <a href={THRESHOLD_SOURCE} target="_blank" rel="noreferrer">R1_M10 Research Summary (gov.uk)</a> — {THRESHOLD_SOURCE}</p>
           {customEdited ? (
-            <p>Outside weather: Custom monthly climate — <span className="example-tag">custom climate</span> User-entered monthly values, not published means. Starting point: {baseClimate.name}, published long-term monthly means — Source: <a href={baseClimate.source} target="_blank" rel="noreferrer">BRE IP 2/05</a> — {baseClimate.source}</p>
+            <p>Outside weather: Custom monthly climate. User-entered monthly values; starting point: {baseClimate.name}, published long-term monthly means — Source: <a href={baseClimate.source} target="_blank" rel="noreferrer">BRE IP 2/05</a> — {baseClimate.source}</p>
           ) : (
             <p>Outside weather: {climate.name} — <span className="example-tag">example data</span> {climate.note} Source: <a href={climate.source} target="_blank" rel="noreferrer">BRE IP 2/05</a> — {climate.source}</p>
           )}
