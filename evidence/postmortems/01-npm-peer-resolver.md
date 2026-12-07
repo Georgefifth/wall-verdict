@@ -3,7 +3,8 @@
 - stage: 3
 - check that kept failing: app dependency installation (`npm install`)
 - attempts: 3
-- status: open
+- status: resolved
+- resolved_by: pinned React 18.3.1 + Vite 5.4.11 + Vitest 2.1.8 + lucide-react 0.469.0 + @fontsource 5.1.0; plain npm install succeeded cleanly.
 
 ## What was tried
 1. Created the Vite/React/TypeScript/Vitest manifest and ran `npm install`. Failed with `Cannot read properties of null (reading 'edgesOut')`; no lockfile or root node_modules was created.
