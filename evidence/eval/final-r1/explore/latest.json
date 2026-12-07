@@ -1,0 +1,1003 @@
+{
+  "url": "https://stem-for-tomorrow.vercel.app",
+  "seed": 42,
+  "steps_per_viewport": 80,
+  "checked_at": "2026-12-07T22:38:21.205Z",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "steps_executed": 80,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 13,
+          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 15,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 3,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 5,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Customise monthly weather"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 36,
+          "label": "button:Remove layer 2, Gypsum plasterboard — Rigips Die Leichte 25"
+        },
+        {
+          "step": 6,
+          "action": "fill",
+          "targetIdx": 9,
+          "value": "-999999",
+          "label": "input:March outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 7,
+          "action": "fill",
+          "targetIdx": 28,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:December outdoor relative humidity in percent"
+        },
+        {
+          "step": 8,
+          "action": "fill",
+          "targetIdx": 7,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:February outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 9,
+          "action": "fill",
+          "targetIdx": 26,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:November outdoor relative humidity in percent"
+        },
+        {
+          "step": 10,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 11,
+          "action": "fill",
+          "targetIdx": 32,
+          "value": "",
+          "label": "input:Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+        },
+        {
+          "step": 12,
+          "action": "fill",
+          "targetIdx": 23,
+          "value": "",
+          "label": "input:October outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 13,
+          "action": "fill",
+          "targetIdx": 10,
+          "value": "",
+          "label": "input:March outdoor relative humidity in percent"
+        },
+        {
+          "step": 14,
+          "action": "fill",
+          "targetIdx": 7,
+          "value": "-999999",
+          "label": "input:February outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 15,
+          "action": "fill",
+          "targetIdx": 20,
+          "value": "",
+          "label": "input:August outdoor relative humidity in percent"
+        },
+        {
+          "step": 16,
+          "action": "fill",
+          "targetIdx": 6,
+          "value": "-999999",
+          "label": "input:January outdoor relative humidity in percent"
+        },
+        {
+          "step": 17,
+          "action": "fill",
+          "targetIdx": 19,
+          "value": "-999999",
+          "label": "input:August outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 18,
+          "action": "fill",
+          "targetIdx": 12,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:April outdoor relative humidity in percent"
+        },
+        {
+          "step": 19,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "",
+          "label": "input:input"
+        },
+        {
+          "step": 20,
+          "action": "fill",
+          "targetIdx": 21,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:September outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 21,
+          "action": "fill",
+          "targetIdx": 9,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:March outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 22,
+          "action": "fill",
+          "targetIdx": 8,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:February outdoor relative humidity in percent"
+        },
+        {
+          "step": 23,
+          "action": "fill",
+          "targetIdx": 28,
+          "value": "-999999",
+          "label": "input:December outdoor relative humidity in percent"
+        },
+        {
+          "step": 24,
+          "action": "fill",
+          "targetIdx": 19,
+          "value": "",
+          "label": "input:August outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 25,
+          "action": "fill",
+          "targetIdx": 11,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:April outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 26,
+          "action": "fill",
+          "targetIdx": 2,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
+        },
+        {
+          "step": 27,
+          "action": "fill",
+          "targetIdx": 26,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:November outdoor relative humidity in percent"
+        },
+        {
+          "step": 28,
+          "action": "dblclick",
+          "targetIdx": 36,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 29,
+          "action": "click",
+          "targetIdx": 36,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 30,
+          "action": "dblclick",
+          "targetIdx": 36,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 31,
+          "action": "dblclick",
+          "targetIdx": 4,
+          "label": "button:Customise monthly weather"
+        },
+        {
+          "step": 32,
+          "action": "fill",
+          "targetIdx": 14,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:May outdoor relative humidity in percent"
+        },
+        {
+          "step": 33,
+          "action": "fill",
+          "targetIdx": 23,
+          "value": "-999999",
+          "label": "input:October outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 34,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 7,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 35,
+          "action": "dblclick",
+          "targetIdx": 35,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 36,
+          "action": "fill",
+          "targetIdx": 26,
+          "value": "",
+          "label": "input:November outdoor relative humidity in percent"
+        },
+        {
+          "step": 37,
+          "action": "fill",
+          "targetIdx": 19,
+          "value": "-999999",
+          "label": "input:August outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 38,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Customise monthly weather"
+        },
+        {
+          "step": 39,
+          "action": "fill",
+          "targetIdx": 7,
+          "value": "-999999",
+          "label": "input:Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+        },
+        {
+          "step": 40,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 41,
+          "action": "select",
+          "targetIdx": 9,
+          "optionIdx": 5,
+          "label": "select:Material for layer 2, outside to inside"
+        },
+        {
+          "step": 42,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Move layer 1 towards the room"
+        },
+        {
+          "step": 43,
+          "action": "click",
+          "targetIdx": 7,
+          "label": "button:Move layer 1 towards the room"
+        },
+        {
+          "step": 44,
+          "action": "fill",
+          "targetIdx": 6,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+        },
+        {
+          "step": 45,
+          "action": "click",
+          "targetIdx": 19,
+          "label": "button:Same wall, insulation outside"
+        },
+        {
+          "step": 46,
+          "action": "click",
+          "targetIdx": 24,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 47,
+          "action": "click",
+          "targetIdx": 10,
+          "label": "button:Remove layer 1, Solid brick — Wienerberger Sandown Class B"
+        },
+        {
+          "step": 48,
+          "action": "select",
+          "targetIdx": 5,
+          "optionIdx": 1,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 49,
+          "action": "click",
+          "targetIdx": 13,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 50,
+          "action": "click",
+          "targetIdx": 15,
+          "label": "button:Check this wall, month by month"
+        },
+        {
+          "step": 51,
+          "action": "fill",
+          "targetIdx": 2,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 52,
+          "action": "dblclick",
+          "targetIdx": 20,
+          "label": "button:Check this wall, month by month"
+        },
+        {
+          "step": 53,
+          "action": "dblclick",
+          "targetIdx": 24,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 54,
+          "action": "fill",
+          "targetIdx": 17,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Thickness in millimetres for layer 3, Gypsum plasterboard — "
+        },
+        {
+          "step": 55,
+          "action": "select",
+          "targetIdx": 5,
+          "optionIdx": 4,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 56,
+          "action": "fill",
+          "targetIdx": 4,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
+        },
+        {
+          "step": 57,
+          "action": "fill",
+          "targetIdx": 8,
+          "value": "",
+          "label": "input:Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+        },
+        {
+          "step": 58,
+          "action": "click",
+          "targetIdx": 15,
+          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
+        },
+        {
+          "step": 59,
+          "action": "click",
+          "targetIdx": 6,
+          "label": "button:Customise monthly weather"
+        },
+        {
+          "step": 60,
+          "action": "fill",
+          "targetIdx": 17,
+          "value": "",
+          "label": "input:June outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 61,
+          "action": "click",
+          "targetIdx": 38,
+          "label": "button:Remove layer 2, Gypsum plasterboard — Rigips Die Leichte 25"
+        },
+        {
+          "step": 62,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Build-up 1"
+        },
+        {
+          "step": 63,
+          "action": "fill",
+          "targetIdx": 28,
+          "value": "-999999",
+          "label": "input:November outdoor relative humidity in percent"
+        },
+        {
+          "step": 64,
+          "action": "dblclick",
+          "targetIdx": 40,
+          "label": "button:Check this wall, month by month"
+        },
+        {
+          "step": 65,
+          "action": "fill",
+          "targetIdx": 27,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:November outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 66,
+          "action": "fill",
+          "targetIdx": 8,
+          "value": "",
+          "label": "input:January outdoor relative humidity in percent"
+        },
+        {
+          "step": 67,
+          "action": "click",
+          "targetIdx": 31,
+          "label": "button:Back to UK · London (Heathrow)"
+        },
+        {
+          "step": 68,
+          "action": "fill",
+          "targetIdx": 13,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:April outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 69,
+          "action": "fill",
+          "targetIdx": 15,
+          "value": "",
+          "label": "input:May outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 70,
+          "action": "fill",
+          "targetIdx": 9,
+          "value": "-999999",
+          "label": "input:February outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 71,
+          "action": "fill",
+          "targetIdx": 25,
+          "value": "-999999",
+          "label": "input:October outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 72,
+          "action": "fill",
+          "targetIdx": 7,
+          "value": "",
+          "label": "input:January outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 73,
+          "action": "fill",
+          "targetIdx": 25,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:October outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 74,
+          "action": "fill",
+          "targetIdx": 17,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:June outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 75,
+          "action": "fill",
+          "targetIdx": 18,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:June outdoor relative humidity in percent"
+        },
+        {
+          "step": 76,
+          "action": "fill",
+          "targetIdx": 17,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:June outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 77,
+          "action": "click",
+          "targetIdx": 40,
+          "label": "button:Check this wall, month by month"
+        },
+        {
+          "step": 78,
+          "action": "fill",
+          "targetIdx": 22,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:August outdoor relative humidity in percent"
+        },
+        {
+          "step": 79,
+          "action": "fill",
+          "targetIdx": 24,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:September outdoor relative humidity in percent"
+        },
+        {
+          "step": 80,
+          "action": "fill",
+          "targetIdx": 10,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:February outdoor relative humidity in percent"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "steps_executed": 68,
+      "violation": {
+        "step": 68,
+        "invariant": "no_error_literals",
+        "detail": "Leaked runtime error literal in visible text: NaN",
+        "screenshot": "evidence/eval/final-r1/explore/failure-mobile-step-68.png"
+      },
+      "trace": [
+        {
+          "step": 1,
+          "action": "fill",
+          "targetIdx": 6,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+        },
+        {
+          "step": 2,
+          "action": "fill",
+          "targetIdx": 15,
+          "value": "",
+          "label": "input:Thickness in millimetres for layer 3, Gypsum plasterboard — "
+        },
+        {
+          "step": 3,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 6,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 4,
+          "action": "dblclick",
+          "targetIdx": 7,
+          "label": "button:Move layer 1 towards the room"
+        },
+        {
+          "step": 5,
+          "action": "dblclick",
+          "targetIdx": 7,
+          "label": "button:Move layer 1 towards the room"
+        },
+        {
+          "step": 6,
+          "action": "dblclick",
+          "targetIdx": 13,
+          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
+        },
+        {
+          "step": 7,
+          "action": "select",
+          "targetIdx": 6,
+          "optionIdx": 3,
+          "label": "select:Material for layer 1, outside to inside"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 9,
+          "label": "button:Same wall, insulation outside"
+        },
+        {
+          "step": 9,
+          "action": "click",
+          "targetIdx": 12,
+          "label": "button:Add a layer"
+        },
+        {
+          "step": 10,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "-999999",
+          "label": "input:input"
+        },
+        {
+          "step": 11,
+          "action": "select",
+          "targetIdx": 11,
+          "optionIdx": 8,
+          "label": "select:Material for layer 2, outside to inside"
+        },
+        {
+          "step": 12,
+          "action": "click",
+          "targetIdx": 18,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 13,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
+        },
+        {
+          "step": 14,
+          "action": "dblclick",
+          "targetIdx": 20,
+          "label": "button:Add the un-insulated baseline"
+        },
+        {
+          "step": 15,
+          "action": "select",
+          "targetIdx": 6,
+          "optionIdx": 5,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 16,
+          "action": "click",
+          "targetIdx": 15,
+          "label": "button:Check this wall, month by month"
+        },
+        {
+          "step": 17,
+          "action": "click",
+          "targetIdx": 13,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 18,
+          "action": "dblclick",
+          "targetIdx": 19,
+          "label": "button:Move layer 3 towards the outside"
+        },
+        {
+          "step": 19,
+          "action": "dblclick",
+          "targetIdx": 1,
+          "label": "button:Build-up 2"
+        },
+        {
+          "step": 20,
+          "action": "fill",
+          "targetIdx": 13,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Thickness in millimetres for layer 2, Wood-fibre board — STE"
+        },
+        {
+          "step": 21,
+          "action": "click",
+          "targetIdx": 19,
+          "label": "button:Move layer 3 towards the outside"
+        },
+        {
+          "step": 22,
+          "action": "click",
+          "targetIdx": 21,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 23,
+          "action": "click",
+          "targetIdx": 21,
+          "label": "button:Change these layers"
+        },
+        {
+          "step": 24,
+          "action": "click",
+          "targetIdx": 15,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 25,
+          "action": "click",
+          "targetIdx": 11,
+          "label": "button:Remove layer 1, Solid brick — Wienerberger Sandown Class B"
+        },
+        {
+          "step": 26,
+          "action": "click",
+          "targetIdx": 14,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 27,
+          "action": "click",
+          "targetIdx": 19,
+          "label": "button:Load the example wall"
+        },
+        {
+          "step": 28,
+          "action": "select",
+          "targetIdx": 8,
+          "optionIdx": 8,
+          "label": "select:Material for layer 1, outside to inside"
+        },
+        {
+          "step": 29,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 30,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Build-up 1"
+        },
+        {
+          "step": 31,
+          "action": "click",
+          "targetIdx": 16,
+          "label": "button:Remove layer 2, Internal wood-fibre board — STEICOinternal"
+        },
+        {
+          "step": 32,
+          "action": "click",
+          "targetIdx": 20,
+          "label": "button:Check this wall, month by month"
+        },
+        {
+          "step": 33,
+          "action": "fill",
+          "targetIdx": 9,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+        },
+        {
+          "step": 34,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 35,
+          "action": "dblclick",
+          "targetIdx": 2,
+          "label": "button:Build-up 3"
+        },
+        {
+          "step": 36,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 37,
+          "action": "select",
+          "targetIdx": 6,
+          "optionIdx": 7,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 38,
+          "action": "click",
+          "targetIdx": 9,
+          "label": "button:Add a layer"
+        },
+        {
+          "step": 39,
+          "action": "fill",
+          "targetIdx": 3,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:input"
+        },
+        {
+          "step": 40,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 41,
+          "action": "click",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 42,
+          "action": "fill",
+          "targetIdx": 10,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:Thickness in millimetres for layer 2, Solid brick — Wienerbe"
+        },
+        {
+          "step": 43,
+          "action": "select",
+          "targetIdx": 9,
+          "optionIdx": 3,
+          "label": "select:Material for layer 2, outside to inside"
+        },
+        {
+          "step": 44,
+          "action": "dblclick",
+          "targetIdx": 7,
+          "label": "button:Move layer 1 towards the room"
+        },
+        {
+          "step": 45,
+          "action": "dblclick",
+          "targetIdx": 11,
+          "label": "button:Move layer 2 towards the outside"
+        },
+        {
+          "step": 46,
+          "action": "click",
+          "targetIdx": 12,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 47,
+          "action": "select",
+          "targetIdx": 14,
+          "optionIdx": 4,
+          "label": "select:Material for layer 3, outside to inside"
+        },
+        {
+          "step": 48,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 0,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 49,
+          "action": "select",
+          "targetIdx": 3,
+          "optionIdx": 9,
+          "label": "select:UK · London (Heathrow) UK · Edinburgh (Turnhouse)"
+        },
+        {
+          "step": 50,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "-999999",
+          "label": "input:input"
+        },
+        {
+          "step": 51,
+          "action": "select",
+          "targetIdx": 9,
+          "optionIdx": 5,
+          "label": "select:Material for layer 2, outside to inside"
+        },
+        {
+          "step": 52,
+          "action": "fill",
+          "targetIdx": 2,
+          "value": "-999999",
+          "label": "input:input"
+        },
+        {
+          "step": 53,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 54,
+          "action": "select",
+          "targetIdx": 5,
+          "optionIdx": 7,
+          "label": "select:Material for layer 1, outside to inside"
+        },
+        {
+          "step": 55,
+          "action": "dblclick",
+          "targetIdx": 12,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 56,
+          "action": "click",
+          "targetIdx": 22,
+          "label": "button:Check this wall, month by month"
+        },
+        {
+          "step": 57,
+          "action": "fill",
+          "targetIdx": 15,
+          "value": "-999999",
+          "label": "input:Thickness in millimetres for layer 3, Blown mineral wool — K"
+        },
+        {
+          "step": 58,
+          "action": "click",
+          "targetIdx": 12,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 59,
+          "action": "dblclick",
+          "targetIdx": 12,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 60,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "",
+          "label": "input:input"
+        },
+        {
+          "step": 61,
+          "action": "fill",
+          "targetIdx": 1,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 62,
+          "action": "fill",
+          "targetIdx": 15,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Thickness in millimetres for layer 3, Blown cellulose — Warm"
+        },
+        {
+          "step": 63,
+          "action": "click",
+          "targetIdx": 12,
+          "label": "button:Move layer 2 towards the room"
+        },
+        {
+          "step": 64,
+          "action": "fill",
+          "targetIdx": 0,
+          "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "label": "input:input"
+        },
+        {
+          "step": 65,
+          "action": "dblclick",
+          "targetIdx": 7,
+          "label": "button:Move layer 1 towards the room"
+        },
+        {
+          "step": 66,
+          "action": "fill",
+          "targetIdx": 39,
+          "value": "Test <>&\"' 日本語 🚀",
+          "label": "input:Thickness in millimetres for layer 3, Blown mineral wool — K"
+        },
+        {
+          "step": 67,
+          "action": "fill",
+          "targetIdx": 9,
+          "value": "-999999",
+          "label": "input:March outdoor temperature in degrees Celsius"
+        },
+        {
+          "step": 68,
+          "action": "dblclick",
+          "targetIdx": 44,
+          "label": "button:Add a layer"
+        }
+      ]
+    }
+  ],
+  "status": "ok",
+  "reproduced": false,
+  "flaky_warning": true,
+  "replay_command": "node scripts/browser/explore.mjs \"https://stem-for-tomorrow.vercel.app\" --seed 42 --steps 80 --out \"evidence/eval/final-r1/explore\""
+}

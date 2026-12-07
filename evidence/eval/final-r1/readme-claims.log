@@ -1,0 +1,146 @@
+{
+ "smallTargets": [
+  {
+   "tag": "A",
+   "label": "Physibel, “Introduction to the Glaser method” (B19",
+   "w": 316,
+   "h": 16
+  },
+  {
+   "tag": "A",
+   "label": "R1_M10 Research Summary (gov.uk)",
+   "w": 234,
+   "h": 16
+  },
+  {
+   "tag": "A",
+   "label": "BRE IP 2/05",
+   "w": 77,
+   "h": 16
+  },
+  {
+   "tag": "A",
+   "label": "Wienerberger Sandown technical sheet, October 2007",
+   "w": 341,
+   "h": 37
+  },
+  {
+   "tag": "A",
+   "label": "STEICOinternal, manufacturer technical specificati",
+   "w": 335,
+   "h": 16
+  },
+  {
+   "tag": "A",
+   "label": "Rigips Die Leichte 25 MR product sheet, September ",
+   "w": 323,
+   "h": 37
+  }
+ ],
+ "workedWithMinus5": [
+  "Inside surface temperature (Tsi) in January, the coldest month: Tsi = Te + fRsi × (Ti − Te) = −5 °C + 0.932 × (20 °C − (−5 °C)) = 18.3 °C. Te is the outdoor temperature of January; Ti is the room temperature."
+ ],
+ "customReport": {
+  "hasCustom": true,
+  "pairs": 24,
+  "edited": 1,
+  "userEntered": true,
+  "londonAsOutside": false,
+  "lines": [
+   "Room: 20 °C, 60 % RH. Outside: Custom monthly climate (user-entered values).",
+   "The outdoor monthly figures below are user-entered, not published means.",
+   "Starting point: UK · London (Heathrow) — published long-term monthly means (climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf)",
+   "Custom monthly climate — month | outdoor °C | % RH:"
+  ]
+ },
+ "smallTargetsAfter": {
+  "1366x625": [
+   {
+    "tag": "A",
+    "label": "assets.publishing.service.gov.uk R1_M10_Research_S",
+    "w": 523,
+    "h": 20
+   },
+   {
+    "tag": "A",
+    "label": "Physibel, “Introduction to the Glaser method” (B19",
+    "w": 322,
+    "h": 16
+   },
+   {
+    "tag": "A",
+    "label": "R1_M10 Research Summary (gov.uk)",
+    "w": 230,
+    "h": 16
+   },
+   {
+    "tag": "A",
+    "label": "BRE IP 2/05",
+    "w": 77,
+    "h": 16
+   },
+   {
+    "tag": "A",
+    "label": "Wienerberger Sandown technical sheet, October 2007",
+    "w": 349,
+    "h": 37
+   },
+   {
+    "tag": "A",
+    "label": "STEICOinternal, manufacturer technical specificati",
+    "w": 350,
+    "h": 16
+   },
+   {
+    "tag": "A",
+    "label": "Rigips Die Leichte 25 MR product sheet, September ",
+    "w": 327,
+    "h": 37
+   }
+  ],
+  "390x760": [
+   {
+    "tag": "A",
+    "label": "Source for Solid brick — Wienerberger: Wienerberge",
+    "w": 332,
+    "h": 42
+   },
+   {
+    "tag": "A",
+    "label": "Source for Wood-fibre board — STEICOinternal: STEI",
+    "w": 332,
+    "h": 42
+   },
+   {
+    "tag": "A",
+    "label": "Source for Gypsum plasterboard — Rigips: Rigips Di",
+    "w": 332,
+    "h": 42
+   },
+   {
+    "tag": "A",
+    "label": "Physibel, “Introduction to the Glaser method” (B19",
+    "w": 322,
+    "h": 16
+   },
+   {
+    "tag": "A",
+    "label": "R1_M10 Research Summary (gov.uk)",
+    "w": 341,
+    "h": 37
+   },
+   {
+    "tag": "A",
+    "label": "BRE IP 2/05",
+    "w": 77,
+    "h": 16
+   },
+   {
+    "tag": "A",
+    "label": "STEICOinternal, manufacturer technical specificati",
+    "w": 194,
+    "h": 37
+   }
+  ]
+ }
+}

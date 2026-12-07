@@ -1,0 +1,7 @@
+Hand check of the bundled example wall (275 brick / 50 wood-fibre / 12.5 plasterboard), room 20 C 60 % RH, London (BRE IP 2/05 monthly means)
+R per layer: [0.382, 1.316, 0.05]  R total = 1.918  U = 0.521  fRsi = 0.932   (page: 0.382, 1.316, 0.050; R total 1.918; U 0.521; fRsi 0.932)
+Tsi February (Te 4.7): 19.0 C   (page: 19.0 C)
+January: Te 4.9 C 84 % (pe 727.3 Pa), room 20 C 60 % (pi 1402.2 Pa); interface temperature 8.22 C, psat 1088.6 Pa
+room-side gradient 313.6/0.375 = 836.3 Pa/m; outside-side gradient 361.3/2.75 = 131.4 Pa/m
+condensed in January = 2e-10 * (836.3 - 131.4) * 31*86400 s * 1000 = 377.6 g/m2   (page: 377.6 g/m2)
+Total sd = 3.125 m (page 3.125); layer sd [2.75, 0.25, 0.125] (page 2.750, 0.250, 0.125)

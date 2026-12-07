@@ -1,0 +1,229 @@
+{
+ "1366x625": [
+  {
+   "name": "blank-tab",
+   "value": "",
+   "afterCommit": {
+    "value": "275",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "275",
+    "verdict": "November to March: water forms between the solid brick and the interna",
+    "msg": [],
+    "focus": "Check this wall, month by month"
+   }
+  },
+  {
+   "name": "blank-click-elsewhere",
+   "value": "",
+   "afterCommit": {
+    "value": "275",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "275",
+    "verdict": "November to March: water forms between the solid brick and the interna",
+    "msg": [],
+    "focus": "Check this wall, month by month"
+   }
+  },
+  {
+   "name": "zero",
+   "value": "0",
+   "afterCommit": {
+    "value": "0",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "0",
+    "verdict": null,
+    "msg": [
+     "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+     "That is outside what this method can answer.\n\nEnter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.\n\nFix the highlighted field and press “Che"
+    ],
+    "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+   }
+  },
+  {
+   "name": "space",
+   "value": " ",
+   "afterCommit": {
+    "value": " ",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": " ",
+    "verdict": null,
+    "msg": [
+     "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+     "That is outside what this method can answer.\n\nEnter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.\n\nFix the highlighted field and press “Che"
+    ],
+    "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+   }
+  },
+  {
+   "name": "decimal",
+   "value": "12.5x",
+   "afterCommit": {
+    "value": "12.5x",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "12.5x",
+    "verdict": null,
+    "msg": [
+     "Thickness is in millimetres, for example 50.",
+     "That is outside what this method can answer.\n\nThickness is in millimetres, for example 50.\n\nFix the highlighted field and press “Check this wall, month by month"
+    ],
+    "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+   }
+  },
+  {
+   "name": "enter-blank",
+   "value": "",
+   "afterCommit": {
+    "value": "275",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 1,
+   "afterCheck": {
+    "value": "275",
+    "verdict": "November to March: water forms between the solid brick and the interna",
+    "msg": [],
+    "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+   }
+  },
+  {
+   "name": "401",
+   "value": "401",
+   "afterCommit": {
+    "value": "401",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "401",
+    "verdict": null,
+    "msg": [
+     "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+     "That is outside what this method can answer.\n\nEnter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.\n\nFix the highlighted field and press “Che"
+    ],
+    "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+   }
+  },
+  {
+   "name": "total-over-1000",
+   "value": "400",
+   "afterCommit": {
+    "value": "400",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "400",
+    "verdict": null,
+    "msg": [
+     "That is thicker than any real wall we checked against — keep the total under 1000 mm.",
+     "That is outside what this method can answer.\n\nThat is thicker than any real wall we checked against — keep the total under 1000 mm.\n\nFix the highlighted field a"
+    ],
+    "focus": "Check this wall, month by month"
+   }
+  }
+ ],
+ "390x760": [
+  {
+   "name": "blank-tab",
+   "value": "",
+   "afterCommit": {
+    "value": "275",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "275",
+    "verdict": "November to March: water forms between the solid brick and the interna",
+    "msg": [],
+    "focus": "Check this wall, month by month"
+   }
+  },
+  {
+   "name": "blank-click-elsewhere",
+   "value": "",
+   "afterCommit": {
+    "value": "275",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "275",
+    "verdict": "November to March: water forms between the solid brick and the interna",
+    "msg": [],
+    "focus": "Check this wall, month by month"
+   }
+  },
+  {
+   "name": "zero",
+   "value": "0",
+   "afterCommit": {
+    "value": "0",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "0",
+    "verdict": null,
+    "msg": [
+     "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+     "That is outside what this method can answer.\n\nEnter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.\n\nFix the highlighted field and press “Che"
+    ],
+    "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+   }
+  },
+  {
+   "name": "space",
+   "value": " ",
+   "afterCommit": {
+    "value": " ",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": " ",
+    "verdict": null,
+    "msg": [
+     "Enter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.",
+     "That is outside what this method can answer.\n\nEnter a thickness between 1 mm and 400 mm; keep the total under 1000 mm.\n\nFix the highlighted field and press “Che"
+    ],
+    "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerbe"
+   }
+  },
+  {
+   "name": "decimal",
+   "value": "12.5x",
+   "afterCommit": {
+    "value": "12.5x",
+    "invalid": null,
+    "msg": []
+   },
+   "verdictBeforeClick": 0,
+   "afterCheck": {
+    "value": "12.5x",
+    

@@ -1,0 +1,668 @@
+{
+  "nanLead": {
+    "1366x625": {
+      "rows": [
+        {
+          "label": "text",
+          "value": "Test",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": null,
+          "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        },
+        {
+          "label": "blank",
+          "value": "",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+          "focus": "Check this wall, month by month",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        },
+        {
+          "label": "zero",
+          "value": "0",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": null,
+          "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        },
+        {
+          "label": "negative",
+          "value": "-5",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": null,
+          "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        },
+        {
+          "label": "huge",
+          "value": "999999",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": null,
+          "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        }
+      ],
+      "errors": []
+    },
+    "390x760": {
+      "rows": [
+        {
+          "label": "text",
+          "value": "Test",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": null,
+          "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        },
+        {
+          "label": "blank",
+          "value": "",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+          "focus": "Check this wall, month by month",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        },
+        {
+          "label": "zero",
+          "value": "0",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": null,
+          "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        },
+        {
+          "label": "negative",
+          "value": "-5",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": null,
+          "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        },
+        {
+          "label": "huge",
+          "value": "999999",
+          "before": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "after": {
+            "nan": 0,
+            "undefined": 0,
+            "infinity": 0,
+            "nanLines": []
+          },
+          "verdict": null,
+          "focus": "Thickness in millimetres for layer 1, Solid brick — Wienerberger",
+          "msg": "Solid brick — Wienerberger Aircrete block — Celcon Rigid foam PIR — Ediltec Wood-fibre board — STEICOinternal Blown mineral wool — Knauf Blown cellulose — Warmcel Rigid foam EPS — Jablite Rigid foam XPS — Jackodur Calcium silicate board — redstone Hemp-jute ma",
+          "sourcesHasNaN": false
+        }
+      ],
+      "errors": []
+    },
+    "addLayerDouble": {
+      "nan": 1,
+      "undefined": 0,
+      "infinity": 0,
+      "nanLines": [
+        "λ 0.72 W/m·K · μ 10 · sd NaN m of air"
+      ]
+    },
+    "addLayerSources": "Every material number used on this page Only materials with a published source are offered in the picker — anything we cannot cite is left out rather than approximated. Published design values disagree between tools for the same named material, so every row prints its own source. If a link does not open, the URL is printed here beside it. Material λ W/m·K μ Where this number came from Solid brick — Wienerberger Sandown Class B 0.72 10 Wienerberger Sandown technical sheet, October 2007, p. 1 (merchant-hosted) https://dam-assets.apps.travisperkins.group/K2BwG/wienerberger-engineering-brick-red-solid-class-b-65mm-pack-of-400~GPID_1000194450_TECH_00.pdf Numeric facts cited from the linked technical publication. No open document licence was found; copyright remains with its owner and the document is not relicensed under this project’s licence. Dry brick-unit conductivity, not a measured whole"
+  },
+  "representative": {
+    "roomInputs": [
+      {
+        "label": null,
+        "name": "",
+        "type": "text",
+        "value": "Custom wall"
+      },
+      {
+        "label": null,
+        "name": "",
+        "type": "text",
+        "value": "20"
+      },
+      {
+        "label": null,
+        "name": "",
+        "type": "text",
+        "value": "60"
+      }
+    ],
+    "pickerFoam": "Rigid foam PIR — Ediltec",
+    "rhLabel": null,
+    "steps": [
+      {
+        "t": "1.7s",
+        "layers": [
+          "Solid brick — Wienerberger",
+          "Rigid foam PIR — Ediltec",
+          "Gypsum plasterboard — Rigips"
+        ],
+        "thicknesses": [
+          "215",
+          "60",
+          "12.5"
+        ],
+        "sentence": "No month gets this wall wet inside, and the inside surface also clears both mould-risk limits.",
+        "subline": "No month condenses; the closest the wall came was 229 Pa below the condensation threshold. Risk of black mould: clears both limits (fRsi 0.96, coldest inside surface 19.4 °C)."
+      },
+      {
+        "t": "2.9s",
+        "layers": [
+          "Solid brick — Wienerberger",
+          "Wood-fibre board — STEICOinternal",
+          "Gypsum plasterboard — Rigips"
+        ],
+        "sentence": "November to April: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+        "subline": "Water trapped over the year: 1539.2 g/m² (1.539 mm). How much it can dry out: 3877.6 g/m². Nothing is left stored when the annual cycle restarts. Risk of black mould: clears both limits (fRsi 0.94, coldest inside surface 19.1 °C)."
+      },
+      {
+        "t": "3.9s",
+        "layers": [
+          "Wood-fibre board — STEICOinternal",
+          "Solid brick — Wienerberger",
+          "Gypsum plasterboard — Rigips"
+        ],
+        "sentence": "No month gets this wall wet inside, and the inside surface also clears both mould-risk limits.",
+        "subline": "No month condenses; the closest the wall came was 786 Pa below the condensation threshold. Risk of black mould: clears both limits (fRsi 0.94, coldest inside surface 19.1 °C)."
+      }
+    ],
+    "edits": 4,
+    "clicks": 3,
+    "seconds": "3.9s"
+  },
+  "baseline215": {
+    "layers": [
+      "Solid brick — Wienerberger",
+      "Gypsum plasterboard — Rigips"
+    ],
+    "subline": "No month condenses; the closest the wall came was 307 Pa below the condensation threshold. Risk of black mould: fails the surface-factor limit (fRsi 0.749 < 0.75); inside surface passes (16.2 °C ≥ 15 °C).",
+    "checks": [
+      "1 · Condensation, month by month Pass Pass · 0 g/m² 0 g/m² 6000 g/m² Limit: 0 g/m² formed (the tick at the left end) · one linear scale from 0 to 6000 g/m² · no month forms water at any layer boundary Checked with the monthly Glaser method of BS EN ISO 13788: water forms wherever the vapour pressure in the wall passes the saturation pressure at a layer boundary. Total sd of this wall: 2.27 m of air. 2 · Dries out within the year Pass can dry 0 g/m² Limit: can dry ≥ 0 g/m² — everything that formed · everything that formed evaporates again before the cycle restarts The annual cycle runs twelve months from the first dry month, per the monthly Glaser method; peak stored water this year: 0 g/m². 3 · Risk of black mould on the inside surface Fail fRsi 0.749 Limit: fRsi ≥ 0.75 · fRsi — how close the inside surface is to room temperature Tsi 16.2 °C Limit: Tsi ≥ 15 °C · inside surface temperature in the coldest month Thresholds quoted from the UK government research summary “Research into resistance to moisture in buildings” (R1_M10, Open Government Licence): assets.publishing.service.gov.uk R1_M10_Research_Summary.pdf. Fixed guidance thresholds, not a humidity-dependent mould prediction. 4 · Heat leaking through the wall (U-value) U = 1.928 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.",
+      "3 · Risk of black mould on the inside surface Fail fRsi 0.749 Limit: fRsi ≥ 0.75 · fRsi — how close the inside surface is to room temperature Tsi 16.2 °C Limit: Tsi ≥ 15 °C · inside surface temperature in the coldest month Thresholds quoted from the UK government research summary “Research into resistance to moisture in buildings” (R1_M10, Open Government Licence): assets.publishing.service.gov.uk R1_M10_Research_Summary.pdf. Fixed guidance thresholds, not a humidity-dependent mould prediction.",
+      "3 · Risk of black mould on the inside surface Fail"
+    ]
+  },
+  "validity": {
+    "rhLabel": null,
+    "rh95": {
+      "sentence": "November to March: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "body": [
+        "May | 0 | 433.2 | 906.9 | —"
+      ],
+      "focus": "BUTTON"
+    },
+    "oneLayer": {
+      "layers": 1,
+      "lines": [
+        "An example wall is already loaded — nothing to fill in. Every number below is editable.",
+        "A wall needs at least two layers. Add a layer, or load the example wall.",
+        "Load the example wall",
+        "A wall needs at least two layers. Add a layer, or load the example wall.",
+        "Load the example wall"
+      ],
+      "sentence": null,
+      "focus": "Check this wall, month by month"
+    },
+    "afterReloadExample": [
+      "Solid brick — Wienerberger",
+      "Wood-fibre board — STEICOinternal",
+      "Gypsum plasterboard — Rigips"
+    ],
+    "monthDetail": {
+      "present": true,
+      "text": "August — Custom wall Nothing condenses this month. The closest the wall came was 677 Pa below saturation. Outside: 17.6 °C, 70 % RH · Room: 20 °C, 60 % RH Position in the wall Temperature (°C) What the air could hold (Pa) What it is holding (Pa) Water stored (g/m²) Outside face 17.65 2018 1408 0 Between Solid brick — Wienerberger Sandown Class B / Internal wood-fibre board — STEICOinternal 18.13 2079 1403 0 Between Internal wood-fibre board — STEICOinternal / Gypsum plasterboard — Rigips Die Lei",
+      "focus": "BUTTON"
+    }
+  },
+  "keyboard": {
+    "tabStops": [
+      "INPUT | outline=solid/3px shadow=none",
+      "INPUT | outline=solid/3px shadow=none",
+      "INPUT | outline=solid/3px shadow=none",
+      "UK · London (Heathrow) UK · Edinburgh (Turnho | outline=solid/3px shadow=none",
+      "Customise monthly weather | outline=solid/3px shadow=none",
+      "Material for layer 1, outside to inside | outline=solid/3px shadow=none",
+      "Thickness in millimetres for layer 1, Solid b | outline=solid/3px shadow=none",
+      "Source for Solid brick — Wienerberger: Wiener | outline=solid/3px shadow=none",
+      "Move layer 1 towards the room | outline=solid/3px shadow=none",
+      "Remove layer 1, Solid brick — Wienerberger Sa | outline=solid/3px shadow=none",
+      "Material for layer 2, outside to inside | outline=solid/3px shadow=none",
+      "Thickness in millimetres for layer 2, Wood-fi | outline=solid/3px shadow=none",
+      "Source for Wood-fibre board — STEICOinternal: | outline=solid/3px shadow=none",
+      "Move layer 2 towards the outside | outline=solid/3px shadow=none",
+      "Move layer 2 towards the room | outline=solid/3px shadow=none",
+      "Remove layer 2, Internal wood-fibre board — S | outline=solid/3px shadow=none"
+    ],
+    "enterInThickness": {
+      "sentence": "November to April: water forms between the solid brick and the internal wood-fibre board, and it dries out again within the year.",
+      "u": "U = 0.369"
+    },
+    "zoom200": {
+      "scrollWidth": 2070,
+      "innerWidth": 1366,
+      "overflow": true
+    }
+  },
+  "mobile": {
+    "buttons": [
+      {
+        "top": 0,
+        "bottom": 0,
+        "w": 0,
+        "visible": false,
+        "position": "static"
+      },
+      {
+        "top": 704,
+        "bottom": 748,
+        "w": 358,
+        "visible": true,
+        "position": "static"
+      }
+    ],
+    "after": [
+      {
+        "top": 0,
+        "bottom": 0,
+        "w": 0,
+        "position": "static"
+      },
+      {
+        "top": 704,
+        "bottom": 748,
+        "w": 358,
+        "position": "static"
+      }
+    ],
+    "strip": [
+      {
+        "top": 638,
+        "bottom": 711,
+        "text": "Jan Worst We"
+      },
+      {
+        "top": 638,
+        "bottom": 711,
+        "text": "Feb Wet +353"
+      },
+      {
+        "top": 638,
+        "bottom": 711,
+        "text": "Mar Wet +188"
+      },
+      {
+        "top": 638,
+        "bottom": 711,
+        "text": "Nov Wet +132"
+      },
+      {
+        "top": 719,
+        "bottom": 778,
+        "text": "Dec Wet +295"
+      },
+      {
+        "top": 719,
+        "bottom": 778,
+        "text": "Apr Drying −"
+      },
+      {
+        "top": 719,
+        "bottom": 778,
+        "text": "May Drying −"
+      },
+      {
+        "top": 719,
+        "bottom": 778,
+        "text": "Jun Drying −"
+      },
+      {
+        "top": 786,
+        "bottom": 845,
+        "text": "Jul Drying −"
+      },
+      {
+        "top": 786,
+        "bottom": 845,
+        "text": "Aug Dry 0 g/"
+      },
+      {
+        "top": 786,
+        "bottom": 845,
+        "text": "Sep Dry 0 g/"
+      },
+      {
+        "top": 786,
+        "bottom": 845,
+        "text": "Oct Dry 0 g/"
+      }
+    ],
+    "cellsUnderPill": [],
+    "afterScroll60": {
+      "scrollY": 1570,
+      "cellsUnderPill": [
+        "Dec",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct"
+      ]
+    },
+    "dblclickErrors": false
+  },
+  "clipboardBlocked": {
+    "status": [
+      "Copied — this text is safe to paste into an email."
+    ],
+    "selected": 0
+  },
+  "report": {
+    "length": 5230,
+    "hasMethod": true,
+    "limitation": true,
+    "urls": 6,
+    "lines": 44,
+    "head": [
+      "Wall Verdict — monthly wall screening report",
+      "Room: 20 °C, 60 % RH. Outside: UK · London (Heathrow).",
+      "Example data: BRE IP 2/05, Table 2, published long-term monthly means; not current weather or a moisture-design year.",
+      "Climate source: https://www.vent.nz/wp-content/uploads/2018/07/BRE-Modelling-and-controlling-interstitialcondensation-in-buildings.pdf",
+      "Method: monthly Glaser diffusion calculation (BS EN ISO 13788, section 6 method); not certified conformity or building-control approval.",
+      "Public worked-method reference: https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf",
+      "Heat flow: ISO 6946 series calculation, U = 1 / (0.13 + Σ(d/λ) + 0.04); d in metres.",
+      "Surface screening limits: fRsi ≥ 0.75 and Tsi ≥ 15 °C (fixed guidance thresholds, not a humidity-dependent mould prediction).",
+      "Threshold source: government Research into resistance to moisture in buildings, R1_M10 Research Summary: https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf",
+      "Water amounts: g/m²; 1000 g/m² = 1 mm water. Vapour permeability of air: 2 × 10⁻¹⁰ kg/(m·s·Pa).",
+      "Annual cycle starts at the first condensing month following a dry month, from dry interfaces. Potential drying assumes wet condensation planes; actual evaporation is limited by stored condensate.",
+      "One-dimensional steady state solved per month; no moisture storage, no rain, not a WUFI result.",
+      "Also excludes air leakage, capillary transport, junctions, built-in moisture and changing material properties. Product facings/membranes are not implicit. Confirm the actual assembly with a qualified professional.",
+      ""
+    ]
+  },
+  "compareIcons": [
+    {
+      "text": "Jan Worst Wet",
+      "iconX": 23,
+      "iconY": 36,
+      "labelX": 25,
+      "labelY": 5
+    },
+    {
+      "text": "Feb Wet",
+      "iconX": 23,
+      "iconY": 22,
+      "labelX": 32,
+      "labelY": 5
+    },
+    {
+      "text": "Mar Wet",
+      "iconX": 23,
+      "iconY": 22,
+      "labelX": 31,
+      "labelY": 5
+    },
+    {
+      "text": "Apr Drying",
+      "iconX": 15,
+      "iconY": 22,
+      "labelX": 32,
+      "labelY": 5
+    },
+    {
+      "text": "May Drying",
+      "iconX": 15,
+      "iconY": 22,
+      "labelX": 30,
+      "labelY": 5
+    },
+    {
+      "text": "Jun Drying",
+      "iconX": 15,
+      "iconY": 22,
+      "labelX": 33,
+      "labelY": 5
+    },
+    {
+      "text": "Jul Drying",
+      "iconX": 15,
+      "iconY": 22,
+      "labelX": 34,
+      "labelY": 5
+    },
+    {
+      "text": "Aug Dry",
+      "iconX": 24,
+      "iconY": 22,
+      "labelX": 30,
+      "labelY": 5
+    },
+    {
+      "text": "Sep Dry",
+      "iconX": 24,
+      "iconY": 22,
+      "labelX": 31,
+      "labelY": 5
+    },
+    {
+      "text": "Oct Dry",
+      "iconX": 24,
+      "iconY": 22,
+      "labelX": 32,
+      "labelY": 5
+    },
+    {
+      "text": "Nov Wet",
+      "iconX": 23,
+      "iconY": 22,
+      "labelX": 31,
+      "labelY": 5
+    },
+    {
+      "text": "Dec Wet",
+      "iconX": 23,
+      "iconY": 22,
+      "labelX": 31,
+      "labelY": 5
+    },
+    {
+      "text": "Jan Worst Wet",
+      "iconX": 23,
+      "iconY": 36,
+      "labelX": 25,
+      "labelY": 5
+    },
+    {
+      "text": "Feb Wet",
+      "iconX": 23,
+      "iconY": 22,
+      "labelX": 32,
+      "labelY": 5
+    },
+    {
+      "text": "Mar Wet",
+      "iconX": 23,
+      "iconY": 22,
+      "labelX": 31,
+      "labelY": 5
+    },
+    {
+      "text": "Apr Drying",
+      "iconX": 15,
+      "iconY": 22,
+      "labelX": 32,
+      "labelY": 5
+    },
+    {
+      "text": "May Drying",
+      "iconX": 15,
+      "iconY": 22,
+      "labelX": 30,
+      "labelY": 5
+    },
+    {
+      "text": "Jun Drying",
+      "iconX": 15,
+      "iconY": 22,
+      "labelX": 33,
+      "labelY": 5
+    },
+    {
+      "text": "Jul Drying",
+      "iconX": 15,
+      "iconY": 22,
+      "labelX": 34,
+      "labelY": 5
+    },
+    {
+      "text": "Aug Dry",
+      "iconX": 24,
+      "iconY": 22,
+      "labelX": 30,
+      "labelY": 5
+    },
+    {
+      "text": "Sep Dry",
+      "iconX": 24,
+      "iconY": 22,
+      "labelX": 31,
+      "labelY": 5
+    },
+    {
+      "text": "Oct Dry",
+      "iconX": 24,
+      "iconY": 22,
+      "labelX": 32,
+      "labelY": 5
+    },
+    {
+      "text": "Nov Wet",
+      "iconX": 23,
+      "iconY": 22,
+      "labelX": 31,
+      "labelY": 5
+    },
+    {
+      "text": "Dec Wet",
+      "iconX": 23,
+      "iconY": 22,
+      "labelX": 31,
+      "labelY": 5
+    }
+  ]
+}
