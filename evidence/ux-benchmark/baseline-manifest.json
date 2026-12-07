@@ -1,5 +1,5 @@
 {
-  "builder_model": "anthropic/claude-opus-4.6",
+  "builder_model": "qoder/qwen3.8-max",
   "task": "compare 215 mm brick + 60 mm PIR + 12.5 mm plasterboard with wood fibre/lime and an un-insulated baseline at 20 C / 55% RH, identify wet months and annual drying, copy a sourced report",
   "viewport": "1366x625",
   "products": [

@@ -2,12 +2,8 @@
   "stage": 3,
   "title": "Vertical slice",
   "exit": 1,
-  "at": "2026-12-07T16:48:37+00:00",
+  "at": "2026-12-07T17:20:34+00:00",
   "failed": [
-    {
-      "check": "competitor UX benchmark and retest recorded",
-      "detail": "run pipeline/variants/competitor-ux-benchmark.md: [Errno 2] No such file or directory: '/home/yap/Hack/stem-for-tomorrow/evidence/ux-benchmark/baseline.json'"
-    },
     {
       "check": "an independent evaluation of the slice exists",
       "detail": "run /hack-review slice"
