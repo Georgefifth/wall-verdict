@@ -100,6 +100,7 @@ export default function App() {
     setClimateOpen(true);
     window.setTimeout(() => {
       document.getElementById('climate-editor')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      fieldRefs.current.get(climateFieldKey(0, 'temperature'))?.focus();
     }, 0);
   }
 
@@ -421,6 +422,7 @@ export default function App() {
           room={roomConditions}
           climate={climate}
           climateIsCustom={climateIsCustom}
+          climateOpen={climateOpen}
           onEditWeather={openClimateEditor}
           onCompare={onCompareSecond}
           onSelectMonth={i => { setChartMonth(i); setDetail({ wall: editIndex, month: i }); }}

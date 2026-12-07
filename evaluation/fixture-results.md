@@ -2,11 +2,27 @@
 
 Frozen expectations: `evaluation/fixtures.md` (Case 4 carries a disclosed, dated correction block).
 Runners: `src/lib/fixtures.test.ts` via `npx vitest run` (deterministic, real `glaser`/`input`/`uvalue`
-solver) → observed values in `evidence/slice/fixture-runs.json` (run_at 2026-12-07T18:17:47Z);
+solver) → observed values in `evidence/slice/fixture-runs.json` (run_at 2026-12-07T22:27:35Z, Stage 5
+prep re-run against the Sprint-01 build with P3 aria-expanded + focus fixes applied);
 `evaluation/scripts/fixture-live.mjs` (Playwright against the deployed build
 https://stem-for-tomorrow.vercel.app) → `evidence/slice/fixture-live.json` (run at
 2026-12-07T18:13:27Z, before the final redeploy; the redeploy changed only drying-gauge scale
 geometry, not any verdict, U-value or refusal).
+
+## Stage 5 prep re-run (2026-12-08)
+
+`npx vitest run src/lib/fixtures.test.ts`: 6/6 PASS. The P3 fixes applied in this session
+(`aria-expanded` on "Edit weather", focus into January temperature field on open) are UI-only and
+do not affect the solver. All observed values below are unchanged from the prior run.
+
+| case N | pass/fail | what happened |
+|---|---|---|
+| case 1 | pass | Interface temps [0.23, 1.93, 19.15, 19.26] °C within ±0.2 of published [0.2, 1.9, 19.1, 19.3]; U=0.2841 within ±0.005 of 0.284; condensing interface [1] = brickwork/mineral wool; vapour hull ≤ saturation at every node |
+| case 2 | pass | 12 months solved; U=0.5597 within ±0.08 of WUFI reference 0.548; condensed 3630.1 g/m²; drying 8329.6 g/m²; retained 0; wet months Jan–Apr, Nov–Dec; fRsi 0.927; min Tsi 18.9 °C; mould pass true |
+| case 3 | pass | 6 layers accepted and solved; U=0.2259 within ±0.08 of WUFI reference 0.234; condensed 170.0 g/m²; retained 0; wet months Jan, Feb, Dec; fRsi 0.971; min Tsi 19.6 °C; mould pass true |
+| case 4 | pass (corrected criterion); fail (original frozen criterion) | Original criterion NOT met: condensed 0.0 g/m², wet months []. Corrected criterion met: winter interface gaps to saturation — Feb 36.0 Pa, Jan 44.0 Pa, Dec 90.5 Pa (3 months < 100 Pa), Nov 177.8 Pa; fRsi 0.926; min Tsi 15.2 °C |
+| case 5 | pass | Condensing interfaces [1, 3] = brickwork/cavity and membrane/batts; interface temps [6.18, 6.89, 7.71, 7.72, 19.22, 19.40] °C; U=0.3284. Deviation: published screen also lists condensation within cavity and batts layers; this 1-D run flags 2 of 4 published interfaces |
+| case 6 | pass | `validateInput` returns exactly one error, field "humidity": "That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment." |
 
 ## Summary table
 

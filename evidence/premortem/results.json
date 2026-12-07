@@ -1,0 +1,191 @@
+{
+  "1_cold_start": {
+    "bootVisible": false,
+    "bootText": ""
+  },
+  "2_edge_inputs": {
+    "refusalVisible": true,
+    "refusalText": "That is outside what this method can answer.Enter a room temperature between 5 °C and 35 °C.Fix the highlighted field an",
+    "refusal2": true,
+    "janInvalid": "true",
+    "janErr": "Enter an outdoor temperature between -30 °C and 45 °C.",
+    "bigInvalid": "true",
+    "consoleErrors": 0
+  },
+  "3_mobile": {
+    "390x844": {
+      "noOverflow": true,
+      "noOverflowAfter": true,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "smallTargets": 7,
+      "smallTargetsList": [
+        {
+          "tag": "A",
+          "text": "Wienerberger Sandown technical sheet, Oc",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "STEICOinternal, manufacturer technical s",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "Rigips Die Leichte 25 MR product sheet, ",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "Physibel, “Introduction to the Glaser me",
+          "w": 322,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "text": "R1_M10 Research Summary (gov.uk)",
+          "w": 341,
+          "h": 37
+        }
+      ],
+      "verdictVisible": true
+    },
+    "390x760": {
+      "noOverflow": true,
+      "noOverflowAfter": true,
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "smallTargets": 7,
+      "smallTargetsList": [
+        {
+          "tag": "A",
+          "text": "Wienerberger Sandown technical sheet, Oc",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "STEICOinternal, manufacturer technical s",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "Rigips Die Leichte 25 MR product sheet, ",
+          "w": 332,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "Physibel, “Introduction to the Glaser me",
+          "w": 322,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "text": "R1_M10 Research Summary (gov.uk)",
+          "w": 341,
+          "h": 37
+        }
+      ],
+      "verdictVisible": true
+    },
+    "360x640": {
+      "noOverflow": true,
+      "noOverflowAfter": true,
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "smallTargets": 6,
+      "smallTargetsList": [
+        {
+          "tag": "A",
+          "text": "Wienerberger Sandown technical sheet, Oc",
+          "w": 302,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "STEICOinternal, manufacturer technical s",
+          "w": 302,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "Rigips Die Leichte 25 MR product sheet, ",
+          "w": 302,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "Physibel, “Introduction to the Glaser me",
+          "w": 322,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "text": "R1_M10 Research Summary (gov.uk)",
+          "w": 230,
+          "h": 16
+        }
+      ],
+      "verdictVisible": true
+    }
+  },
+  "4_refresh_back": {
+    "verdictBefore": "November to March: water forms between the solid brick and the internal wood-fib",
+    "verdictAfterReload": false,
+    "emptyAfterReload": true,
+    "verdictAfterBack": false,
+    "emptyAfterBack": true,
+    "consoleErrors": 0,
+    "failedRequests": 0
+  },
+  "5_offline": {
+    "externalRequests": 0,
+    "externalUrls": []
+  },
+  "6_keyboard": {
+    "ariaExpandedBefore": "false",
+    "ariaExpandedAfter": "true",
+    "activeElement": {
+      "tag": "INPUT",
+      "ariaLabel": "January outdoor temperature in degrees Celsius",
+      "type": "text"
+    },
+    "editorVisible": true,
+    "focusInEditor": true,
+    "afterTabLabel": "Customise monthly weather",
+    "afterTabIsClimateToggle": true
+  },
+  "7_clarity": {
+    "headline": "Will your wall get wet inside?",
+    "lead": "See which month an insulated wall starts to condense, where the water forms, and whether it dries out again — checked mo",
+    "primaryBtn": "Check this wall, month by month",
+    "exampleNote": "An example wall is already loaded — nothing to fill in. Every number below is editable.",
+    "loginElements": 0,
+    "aboveFold": true,
+    "btnBottom": 571
+  },
+  "8_storage": {
+    "localStorage": 0,
+    "localStorageKeys": [],
+    "sessionStorage": 0,
+    "sessionStorageKeys": [],
+    "indexedDB": 0,
+    "idbNames": []
+  },
+  "9_clipboard": {
+    "reportStatus": "Copied — this text is safe to paste into an email.",
+    "hasReportText": true,
+    "reportLength": 5230,
+    "clipboardLength": 5230,
+    "clipboardMatchesReport": true
+  },
+  "10_fresh_clone": {
+    "repoStatus": 200,
+    "repoOk": true
+  }
+}

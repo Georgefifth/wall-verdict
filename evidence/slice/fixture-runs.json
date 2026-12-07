@@ -1,6 +1,6 @@
 {
   "runner": "src/lib/fixtures.test.ts via npx vitest run",
-  "run_at": "2026-12-07T22:07:39.395Z",
+  "run_at": "2026-12-07T22:27:35.150Z",
   "fixtures_file": "evaluation/fixtures.md (frozen before the run)",
   "case1_physibel": {
     "source": "https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf",
