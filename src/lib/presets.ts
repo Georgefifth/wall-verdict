@@ -15,7 +15,7 @@ export const layer = (id: string, thickness: string): DraftLayer => ({ key: newK
 
 export const exampleWall = (): DraftWall => ({
   id: newKey(),
-  name: 'Example wall — 275 mm solid brick, insulated inside',
+  name: 'Example wall — brick, insulated inside',
   layers: [layer('brick', '275'), layer('wood-fibre', '50'), layer('plasterboard', '12.5')],
 });
 
@@ -34,30 +34,38 @@ export function baselineWall(source: DraftWall): DraftWall {
   return { id: newKey(), name: 'Un-insulated baseline', layers };
 }
 
-const pickerNames: Record<string, string> = {
-  brick: 'Solid brick',
-  pir: 'Rigid foam insulation board (PIR)',
-  eps70: 'Rigid foam insulation board (EPS)',
-  xps: 'Rigid foam insulation board (XPS)',
-  'wood-fibre': 'Wood-fibre insulation board, for internal walls',
-  'wood-fibre-rigid': 'Wood-fibre insulation board, rigid',
-  'mineral-wool': 'Blown mineral wool, cavity fill',
-  cellulose: 'Blown cellulose insulation',
-  'hemp-jute': 'Hemp and jute insulation mat',
-  cork: 'Expanded cork insulation board',
-  'calcium-silicate': 'Calcium silicate insulation board',
-  'lime-plaster': 'Lime plaster',
-  'cement-lime-render': 'Cement-lime render, exterior topcoat',
-  plasterboard: 'Gypsum plasterboard',
-  'gypsum-fibre': 'Gypsum fibreboard',
-  osb: 'OSB sheathing board',
-  aircrete: 'Aircrete block',
+export function cloneWall(source: DraftWall): DraftWall {
+  return {
+    id: newKey(),
+    name: `${source.name} (copy)`,
+    layers: source.layers.map(l => ({ ...l, key: newKey() })),
+  };
+}
+
+// Concise closed-picker labels: generic family + brand, so the three default
+// rows are never cut off at 1366 px. Full product names stay in the Sources panel.
+const shortLabels: Record<string, string> = {
+  brick: 'Solid brick — Wienerberger',
+  pir: 'Rigid foam PIR — Ediltec',
+  eps70: 'Rigid foam EPS — Jablite',
+  xps: 'Rigid foam XPS — Jackodur',
+  'wood-fibre': 'Wood-fibre board — STEICOinternal',
+  'wood-fibre-rigid': 'Wood-fibre board, rigid — STEICO',
+  'mineral-wool': 'Blown mineral wool — Knauf',
+  cellulose: 'Blown cellulose — Warmcel',
+  'hemp-jute': 'Hemp-jute mat — HempFlax',
+  cork: 'Cork board — Amorim',
+  'calcium-silicate': 'Calcium silicate board — redstone',
+  'lime-plaster': 'Lime plaster — Baumit',
+  'cement-lime-render': 'Cement-lime render — Baumit',
+  plasterboard: 'Gypsum plasterboard — Rigips',
+  'gypsum-fibre': 'Gypsum fibreboard — fermacell',
+  osb: 'OSB sheathing — EGGER',
+  aircrete: 'Aircrete block — Celcon',
 };
 
 export function pickerLabel(m: Material): string {
-  const generic = pickerNames[m.id] ?? m.name;
-  const product = m.name.includes('—') ? m.name.split('—').slice(1).join('—').trim() : m.name;
-  return `${generic} — ${product}`;
+  return shortLabels[m.id] ?? m.name;
 }
 
 export function shortName(m: Material): string {

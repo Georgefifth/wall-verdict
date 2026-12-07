@@ -19,8 +19,8 @@ const groupFill: Record<Material['group'], string> = {
 
 export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
   const height = 236;
-  const wallTop = 58;
-  const wallH = 124;
+  const wallTop = 50;
+  const wallH = 112;
   const padL = 16;
   const padR = 16;
   const plotW = Math.max(10, width - padL - padR);
@@ -50,6 +50,11 @@ export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
     ? x(rows.slice(0, wetInterface).reduce((s, r) => s + r.mm, 0))
     : null;
   const wetLeft = wetX !== null && wetX > padL + plotW / 2;
+  const wetLabel = wetText ? wetText.split(',')[0] : '';
+  const wetW = wetLabel.length * 6.6;
+  const wetLabelX = wetX !== null
+    ? (wetLeft ? Math.max(wetX - 66, padL + wetW) : Math.min(wetX + 66, width - padR - wetW))
+    : 0;
 
   return (
     <svg width={width || '100%'} height={height} viewBox={`0 0 ${Math.max(width, 10)} ${height}`} role="img" aria-label={`Section drawing of the wall, outside face on the left, room on the right. Layers outside to inside: ${rows.map(r => `${r.label} millimetres of ${r.material.name}`).join(', ')}.${wetText ? ` ${wetText}` : ''}`}>
@@ -90,14 +95,33 @@ export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
         );
       })}
 
-      {bands.map((band, i) => (
-        <g key={`dim-${i}`} className="sec-dim">
-          <line x1={band.x0 + 1} y1={wallTop + wallH + 10} x2={band.x0 + band.w - 1} y2={wallTop + wallH + 10} stroke="var(--text-muted)" strokeWidth="1" />
-          <line x1={band.x0 + 1} y1={wallTop + wallH + 6} x2={band.x0 + 1} y2={wallTop + wallH + 14} stroke="var(--text-muted)" strokeWidth="1" />
-          <line x1={band.x0 + band.w - 1} y1={wallTop + wallH + 6} x2={band.x0 + band.w - 1} y2={wallTop + wallH + 14} stroke="var(--text-muted)" strokeWidth="1" />
-          <text x={band.mid} y={wallTop + wallH + 30} textAnchor="middle" className="sec-dim-label">{band.row.label} mm</text>
-        </g>
-      ))}
+      {(() => {
+        const dimY = wallTop + wallH + 10;
+        const tierY = [wallTop + wallH + 30, wallTop + wallH + 46, wallTop + wallH + 62];
+        const tierEnd = [-Infinity, -Infinity, -Infinity];
+        return bands.map((band, i) => {
+          const text = `${band.row.label} mm`;
+          const half = (text.length * 7.2 + 8) / 2;
+          // Clamp the label inside the drawing so thin edge bands (12.5 mm, 0 mm)
+          // can never be pushed onto each other, then keep a 6 px gap per tier.
+          const lo = padL + half + 2;
+          const hi = Math.max(lo, width - padR - half - 2);
+          const center = Math.min(Math.max(band.mid, lo), hi);
+          let tier = 0;
+          while (tier < tierEnd.length - 1 && center - half < tierEnd[tier] + 6) tier++;
+          tierEnd[tier] = Math.max(tierEnd[tier], center + half);
+          const y = tierY[tier];
+          return (
+            <g key={`dim-${i}`} className="sec-dim">
+              <line x1={band.x0 + 1} y1={dimY} x2={band.x0 + band.w - 1} y2={dimY} stroke="var(--text-muted)" strokeWidth="1" />
+              <line x1={band.x0 + 1} y1={dimY - 4} x2={band.x0 + 1} y2={dimY + 4} stroke="var(--text-muted)" strokeWidth="1" />
+              <line x1={band.x0 + band.w - 1} y1={dimY - 4} x2={band.x0 + band.w - 1} y2={dimY + 4} stroke="var(--text-muted)" strokeWidth="1" />
+              {tier > 0 && <line x1={center} y1={dimY + 4} x2={center} y2={y - 10} stroke="var(--text-muted)" strokeWidth="1" />}
+              <text x={center} y={y} textAnchor="middle" className="sec-dim-label">{text}</text>
+            </g>
+          );
+        });
+      })()}
 
       {wetX !== null && (
         <g>
@@ -105,8 +129,8 @@ export function SectionDrawing({ rows, wetInterface, wetText, width }: Props) {
           <path d={`M ${wetX} ${wallTop - 4} l -6 -12 h 12 z`} fill="var(--state-fail)" />
           <line x1={wetX} y1={wallTop - 16} x2={wetX} y2={wallTop - 26} stroke="var(--state-fail)" strokeWidth="1.5" />
           <line x1={wetX} y1={wallTop - 26} x2={wetLeft ? wetX - 60 : wetX + 60} y2={wallTop - 26} stroke="var(--state-fail)" strokeWidth="1.5" />
-          <text x={wetLeft ? wetX - 66 : wetX + 66} y={wallTop - 30} textAnchor={wetLeft ? 'end' : 'start'} className="sec-wet-label">
-            {wetText}
+          <text x={wetLabelX} y={wallTop - 30} textAnchor={wetLeft ? 'end' : 'start'} className="sec-wet-label">
+            {wetLabel}
           </text>
         </g>
       )}

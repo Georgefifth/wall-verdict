@@ -1,0 +1,13 @@
+{
+  "url": "https://stem-for-tomorrow.vercel.app",
+  "at": "2026-12-07T18:13:27.605Z",
+  "case2_live": {
+    "verdict": "November to April: water forms between the lime plaster and the blown glass mineral wool, and it dries out again within the year.",
+    "uLine": "U = 0.498 W/m²K — ISO 6946 series calculation, U = 1 / (Rsi + Σ(dᵢ/λᵢ) + Rse) with Rsi 0.13 and Rse 0.04 m²K/W. No pass or fail: this tool does not judge the U-value against a regulatory limit.",
+    "wallName": "Custom wall"
+  },
+  "case6_live": {
+    "refusal": "That is outside what this method can answer. That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment. Fix the highlighted field and press “Check this wall, month by month” again — everything else you typed is kept.",
+    "verdictSentenceCount": 0
+  }
+}

@@ -5,9 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Check a layered wall for monthly condensation, compare insulation choices, and copy a sourced calculation report. No account required." />
     <title>Wall Verdict — Will your wall get wet inside?</title>
+    <style>
+      /* Static boot shell: shown until React mounts, so a throttled network
+         never stares at an empty white screen. Replaced immediately on mount. */
+      .app-boot {
+        min-height: 100vh;
+        box-sizing: border-box;
+        padding: 48px 24px;
+        background: #f4f1ea;
+        color: #1b1a17;
+        font: 600 22px/1.4 Georgia, 'Times New Roman', serif;
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="app-boot">Wall Verdict — loading calculation sheet…</div></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

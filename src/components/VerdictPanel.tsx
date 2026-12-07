@@ -1,7 +1,7 @@
 import type { InputError } from '../lib/input';
 import type { Layer, YearResult } from '../lib/types';
 import { LIMITATION } from '../lib/report';
-import { ACTION_FAIL, ACTION_PASS, verdictSentence, verdictSubline } from '../lib/uiVerdict';
+import { actionLine, verdictSentence, verdictSubline } from '../lib/uiVerdict';
 import { useElementWidth } from '../lib/useElementWidth';
 import { MonthStrip } from './MonthStrip';
 import { ProfileChart } from './ProfileChart';
@@ -47,7 +47,7 @@ export function VerdictPanel({ layers, year, errors, showErrors, mobile, chartMo
           <p className="verdict-sentence">{verdictSentence(layers, year)}</p>
           <p className="verdict-subline">{verdictSubline(year)}</p>
           <p className="limitation"><strong>What this check can and cannot tell you:</strong> {LIMITATION}</p>
-          <p className="verdict-action">{condensationProblem(year) ? ACTION_FAIL : ACTION_PASS}</p>
+          <p className="verdict-action">{actionLine(layers, year)}</p>
           <MonthStrip year={year} mobileOrder={mobile} onSelect={onSelectMonth} />
           <p className="chart-caption">Showing {year.months[chartMonth].name}{chartMonth === year.worstMonth && condensationProblem(year) ? ' (the worst month)' : ''}: temperature and vapour pressure through the wall, against what the air could hold. The hatched zone is where water forms.</p>
           <div ref={chartRef} className="chart-holder">

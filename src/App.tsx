@@ -1,10 +1,10 @@
 import { useMemo, useRef, useState } from 'react';
-import { Layers, PenLine, ThermometerSun } from 'lucide-react';
+import { Layers, PenLine, Plus, RotateCcw, ThermometerSun } from 'lucide-react';
 import type { DraftLayer, DraftWall, InputError } from './lib/input';
 import { toLayers, toRoom, validateInput } from './lib/input';
 import { solveYear } from './lib/glaser';
 import { climates } from './data/climates';
-import { baselineWall, exampleWall, outsideInsulatedWall, shortName } from './lib/presets';
+import { baselineWall, cloneWall, exampleWall, layer as makeLayer, outsideInsulatedWall, shortName } from './lib/presets';
 import { useMediaQuery } from './lib/useMediaQuery';
 import { lower } from './lib/uiVerdict';
 import { useElementWidth } from './lib/useElementWidth';
@@ -85,20 +85,35 @@ export default function App() {
     setWalls(ws => ws.map((w, i) => (i === index ? { ...w, ...patch } : w)));
   }
 
-  function addWall(next: DraftWall, scrollTo: 'comparison' | null): void {
+  function addWall(next: DraftWall, scrollTo: 'comparison' | null, focusEditor = false): void {
     if (walls.length >= 3) return;
     const index = walls.length;
     setWalls(ws => [...ws, next]);
     setEditIndex(index);
     setCompareIndex(index);
-    window.setTimeout(() => runCheck(scrollTo), 0);
+    window.setTimeout(() => {
+      runCheck(scrollTo);
+      if (focusEditor) {
+        window.setTimeout(() => {
+          tableRef.current?.scrollIntoView({ block: 'center' });
+          tableRef.current?.querySelector<HTMLSelectElement>('.layer-select')?.focus();
+        }, 50);
+      }
+    }, 0);
   }
 
   const activeResult = results?.[Math.min(editIndex, walls.length - 1)] ?? null;
   const compareLabel = walls.length === 1 ? 'Compare a second build-up' : walls.length === 2 ? 'Add the un-insulated baseline' : 'Compare a second build-up';
 
-  function onCompare(): void {
+  function onOutsideOrBaseline(): void {
     if (walls.length === 1) addWall(outsideInsulatedWall(walls[0]), 'comparison');
+    else if (walls.length === 2) addWall(baselineWall(walls[0]), 'comparison');
+  }
+
+  // "Compare a second build-up" clones the active wall into column 2 and focuses
+  // its editor; "Same wall, insulation outside" stays the instant preset comparison.
+  function onCompareSecond(): void {
+    if (walls.length === 1) addWall(cloneWall(walls[Math.min(editIndex, walls.length - 1)]), 'comparison', true);
     else if (walls.length === 2) addWall(baselineWall(walls[0]), 'comparison');
   }
 
@@ -129,7 +144,6 @@ export default function App() {
         <p className="brand">Wall Verdict</p>
         <h1>Will your wall get wet inside?</h1>
         <p className="lead">See which month an insulated wall starts to condense, where the water forms, and whether it dries out again — checked month by month, free, with nothing to install.</p>
-        <p className="example-note"><ThermometerSun size={16} strokeWidth={1.75} aria-hidden="true" /> An example wall is already loaded — nothing to fill in. Every number below is editable.</p>
       </header>
 
       <form
@@ -140,15 +154,18 @@ export default function App() {
       >
         <div className="band-head">
           <h2 id="buildup-heading"><Layers size={20} strokeWidth={1.75} aria-hidden="true" /> Your wall, outside to inside</h2>
-          {walls.length > 1 && (
-            <div className="wall-chips" role="group" aria-label="Choose which build-up to edit">
-              {walls.map((w, i) => (
-                <button key={w.id} type="button" className={`chip${i === editIndex ? ' active' : ''}`} aria-pressed={i === editIndex} onClick={() => setEditIndex(i)}>
-                  Build-up {i + 1}{i === editIndex && <PenLine size={13} strokeWidth={1.75} aria-hidden="true" />}
-                </button>
-              ))}
-            </div>
-          )}
+          <div className="head-side">
+            <p className="example-note"><ThermometerSun size={16} strokeWidth={1.75} aria-hidden="true" /> An example wall is already loaded — nothing to fill in. Every number below is editable.</p>
+            {walls.length > 1 && (
+              <div className="wall-chips" role="group" aria-label="Choose which build-up to edit">
+                {walls.map((w, i) => (
+                  <button key={w.id} type="button" className={`chip${i === editIndex ? ' active' : ''}`} aria-pressed={i === editIndex} onClick={() => setEditIndex(i)}>
+                    Build-up {i + 1}{i === editIndex && <PenLine size={13} strokeWidth={1.75} aria-hidden="true" />}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
 
         <label className="wall-name-field">
@@ -200,7 +217,7 @@ export default function App() {
                 {rhError && <span className="field-error" id="err-humidity" role="alert">{rhError.message}</span>}
               </label>
               <label className="field climate-field">
-                <span className="field-label">Weather used for the outside month <span className="example-tag">example data</span></span>
+                <span className="field-label">Outside weather <span className="example-tag">example data</span></span>
                 <select value={climateId} onChange={e => setClimateId(e.target.value)}>
                   {climates.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
                 </select>
@@ -212,29 +229,42 @@ export default function App() {
               errors={errors.filter(e => e.wall === editIndex)}
               showErrors={showErrors}
               registerField={(key, el) => { if (el) fieldRefs.current.set(key, el); else fieldRefs.current.delete(key); }}
-              onLayers={(layers: DraftLayer[]) => updateWall(editIndex, { layers })}
+              onLayers={(layers: DraftLayer[]) => updateWall(editIndex, {
+                layers,
+                ...(wall.name.startsWith('Example wall') ? { name: 'Custom wall' } : {}),
+              })}
               onLoadExample={() => updateWall(editIndex, { layers: exampleWall().layers })}
             />
-
-            <div className="action-row">
-              <button type="submit" className="pill-primary" disabled={wall.layers.length === 0}>
-                Check this wall, month by month
-              </button>
-              {wall.layers.length === 0 && <p className="disabled-reason">Add your first layer (start with the outside brick or block)</p>}
-              {walls.length < 3 && (
-                <button type="button" className="pill-outline" onClick={onCompare}>
-                  {walls.length === 1 ? 'Same wall, insulation outside' : 'Add the un-insulated baseline'}
-                </button>
-              )}
-              <button
-                type="button"
-                className="pill-outline"
-                onClick={() => { tableRef.current?.scrollIntoView({ block: 'center' }); tableRef.current?.querySelector<HTMLSelectElement>('select')?.focus(); }}
-              >
-                Change these layers
-              </button>
-            </div>
           </div>
+        </div>
+
+        <div className="action-row">
+          <button type="submit" className="pill-primary" disabled={wall.layers.length === 0}>
+            Check this wall, month by month
+          </button>
+          {wall.layers.length === 0 && <p className="disabled-reason">Add your first layer (start with the outside brick or block)</p>}
+          {walls.length < 3 && (
+            <button type="button" className="pill-quiet" onClick={onOutsideOrBaseline}>
+              {walls.length === 1 ? 'Same wall, insulation outside' : 'Add the un-insulated baseline'}
+            </button>
+          )}
+          <button
+            type="button"
+            className="pill-quiet"
+            onClick={() => { tableRef.current?.scrollIntoView({ block: 'center' }); tableRef.current?.querySelector<HTMLSelectElement>('.layer-select')?.focus(); }}
+          >
+            Change these layers
+          </button>
+          <button
+            type="button"
+            className="pill-quiet"
+            onClick={() => updateWall(editIndex, { layers: [...wall.layers, makeLayer('cement-lime-render', '10')] })}
+          >
+            <Plus size={16} strokeWidth={1.75} aria-hidden="true" /> Add a layer
+          </button>
+          <button type="button" className="text-button" onClick={() => updateWall(editIndex, { layers: exampleWall().layers })}>
+            <RotateCcw size={14} strokeWidth={1.75} aria-hidden="true" /> Load the example wall
+          </button>
         </div>
       </form>
 
@@ -247,7 +277,7 @@ export default function App() {
           mobile={mobile}
           chartMonth={chartMonth}
           compareLabel={compareLabel}
-          onCompare={onCompare}
+          onCompare={onCompareSecond}
           onSelectMonth={i => { setChartMonth(i); setDetail({ wall: editIndex, month: i }); }}
           onLoadExample={() => updateWall(editIndex, { layers: exampleWall().layers })}
         />

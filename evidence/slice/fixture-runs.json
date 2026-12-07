@@ -1,0 +1,135 @@
+{
+  "runner": "src/lib/fixtures.test.ts via npx vitest run",
+  "run_at": "2026-12-07T18:17:47.447Z",
+  "fixtures_file": "evaluation/fixtures.md (frozen before the run)",
+  "case1_physibel": {
+    "source": "https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf",
+    "interfaceTemperaturesC": [
+      0.23,
+      1.93,
+      19.15,
+      19.26
+    ],
+    "publishedInterfaceTemperaturesC": [
+      0.2,
+      1.9,
+      19.1,
+      19.3
+    ],
+    "u": 0.2841,
+    "publishedU": 0.284,
+    "condensingInterfaces": [
+      1
+    ],
+    "vapourHullPa": [
+      549.5,
+      701.8,
+      1037.9,
+      1373.9
+    ],
+    "saturationPa": [
+      620.7,
+      701.8,
+      2216.5,
+      2232.2
+    ]
+  },
+  "case2_sre_type1": {
+    "source": "https://docs.planning.org.uk/20251107/28/T45WB7TYGB700/035nnrrw3jzn3l94.pdf",
+    "adaptation": "BRE London monthly preset, 20 °C / 60 % RH, catalogue λ/μ mappings — see evaluation/fixtures.md",
+    "u": 0.5597,
+    "publishedWufiU_referenceOnly": 0.548,
+    "condensedGm2": 3630.1,
+    "dryingCapacityGm2": 8329.6,
+    "retainedGm2": 0,
+    "wetMonths": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "November",
+      "December"
+    ],
+    "frsi": 0.927,
+    "minTsiC": 18.9,
+    "mouldPass": true
+  },
+  "case3_sre_type4": {
+    "source": "https://docs.planning.org.uk/20251107/28/T45WB7TYGB700/035nnrrw3jzn3l94.pdf",
+    "adaptation": "BRE London monthly preset, 20 °C / 60 % RH; pumice block substituted by cited aircrete — see evaluation/fixtures.md",
+    "layerCount": 6,
+    "u": 0.2259,
+    "publishedWufiU_referenceOnly": 0.234,
+    "condensedGm2": 170,
+    "retainedGm2": 0,
+    "wetMonths": [
+      "January",
+      "February",
+      "December"
+    ],
+    "frsi": 0.971,
+    "minTsiC": 19.6,
+    "mouldPass": true
+  },
+  "case4_spab_woodfibre": {
+    "source": "https://www.spab.org.uk/sites/default/files/documents/MainSociety/Advice/SPAB%20Hygrothermal%20Modelling%20Report%2031.pdf",
+    "adaptation": "Homogeneous 377 mm brick for the published 96/44 band model; BRE London preset for Shrewsbury Meteonorm; 16 °C published, 60 % RH assumed — see evaluation/fixtures.md",
+    "condensedGm2": 0,
+    "retainedGm2": 0,
+    "wetMonths": [],
+    "winterInterfaceGapsPa": [
+      {
+        "month": "January",
+        "interfaceGapPa": 44
+      },
+      {
+        "month": "February",
+        "interfaceGapPa": 36
+      },
+      {
+        "month": "November",
+        "interfaceGapPa": 177.8
+      },
+      {
+        "month": "December",
+        "interfaceGapPa": 90.5
+      }
+    ],
+    "frsi": 0.926,
+    "minTsiC": 15.2,
+    "originalFrozenExpectation": "condensation at the masonry/wood-fibre interface in at least one winter month",
+    "originalExpectationMet": false,
+    "publishedFinding_referenceOnly": "Interface RH rises to 87 % in winter, over 80 % for more than half the year (WUFI, not a Glaser expectation)"
+  },
+  "case5_amba_negative": {
+    "source": "https://australianmodernbuildingalliance.org.au/images/amba/resources/Condensation_control_in_energy_efficient_Australian_residential_buildings_Info-8.pdf",
+    "adaptation": "RH derived from published rounded pressures (55.1 % / 94.7 %); membrane 0.5 mm approximation; cavity μ 1, λ 0.278 from R 0.18; 1-D whole wall, framing out of scope — see evaluation/fixtures.md",
+    "condensingInterfaces": [
+      1,
+      3
+    ],
+    "interfaceNames": [
+      "boundary after layer 1",
+      "boundary after layer 3"
+    ],
+    "interfaceTemperaturesC": [
+      6.18,
+      6.89,
+      7.71,
+      7.72,
+      19.22,
+      19.4
+    ],
+    "publishedScreen": "Condensation Yes at brickwork, cavity, membrane and batts; No at plasterboard",
+    "u": 0.3284
+  },
+  "case6_rh95_refusal": {
+    "source": "constructed on https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf, authorized by contracts/slice.md:132-135",
+    "errors": [
+      {
+        "field": "humidity",
+        "message": "That humidity is above where this screening tool is valid (up to 90 %). A wall in a wet room needs a specialist assessment."
+      }
+    ]
+  }
+}

@@ -1,4 +1,5 @@
 import type { Climate, Conditions, Layer, YearResult } from './types';
+import { pickerLabel } from './presets';
 
 export const LIMITATION = 'One-dimensional steady state solved per month; no moisture storage, no rain, not a WUFI result.';
 export const THRESHOLD_SOURCE = 'https://assets.publishing.service.gov.uk/media/5d25e1f340f0b612353cfcbf/R1_M10_Research_Summary.pdf';
@@ -35,7 +36,11 @@ export function buildReport(walls: ReportWall[], room: Conditions, climate: Clim
   for (const wall of walls) {
     const y = wall.result;
     lines.push('', wall.name, verdict(wall.layers, y), 'Layers, outside → room:');
-    wall.layers.forEach((layer, i) => lines.push(`${i + 1}. ${layer.material.name}, ${layer.mm} mm; λ ${layer.material.lambda} W/(m·K); μ ${layer.material.mu}; sd ${(layer.mm / 1000 * layer.material.mu).toFixed(3)} m. ${layer.material.sourceLabel}: ${layer.material.source}`, layer.material.licenceNote, layer.material.note ?? ''));
+    wall.layers.forEach((layer, i) => {
+      const label = pickerLabel(layer.material);
+      const full = layer.material.name !== label ? ` (${layer.material.name})` : '';
+      lines.push(`${i + 1}. ${label}${full}, ${layer.mm} mm; λ ${layer.material.lambda} W/(m·K); μ ${layer.material.mu}; sd ${(layer.mm / 1000 * layer.material.mu).toFixed(3)} m. ${layer.material.sourceLabel}: ${layer.material.source}`, layer.material.licenceNote, layer.material.note ?? '');
+    });
     lines.push(`U-value: ${y.u.toFixed(3)} W/m²K (ISO 6946 series calculation; no regulatory pass/fail).`,
       `Condensation: ${mass(y.condensed)} g/m² (${millimetres(y.condensed)} mm), limit 0 g/m², ${wetMonths(y).length ? 'FAIL' : 'PASS'}.`,
       `Potential drying: ${mass(y.dryingCapacity)} g/m² (${millimetres(y.dryingCapacity)} mm).`,

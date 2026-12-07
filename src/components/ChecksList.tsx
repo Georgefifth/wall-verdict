@@ -1,29 +1,28 @@
 import { CheckCircle2, XCircle } from 'lucide-react';
 import type { Layer, YearResult } from '../lib/types';
 import { mass, millimetres, THRESHOLD_SOURCE } from '../lib/report';
+import { dryingScale, frsiScale, gaugePositions, tsiScale, zeroLimitScale, type GaugeScale } from '../lib/gauge';
 
-interface GaugeProps {
+interface GaugeProps extends GaugeScale {
   caption: string;
   limitLabel: string;
   valueLabel: string;
-  pass: boolean;
-  passIsAbove: boolean;
-  valueFrac: number; // 0..1, schematic position of the achieved value along the rule
 }
 
-function Gauge({ caption, limitLabel, valueLabel, pass, passIsAbove, valueFrac }: GaugeProps) {
-  const tickPos = passIsAbove ? 38 : 62;
-  const frac = Math.min(0.97, Math.max(0.03, valueFrac));
-  const valuePos = pass
-    ? (passIsAbove ? tickPos - 18 + 12 * frac : tickPos + 18 - 12 * frac)
-    : (passIsAbove ? tickPos - 26 * frac : tickPos + 26 * frac);
+function Gauge({ caption, limitLabel, valueLabel, ...scale }: GaugeProps) {
+  const { tickFrac, valueFrac } = gaugePositions(scale);
+  const pos = Math.min(94, Math.max(6, valueFrac * 100));
+  const tick = Math.min(96, Math.max(4, tickFrac * 100));
+  const anchor = pos >= 75 ? '-100%' : pos <= 25 ? '0%' : '-50%';
+  const passEnd = <span className="gauge-end pass-end"><CheckCircle2 size={16} strokeWidth={1.75} /></span>;
+  const failEnd = <span className="gauge-end fail-end"><XCircle size={16} strokeWidth={1.75} /></span>;
   return (
     <div className="gauge">
       <div className="gauge-rule" aria-hidden="true">
-        <span className="gauge-end pass-end"><CheckCircle2 size={16} strokeWidth={1.75} /></span>
-        <span className="gauge-tick" style={{ left: `${tickPos}%` }} />
-        <span className="gauge-flag" style={{ left: `${Math.min(94, Math.max(6, valuePos))}%` }}>{valueLabel}</span>
-        <span className="gauge-end fail-end"><XCircle size={16} strokeWidth={1.75} /></span>
+        {scale.passIsAbove ? failEnd : passEnd}
+        <span className="gauge-tick" style={{ left: `${tick}%` }} />
+        <span className="gauge-flag" style={{ left: `${pos}%`, transform: `translateX(${anchor})` }}>{valueLabel}</span>
+        {scale.passIsAbove ? passEnd : failEnd}
       </div>
       <p className="gauge-caption"><span className="gauge-limit">Limit: {limitLabel}</span> · {caption}</p>
     </div>
@@ -54,33 +53,32 @@ export function ChecksList({ layers, year }: Props) {
           <h3>1 · Condensation, month by month</h3>
           <PassFail pass={condensationPass} />
         </div>
+        {!condensationPass && dryingPass && (
+          <p className="check-subtitle">Condenses in winter; check drying capacity below — a wall that dries out again within the year clears the annual screen.</p>
+        )}
         <Gauge
           caption={condensationPass
             ? 'no month forms water at any layer boundary'
             : `water forms in ${wet.map(m => m.name).join(', ')}`}
-          limitLabel="0 g/m² formed over the year"
+          limitLabel="0 g/m² formed"
           valueLabel={`${mass(year.condensed)} g/m² formed (${millimetres(year.condensed)} mm)`}
-          pass={condensationPass}
-          passIsAbove={false}
-          valueFrac={Math.min(1, year.condensed / 2000)}
+          {...zeroLimitScale(year.condensed)}
         />
         <p className="check-clause">Checked with the monthly Glaser method of BS EN ISO 13788: water forms wherever the vapour pressure in the wall passes the saturation pressure at a layer boundary. Total sd of this wall: {totalSd.toFixed(2)} m of air.</p>
       </div>
 
       <div className="check-row" data-pass={dryingPass}>
         <div className="check-head">
-          <h3>2 · Drying capacity over the year</h3>
+          <h3>2 · Dries out within the year</h3>
           <PassFail pass={dryingPass} />
         </div>
         <Gauge
           caption={dryingPass
             ? 'everything that formed evaporates again before the cycle restarts'
-            : 'water is still stored in the wall when the cycle restarts'}
-          limitLabel="0 g/m² left at the end of the annual cycle"
-          valueLabel={`${mass(year.retained)} g/m² left (can dry ${mass(year.dryingCapacity)} g/m²)`}
-          pass={dryingPass}
-          passIsAbove={false}
-          valueFrac={Math.min(1, year.retained / Math.max(year.condensed, 100))}
+            : `${mass(year.retained)} g/m² is still stored in the wall when the cycle restarts`}
+          limitLabel={`can dry ≥ ${mass(year.condensed)} g/m² — everything that formed`}
+          valueLabel={`can dry ${mass(year.dryingCapacity)} g/m²`}
+          {...dryingScale(year.condensed, year.dryingCapacity)}
         />
         <p className="check-clause">The annual cycle runs twelve months from the first dry month, per the monthly Glaser method; peak stored water this year: {mass(year.peak)} g/m².</p>
       </div>
@@ -94,17 +92,13 @@ export function ChecksList({ layers, year }: Props) {
           caption="fRsi — how close the inside surface is to room temperature"
           limitLabel="fRsi ≥ 0.75"
           valueLabel={`fRsi ${year.frsi.toFixed(3)}`}
-          pass={year.frsi >= 0.75}
-          passIsAbove
-          valueFrac={Math.min(1, year.frsi)}
+          {...frsiScale(year.frsi)}
         />
         <Gauge
           caption="inside surface temperature in the coldest month"
           limitLabel="Tsi ≥ 15 °C"
           valueLabel={`Tsi ${year.minTsi.toFixed(1)} °C`}
-          pass={year.minTsi >= 15}
-          passIsAbove
-          valueFrac={Math.min(1, Math.max(0, (year.minTsi - 5) / 15))}
+          {...tsiScale(year.minTsi)}
         />
         <p className="check-clause">
           Thresholds quoted from the UK government research summary “Research into resistance to moisture in buildings” (R1_M10, Open Government Licence): <a href={THRESHOLD_SOURCE} target="_blank" rel="noreferrer">assets.publishing.service.gov.uk R1_M10_Research_Summary.pdf</a>. Fixed guidance thresholds, not a humidity-dependent mould prediction.
