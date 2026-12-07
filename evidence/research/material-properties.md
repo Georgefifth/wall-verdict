@@ -38,6 +38,27 @@ answer.
 
 ## 3. Published worked Glaser example
 
+### Stage 3 resolved fixture — recorded before solver tests (2026-12-07)
+
+Verified HTTP 200, 130,552 bytes: https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf . The earlier text-only pass missed the spreadsheet screenshot in **page 2, Figure 2**. Read visually in this session; no spreadsheet download or OCR is needed. This is an openly published worked Glaser example, not our own generated reference.
+
+Outside → inside: brickwork 0.300 m, λ 1.000 W/mK, μ 20; mineral wool 0.100 m, λ 0.033, μ 1; gypsum 0.010 m, λ 0.500, μ 10. Outside 0 °C / 90% RH, inside 20 °C / 60% RH. Rse 0.040, Rsi 0.130 m²K/W; reference total R 3.520 and U 0.284. Spreadsheet includes small vapour surface resistances sd,e = 0.0014 m and sd,i = 0.0084 m; these must be included for its corrected vapour pressures (especially the gypsum face).
+
+| Position, outside → inside | Temperature °C | Saturation Pa | Unconstrained vapour Pa | Corrected vapour Pa |
+|---|---:|---:|---:|---:|
+| Outside air | 0.0 | 611 | 550 | 550 |
+| Outside brick face | 0.2 | 620 | 550 | 550 |
+| Brick / mineral wool | 1.9 | 701 | 1373 | 701 |
+| Mineral wool / gypsum | 19.1 | 2209 | 1387 | 1038 |
+| Gypsum / room face | 19.3 | 2237 | 1400 | 1374 |
+| Inside air | 20.0 | 2336 | 1402 | 1402 |
+
+The saturation-limited solution touches 701 Pa at the brick/mineral-wool interface; the unconstrained 1373 Pa exceeds saturation there. Compare all four material interfaces within 0.2 °C and 3%; do not compare the hypothetical unconstrained line with the corrected one. This fixture validates the steady-state profile only, not the annual accumulation algorithm.
+
+DTU Rode URL returned HTTP 403 here. AIVC Pedersen download returned HTTP 200 but was slow (partial download resumed); neither is needed to invent replacement reference numbers.
+
+### Earlier Stage 2 search record
+
 - Best candidate found: https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf
   (200, 130,552 bytes, "PHYSIBEL KNOWLEDGE BASE - 2022"). It defines the exact basic case we need — "a brick
   wall with interior insulation", outdoors "0°C and relative humidity 90 %", indoors "20°C and relative

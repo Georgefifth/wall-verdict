@@ -3,15 +3,29 @@
 - hackathon: stem-for-tomorrow
 - url: https://stem-for-tomorrow.devpost.com/
 - stage: 3
-- status: stage_2_artifacts_revised_awaiting_round_2_contract_slice_review
+- status: stage_3_blocked_npm_peer_resolver_three_strikes
 - human_confirmed_eligible: yes
 - human_approved_idea: yes
 - human_approved_slice: no
 - human_approved_demo: no
 - human_submitted: no
-- updated: 2026-12-07T15:25:28Z
+- updated: 2026-12-07T15:39:00Z
 
 ## Handoff
+
+**Blocked during Stage 3 — not deployed and NOT ready for independent slice evaluation.**
+
+- `python3 scripts/gate.py 2` passed at this session's start. The five frozen digest inputs were not edited; do not repeat the historical Stage 2 handoff below.
+- Open postmortem: `evidence/postmortems/01-npm-peer-resolver.md`. Three dependency installs failed with npm 10.9.7 Arborist `Cannot read properties of null (reading 'edgesOut')` at `#loadPeerSet`. The three-strikes circuit breaker requires this stop. No further install attempts or validation bypasses were made.
+- Next session: investigate the exact peer graph with a current npm one-shot runtime or a minimal isolated manifest, pin compatible verified versions, and get a reproducible lockfile. Then resume Stage 3 sourcing, tests and implementation. Do not launch an evaluator against this partial scaffold.
+- Completed: MIT LICENSE; partial Vite/React/TypeScript/Vitest manifest and configs; existing .gitignore already excludes node_modules/dist; official Modern Web Guidance installed locally and forms/validation guides read.
+- Sourcing (a) resolved: Physibel B19 page 2 Figure 2 contains the published numeric spreadsheet as an image. Exact interface temperatures and corrected/unconstrained vapour pressures were recorded in `evidence/research/material-properties.md` §3 before writing any tests. DTU returned HTTP 403. AIVC returned HTTP 200 slowly and its background download was stopped at the circuit breaker.
+- Sourcing (b) incomplete: the material agent's partial fetched cache is under `evidence/research/material-source-texts/`; the agent was stopped and no verified 15–22-row audit or materials.ts was delivered. Cache contents are leads, not approved values.
+- `src/lib/glaser.ts`, `uvalue.ts`, `types.ts` and `src/data/climates.ts` are untested drafts. BRE IP 2/05 Table 2 was fetched and read for London/Edinburgh climate means; reference copies retained in ignored `evidence/research/datasheets/`. No UI entrypoint, material picker, unit tests or lockfile exists yet.
+- Not run: precheck, local browser flows/probe, visual_refine, benchmark, representative case, deployment/security scan, five-screenshot slice notes. No provider model call was made by the builder, so no fabricated quota diagnostics or scores were written.
+- `project/config.json` live_url remains empty. Stage 3 remains open, with human_approved_slice: no.
+
+## Previous Stage 2 handoff (historical; superseded)
 
 **Done (Stage 2 artifacts revised for round 2 of the slice-contract review).** Every
 defect in `evaluation/contract-review-slice.md` round 1 was applied as an exact rewrite.
@@ -161,6 +175,8 @@ case — plan those into Stage 3/4 rather than discovering them at gate 5.
 ## Log
 
 Newest first. One line per meaningful step: date, stage, what changed, which command proved it.
+
+- 2026-12-07 stage 3 blocked: `python3 scripts/gate.py 2` passed; recorded Physibel page-2 worked-example numeric fixture, added MIT LICENSE and partial app/solver scaffold; three `npm install` attempts failed in Arborist #loadPeerSet with null edgesOut. Open postmortem 01, updated handoff/memory, stopped before UI/tests/deploy. No frozen slice input changed.
 
 - 2026-12-07 stage 2 contract revision (round 2): applied all nine defects plus the
   check-6 edit-budget note from `evaluation/contract-review-slice.md` to

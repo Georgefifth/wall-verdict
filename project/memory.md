@@ -2,6 +2,16 @@
 
 Durable facts a fresh session needs. Read at session start. Keep it short and current.
 
+## Current handoff (2026-12-07 Stage 3)
+
+- Gate 2 now passes; approved digest remains `ce6ae0e17251064737264875131f662a8f25cfb72d598862b5504a683214a955`. Frozen brief/spec/direction/UX/contract files were not changed.
+- **STOP: open `evidence/postmortems/01-npm-peer-resolver.md`.** Three root `npm install` attempts hit the same npm 10.9.7 Arborist `#loadPeerSet` null `edgesOut` crash. No more retries in this session. Resume with a genuinely different dependency/runtime diagnostic, not another unchanged install or a peer-check bypass.
+- MIT LICENSE, package/TS/Vite scaffold, climate data and pure solver draft exist. No main.tsx, UI, tests, material table or lockfile yet. The draft is unvalidated and must not be deployed. `live_url` is empty; not ready for independent slice evaluation.
+- **Worked-example blocker resolved:** Physibel B19 PDF page 2 Figure 2 is an image of the numeric spreadsheet, readable with the vision-capable Read tool. Exact temperatures, unconstrained and corrected pressures are now in material-properties.md §3 BEFORE tests. It includes vapour film sd 0.0014/0.0084 m. Prior pdftotext-only failure does not mean numbers are absent.
+- BRE IP 2/05 Table 2 was fetched HTTP 200 and supplies London/Edinburgh monthly temperature + RH in src/data/climates.ts. These are labelled long-term means, not current or design-year weather. Copies retained under evidence/research/datasheets/.
+- Material sourcing remains incomplete. Background research stopped at circuit breaker; `evidence/research/material-source-texts/` is an unverified partial cache, not audit evidence. No material-source-audit.json or src/data/materials.ts was delivered.
+- Modern Web Guidance installed project-locally (`2026_12_03-43a3eefc`); forms and validation guides read. Existing .gitignore already excludes node_modules/ and dist/.
+
 ## Decisions
 - 2026-12-07 Intake done from the live Devpost pages; `project/rubric.md` is the authority for requirements. Deadline is `2026-12-18T23:59:00-08:00`. The page header says "Dec 19, 2026 @ 12:00am PST" and the prose says "December 18, 2026, at 11:59 PM PST" — same instant, so nobody needs to reconcile them again.
 - 2026-12-07 No sponsor technology is mandated ("any programming language, framework, software, or appropriately licensed development tool"), so `sponsor_tech: []` and no sponsor SDK will be added for its own sake.
