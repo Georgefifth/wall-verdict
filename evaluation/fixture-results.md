@@ -15,7 +15,7 @@ geometry, not any verdict, U-value or refusal).
 (`aria-expanded` on "Edit weather", focus into January temperature field on open) are UI-only and
 do not affect the solver. All observed values below are unchanged from the prior run.
 
-| case N | pass/fail | what happened |
+| Fixture | pass/fail | what happened |
 |---|---|---|
 | case 1 | pass | Interface temps [0.23, 1.93, 19.15, 19.26] °C within ±0.2 of published [0.2, 1.9, 19.1, 19.3]; U=0.2841 within ±0.005 of 0.284; condensing interface [1] = brickwork/mineral wool; vapour hull ≤ saturation at every node |
 | case 2 | pass | 12 months solved; U=0.5597 within ±0.08 of WUFI reference 0.548; condensed 3630.1 g/m²; drying 8329.6 g/m²; retained 0; wet months Jan–Apr, Nov–Dec; fRsi 0.927; min Tsi 18.9 °C; mould pass true |
@@ -26,7 +26,7 @@ do not affect the solver. All observed values below are unchanged from the prior
 
 ## Summary table
 
-| case | verdict | observed (exact) | source URL |
+| Fixture | verdict | observed (exact) | source URL |
 |---|---|---|---|
 | 1 Physibel B19 | PASS | interface temps [0.23, 1.93, 19.15, 19.26] °C vs published [0.2, 1.9, 19.1, 19.3] (all within ±0.2); U = 0.2841 vs 0.284 (±0.005); condensing interface [1] = brickwork/mineral wool; vapour hull [549.5, 701.8, 1037.9, 1373.9] Pa ≤ saturation [620.7, 701.8, 2216.5, 2232.2] Pa at every node | https://www.physibel.be/uploads/knowledge_bases/document/117/B19_Glaser_method.pdf |
 | 2 SRE Wall Type 1 (deterministic) | PASS | 12 months solved; U = 0.5597 vs WUFI reference 0.548 (band ±0.08); condensed 3630.1 g/m²; drying capacity 8329.6 g/m²; retained 0 g/m²; wet months Jan, Feb, Mar, Apr, Nov, Dec; fRsi 0.927; min Tsi 18.9 °C; mould pass true | https://docs.planning.org.uk/20251107/28/T45WB7TYGB700/035nnrrw3jzn3l94.pdf |
