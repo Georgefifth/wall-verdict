@@ -7,11 +7,13 @@
     "LICENSE"
   ],
   "sponsor_tech": [],
-  "processes_user_input": false,
+  "processes_user_input": true,
   "review_profile": "vultr",
   "idea_selection": "evidence-first",
   "slice_candidates": 1,
-  "quality_commands": [],
+  "quality_commands": [
+    "npx tsc --noEmit"
+  ],
   "fix_commands": {
     "js": [],
     "rust": []
@@ -19,7 +21,7 @@
   "app_dir": ".",
   "install": "npm install",
   "build": "npm run build",
-  "test": "",
+  "test": "npx vitest run",
   "start": "npm run dev",
   "local_url": "http://localhost:5173",
   "live_url": "",

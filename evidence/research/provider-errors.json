@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-12-07T23:05:00Z",
+  "stage": 2,
+  "component": "subagent: general-purpose (lambda/mu material-property research)",
+  "status": "blocked",
+  "error": "Qoder API error 402 (pricing_code 110) ProviderApiKeyQuotaLimit: all specified model families are exhausted",
+  "retry_policy": "not retried, per the AGENTS.md credit-exhaustion circuit breaker (no retry on 401/402/403/429)",
+  "artifacts_written": {
+    "evidence/research/material-properties.md": false,
+    "evidence/research/material-properties.py": false
+  },
+  "impact": "The Stage 1 kill criterion for Idea B (a citable lambda + mu material table, plus a published worked Glaser example to reproduce) is NOT yet verified. The Stage 2 contract records it as a Stage 3 first task instead of as settled evidence.",
+  "workaround_taken": "The builder session ran a bounded set of direct HTTP fetches (curl / playwright, no LLM calls) to confirm that at least a few re-usable open sources for lambda and mu exist, and recorded the results in evidence/research/material-properties.md.",
+  "resume_action_for_human": "Swap or top up the provider key used by subagents, then re-run the material-property research; or run it in the main session where direct fetching works."
+}

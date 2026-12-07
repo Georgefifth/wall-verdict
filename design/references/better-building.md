@@ -1,0 +1,28 @@
+# Better Building — Hygrothermal & moisture analysis
+
+**URL:** https://betterbuilding.io/hygrothermal-moisture-modelling-better-building
+**Captured:** 2026-12-07 (HTTP 200, title "Hygrothermal & Moisture Analysis Software | Better Building")
+**Screenshots:** `better-building.png` (page above the fold, 1366x800). Succeeded. The hero product image is a raster on `cdn.prod.website-files.com`; I read its small print by opening the original 1920x945 PNG and cropping it (working crops kept in `/tmp`, not in the repo), so the labels quoted below are transcribed from the image, not guessed.
+**Role:** same product category, sold as paid SaaS. We borrow its **verdict grammar** and its **standard-naming habit**; we reject its friction.
+
+## Layout
+
+White sticky nav (Features / Docs / Plans / Consulting / Book a Demo / a dark pill "Get started"). Hero = split: left is a tinted pill badge "Validated against WUFI", then a display headline where the first two words are in a saturated orange and the rest in near-black, then a plain sentence naming the standards; right is a **screenshot of the actual product UI**, no frame, no shadow. Below: "Built around the standards you deliver to" with a draggable row of five numbered step cards (ISO 13788 Pathway, "5 steps →"), then a second numbered carousel of nine feature cards tagged Inputs / Analysis / Results, then pricing ("Monthly & Annual Plans", "Book your demo. Start your 30-day trial.").
+
+Above the fold at 1366x800: nav, badge, headline, the standards sentence and the product screenshot. **No interactive tool anywhere on the page** — it is entirely marketing; the app is behind a demo booking and a 30-day trial.
+
+## What we borrow
+
+1. **Name the standards in the first sentence, not in a footnote.** Their hero line is exactly: "Dew point and hygrothermal assessments to ISO 13788, ASHRAE 160, DA07 and NCC condensation, with our own solver validated against WUFI." One sentence, four standards, no decoration. Our equivalent is a single plain line under the heading that says the method is the monthly Glaser calculation of **BS EN ISO 13788** and that the surface check is **fRsi ≥ 0.75**. This is the cheapest possible trust move and the incumbent free tool (Mosart) never says "13788" at all.
+2. **The verdict as a lead-in sentence plus a bulleted list of the acceptance criteria, with the failing item in bold.** Transcribed from their results panel: "...to meet the acceptance criteria, the **Insulation** must meet the conditions:" then bullets "...mould growth less than **3.0**", "...in the external 50 mm of each material", "...for all hours"; and below, "...1 Regions did not achieve the conditions, **not meeting** the acceptance criteria." We adopt the grammar directly: one sentence naming the layer, then the criteria it failed, then the word **not meeting** in bold. Bold + word, never colour alone.
+3. **The threshold gauge** (right-hand panel of their screenshot). A single horizontal rule with the limit marked on it, the achieved value sitting on the rule to the right of the limit, a small flag bubble carrying the number "3.50", the limit captioned "3.00 (max)", a ✓ glyph at the left end of the rule and an ✕ at the right end. That is the cleanest presentation of "value against a pass limit" I found, and it maps one-to-one onto our fRsi and Tsi checks: rule = the allowed range, tick = 0.75 / 15 °C, bubble = our computed number. We build this as a thin inline element on paper, in tabular numerals, with the ✓/✕ glyphs doing the work so colour is redundant.
+4. **A cross-section strip keyed to the verdict.** Under the criteria they draw the wall as patterned bands (aggregate fleck, air-void circles, dotted insulation, solid membrane) with a numbered marker on the layer that failed. Showing the *object* next to the *sentence* is why the verdict is believable. We draw our layer stack as a proportional strip in the same neutral greys, with the condensing interface marked — no illustration, no colour.
+5. **The honest error state.** Their panel carries an amber callout: "The simulation had elevated convergence errors. Review the results carefully." A tool that reports its own uncertainty reads as an instrument. We need the equivalent for out-of-range inputs (e.g. a material whose μ is not sourced, a thickness of zero).
+
+## What we reject
+
+- **Numbered section labels.** The step cards are labelled `01`, `02`, `03`… with arrow glyphs, and the feature cards repeat `01`–`09`. This is exactly the "`01 //` numbering" our plain-language rule forbids. Our steps get words.
+- **The whole page is a funnel.** "Book a Demo", "Get started", "Start your 30-day trial", a three-step form explainer, pricing. The answer to "will my wall get wet" costs a sales call. Our differentiation is that the answer is on screen in ten seconds with no account.
+- **Draggable card carousels for content that is a list.** Two separate carousels with "Drag the cards, or use the arrows" hide the substance behind a widget. Nothing about our method needs to be dragged.
+- **Orange-and-black display headline at ~90px.** Loud, and the orange is a brand colour doing decorative work. Our headline is ink on paper at a readable size; the only saturated colour in the product is the signal for where the wall gets wet.
+- **Jargon as UI vocabulary.** "Region", "Cell", "finite-element Cells", "20 finite-element Cells", "Link to Flow", "View Details". Their own copy says the model is finite-element while the standard pathway is ISO 13788 screening, and the user has to learn their nouns. Our labels are the user's nouns: layer, material, thickness, month, verdict.

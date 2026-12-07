@@ -5,7 +5,12 @@
 - Primary user: A homeowner planning to insulate the inside of an existing solid brick wall, who has to decide the layer order and thickness before the plasterboard is fixed, without a hygrothermal consultant on the budget.
 - Problem: Whether that build-up gets wet inside and grows mould is currently guessed from a single design-day dew point, because the free calculators hard-code the indoor conditions that matter and the tools that answer it properly need a licence, an install or a sales call — so the failure is discovered months later, behind a finished lining.
 - Core flow: 1. Pick an example wall or edit the layer stack (material, thickness in mm, order outside to inside). 2. Set indoor temperature and relative humidity and choose a climate preset of published monthly means. 3. The page solves heat conduction and vapour diffusion through the stack for each of the twelve months. 4. It returns a pass or fail per month with the failing month named, the condensation interface marked on the profile, the annual condensed quantity against available drying capacity, and the internal surface temperature checked against fRsi >= 0.75 and Tsi >= 15 C. 5. Add up to two more build-ups to compare side by side and copy a plain-text report that names the standard clause and the source of every material figure.
-- Instant demo path: The page opens on a pre-filled example — 275 mm solid brick, 50 mm internal insulation, 12.5 mm plasterboard, 20 C and 60% RH inside — and one button labelled "See this wall month by month" draws the twelve-month verdict with the condensing interface highlighted in under a second, with no account, no install and nothing to type. A second button drops the same wall into the comparison column with the insulation moved to the outside face, so the visitor sees the flag clear.
+- Instant demo path: The page opens on a pre-filled example — 275 mm solid brick, 50 mm
+  internal insulation, 12.5 mm plasterboard, 20 C and 60% RH inside — and one button
+  labelled "Check this wall, month by month" draws the twelve-month verdict with the
+  condensing interface highlighted in under a second, with no account, no install and
+  nothing to type. A second button drops the same wall into the comparison column with
+  the insulation moved to the outside face, so the visitor sees the flag clear.
 - Track: Mathematics & Physics ("computational modeling, mathematical visualization") as the headline, Environmental Science & Sustainability as the honest secondary, and Open Innovation for the only cash prize. No prize is gated on the track itself, so the entry checkbox is the human's final call at submission.
 
 ## Out of scope
